@@ -50,7 +50,8 @@ window.CARE_ARTICLES=[
     "sourceIds": [
       "S01",
       "S02",
-      "S03"
+      "S03",
+      "S05"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -125,7 +126,9 @@ window.CARE_ARTICLES=[
     ],
     "sourceIds": [
       "S02",
-      "S03"
+      "S03",
+      "S05",
+      "S06"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -193,7 +196,9 @@ window.CARE_ARTICLES=[
     ],
     "sourceIds": [
       "S01",
-      "S02"
+      "S02",
+      "S05",
+      "S06"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -267,7 +272,9 @@ window.CARE_ARTICLES=[
     ],
     "sourceIds": [
       "S01",
-      "S02"
+      "S02",
+      "S05",
+      "S06"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -329,7 +336,9 @@ window.CARE_ARTICLES=[
     ],
     "sourceIds": [
       "S01",
-      "S02"
+      "S02",
+      "S05",
+      "S06"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -637,7 +646,8 @@ window.CARE_ARTICLES=[
     ],
     "sourceIds": [
       "S01",
-      "S02"
+      "S02",
+      "S09"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -866,7 +876,9 @@ window.CARE_ARTICLES=[
     "sourceIds": [
       "S01",
       "S02",
-      "S03"
+      "S03",
+      "S05",
+      "S06"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -952,7 +964,9 @@ window.CARE_ARTICLES=[
     ],
     "sourceIds": [
       "S01",
-      "S02"
+      "S02",
+      "S05",
+      "S06"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1019,7 +1033,9 @@ window.CARE_ARTICLES=[
     ],
     "sourceIds": [
       "S01",
-      "S02"
+      "S02",
+      "S05",
+      "S06"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1171,7 +1187,10 @@ window.CARE_ARTICLES=[
     ],
     "sourceIds": [
       "S01",
-      "S04"
+      "S04",
+      "S07",
+      "S08",
+      "S09"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
