@@ -1,0 +1,1 @@
+document.getElementById('font')?.addEventListener('click',function(){const large=document.body.classList.toggle('large');this.setAttribute('aria-pressed',String(large));this.textContent=large?'文字を元に戻す':'文字を大きく A＋';});
