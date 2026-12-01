@@ -623,15 +623,15 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
     "section": "高額介護サービス費",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "検索結果の本文抜粋で82.65万円基準及び上限額、世帯定義を確認。直接アクセス403。"
+    "note": "原文照合の裏付け未確立。S47は直接取得403。"
   },
   {
     "id": "S48",
@@ -639,9 +639,9 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82998034&dataType=0",
     "section": "第51条、第51条の2",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "検索結果の条文抜粋を確認。現行施行版全体未照合。",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原文照合の裏付け未確立。S47は直接取得403。",
     "articleIds": [
       "CARE-H12"
     ]
