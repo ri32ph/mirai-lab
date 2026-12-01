@@ -384,6 +384,15 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "介護医療院",
+        "provision": "第4条",
+        "scope": "医師・薬剤師・看護・介護・リハ職の基本基準と医師端数処理",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -815,6 +824,15 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "老健",
+        "provision": "第2条",
+        "scope": "医師100対1、薬剤師適当数、看護介護3対1・7分の2と7分の5の標準、リハ職100対1",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -1237,6 +1255,15 @@ window.CARE_SOURCES=[
         "topic": "退所支援",
         "provision": "第7条第4～7項",
         "scope": "居宅生活の定期検討と退所援助",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "特養",
+        "provision": "第2条",
+        "scope": "看護介護3対1、看護職員の段階基準、医師・相談員・機能訓練・介護支援専門員",
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
