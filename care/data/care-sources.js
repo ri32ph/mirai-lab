@@ -573,14 +573,14 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
     "section": "平成12年3月30日老企第54号、④⑤",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H12"
     ],
-    "note": "検索取得抜粋でおむつ関連費用と特養の通常の私物洗濯代の別途徴収不可を確認。介護医療院創設前の通知。"
+    "note": "前回の取得記録の裏付けを確認できないため再照合対象。"
   },
   {
     "id": "S45",
@@ -588,8 +588,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12300000/001751840.pdf#page=22",
     "section": "PDF22ページ、No.370",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H04",
       "CARE-H06",
@@ -598,6 +598,39 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H12"
     ],
-    "note": "検索取得表のNo.370でおむつパッド代、施設サービス等と認知症共同生活介護・特定施設の区別を確認。PDF全体未照合。"
+    "note": "前回の取得記録の裏付けを確認できないため再照合対象。"
+  },
+  {
+    "id": "S46",
+    "title": "令和8年8月補足給付の見直しに伴う対応",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12512000/001713972.pdf#page=2",
+    "section": "PDF2ページ 食費の基準費用額・負担限度額",
+    "effectiveAt": "2026-08-01",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H12"
+    ],
+    "note": "今回の検索結果の表で食費の日額全4段階と基準費用額を取得。居住費全区分、全文は未照合。"
+  },
+  {
+    "id": "S47",
+    "title": "サービスにかかる利用料",
+    "publisher": "厚生労働省",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+    "section": "補足給付",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H12"
+    ],
+    "note": "今回の検索抜粋で認定申請、第2段階82.65万円以下、世帯非課税条件を取得。全要件未照合。"
   }
 ];
