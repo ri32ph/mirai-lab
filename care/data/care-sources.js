@@ -351,9 +351,9 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H15"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回公式掲載本文を直接取得。該当部分を照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "前回の原文取得記録は再確認が必要。"
   },
   {
     "id": "S28",
@@ -364,9 +364,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回公式掲載本文を直接取得。該当部分を照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "前回の原文取得記録は再確認が必要。"
   },
   {
     "id": "S29",
@@ -652,11 +652,24 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/001486239.pdf",
     "section": "別紙1～9、15、注2",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H15"
     ],
-    "note": "公式PDF本文取得。該当行為と条件を照合。"
+    "note": "前回の原文取得記録は再確認が必要。"
+  },
+  {
+    "id": "S50",
+    "title": "介護職員等によるたんの吸引等の実施のための制度について",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/000464962.pdf",
+    "section": "PDF1～2ページ",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "PDF本文2ページ取得。対象行為、事業所登録、研修、医師指示と連携を確認。現行法令の全条文は未照合。",
+    "articleIds": [
+      "CARE-H15"
+    ]
   }
 ];
