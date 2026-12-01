@@ -6,7 +6,9 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
   },
   {
     "id": "S02",
@@ -15,7 +17,9 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
   },
   {
     "id": "S03",
@@ -24,7 +28,9 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
   },
   {
     "id": "S04",
@@ -33,7 +39,9 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
   },
   {
     "id": "S05",
@@ -53,7 +61,12 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S26"
+    ]
   },
   {
     "id": "S06",
@@ -72,7 +85,9 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S07",
@@ -85,7 +100,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "guideline",
+    "reviewScope": "未確定"
   },
   {
     "id": "S08",
@@ -98,7 +115,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S09",
@@ -112,7 +131,9 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H16"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
   },
   {
     "id": "S10",
@@ -125,7 +146,9 @@ window.CARE_SOURCES=[
       "CARE-H01",
       "CARE-H02"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S11",
@@ -141,7 +164,9 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S12",
@@ -156,7 +181,9 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S13",
@@ -169,7 +196,9 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S14",
@@ -181,7 +210,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H02"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S15",
@@ -193,7 +224,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H04"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S16",
@@ -212,7 +245,9 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
   },
   {
     "id": "S17",
@@ -225,7 +260,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
   },
   {
     "id": "S18",
@@ -238,7 +275,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S19",
@@ -251,7 +290,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
   },
   {
     "id": "S20",
@@ -265,7 +306,9 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H08"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S21",
@@ -278,7 +321,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定"
   },
   {
     "id": "S22",
@@ -290,7 +335,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S23",
@@ -302,7 +349,12 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S41"
+    ]
   },
   {
     "id": "S24",
@@ -314,7 +366,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定"
   },
   {
     "id": "S25",
@@ -326,7 +380,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定"
   },
   {
     "id": "S26",
@@ -339,7 +395,12 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S05"
+    ]
   },
   {
     "id": "S27",
@@ -353,7 +414,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
   },
   {
     "id": "S28",
@@ -366,7 +429,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
   },
   {
     "id": "S29",
@@ -379,7 +444,12 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S49"
+    ]
   },
   {
     "id": "S30",
@@ -392,7 +462,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
   },
   {
     "id": "S31",
@@ -405,7 +477,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "guideline",
+    "reviewScope": "未確定"
   },
   {
     "id": "S32",
@@ -420,7 +494,9 @@ window.CARE_SOURCES=[
       "CARE-H02",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定"
   },
   {
     "id": "S33",
@@ -433,7 +509,9 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S34",
@@ -445,7 +523,12 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S38"
+    ]
   },
   {
     "id": "S35",
@@ -457,7 +540,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S36",
@@ -470,7 +555,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S37",
@@ -484,7 +571,9 @@ window.CARE_SOURCES=[
       "CARE-H10",
       "CARE-H11"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S38",
@@ -497,7 +586,12 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S34"
+    ]
   },
   {
     "id": "S39",
@@ -510,7 +604,12 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S42"
+    ]
   },
   {
     "id": "S40",
@@ -523,7 +622,9 @@ window.CARE_SOURCES=[
       "CARE-H06",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S41",
@@ -536,7 +637,12 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S23"
+    ]
   },
   {
     "id": "S42",
@@ -550,7 +656,12 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S39"
+    ]
   },
   {
     "id": "S43",
@@ -565,7 +676,9 @@ window.CARE_SOURCES=[
       "CARE-H11",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定"
   },
   {
     "id": "S44",
@@ -580,7 +693,9 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
   },
   {
     "id": "S45",
@@ -598,7 +713,9 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "qa",
+    "reviewScope": "未確定"
   },
   {
     "id": "S46",
@@ -615,7 +732,9 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S47",
@@ -631,7 +750,9 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S48",
@@ -644,7 +765,9 @@ window.CARE_SOURCES=[
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
       "CARE-H12"
-    ]
+    ],
+    "sourceRole": "law",
+    "reviewScope": "未確定"
   },
   {
     "id": "S49",
@@ -657,7 +780,12 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S29"
+    ]
   },
   {
     "id": "S50",
@@ -670,7 +798,9 @@ window.CARE_SOURCES=[
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
       "CARE-H15"
-    ]
+    ],
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S51",
@@ -693,7 +823,9 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H10",
       "CARE-H12"
-    ]
+    ],
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S52",
@@ -710,7 +842,9 @@ window.CARE_SOURCES=[
       "CARE-H10",
       "CARE-H11",
       "CARE-H12"
-    ]
+    ],
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S53",
@@ -723,7 +857,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S54",
@@ -736,7 +872,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "qa",
+    "reviewScope": "未確定"
   },
   {
     "id": "S55",
@@ -749,7 +887,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S56",
@@ -762,7 +902,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S57",
@@ -775,7 +917,9 @@ window.CARE_SOURCES=[
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
       "CARE-H06"
-    ]
+    ],
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
   },
   {
     "id": "S58",
@@ -788,7 +932,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S59",
@@ -801,7 +947,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S60",
@@ -814,7 +962,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定"
   },
   {
     "id": "S61",
@@ -827,7 +977,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S62",
@@ -842,7 +994,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定"
   },
   {
     "id": "S63",
@@ -855,7 +1009,9 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
   },
   {
     "id": "S64",
@@ -869,7 +1025,9 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "checkedAt": null,
     "effectiveAt": "2026-06-01",
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
   },
   {
     "id": "S65",
@@ -884,6 +1042,8 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
   }
 ];
