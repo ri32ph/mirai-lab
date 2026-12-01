@@ -163,6 +163,148 @@
       "effectiveDateVerified": false,
       "articleMatched": false,
       "applied": false
+    },
+    {
+      "receiptId": "B01",
+      "sourceIds": [
+        "S47"
+      ],
+      "title": "サービスにかかる利用料",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "B02",
+      "sourceIds": [],
+      "title": "介護保険最新情報 Vol.1506",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "B03-A",
+      "sourceIds": [],
+      "title": "介護保険料等における基準額の調整",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "B03-B",
+      "sourceIds": [],
+      "title": "介護保険最新情報 Vol.1513",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "B04",
+      "sourceIds": [
+        "S44"
+      ],
+      "title": "老企第54号",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "B05",
+      "sourceIds": [
+        "S45"
+      ],
+      "title": "介護サービス関係Q&A集",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C01",
+      "sourceIds": [
+        "S65"
+      ],
+      "title": "令和8年度給付調整関係通知",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C02",
+      "sourceIds": [
+        "S64"
+      ],
+      "title": "介護保険最新情報 Vol.1486",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C02-2",
+      "sourceIds": [],
+      "title": "老企第59号",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C03",
+      "sourceIds": [
+        "S27"
+      ],
+      "title": "原則として医行為ではない行為に関するガイドライン",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C04-A",
+      "sourceIds": [],
+      "title": "喀痰吸引等関係の法令及び通知等",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C04",
+      "sourceIds": [
+        "S50"
+      ],
+      "title": "介護職員等によるたんの吸引等の実施のための制度について",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C04-2",
+      "sourceIds": [],
+      "title": "社会福祉士及び介護福祉士法",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C05",
+      "sourceIds": [
+        "S07"
+      ],
+      "title": "人生の最終段階における医療・ケアの決定プロセスに関するガイドライン",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
     }
   ],
   "confirmedExcerpts": [
@@ -192,6 +334,36 @@
       ],
       "articleIds": [
         "CARE-H16"
+      ],
+      "status": "provided_text_checked"
+    },
+    {
+      "receiptId": "B04",
+      "issued": "2000-03-30",
+      "section": "記2①～⑤、別紙(6)④⑤",
+      "claims": [
+        "保険給付との重複不可、自由選択、事前説明と同意、実費相当、運営規程と掲示",
+        "特養・老健・短期入所のおむつ費用は別途徴収不可（提供された旧通知の範囲）",
+        "特養の通常の私物洗濯は別途徴収不可、希望による外部クリーニングは実費"
+      ],
+      "articleIds": [
+        "CARE-H06",
+        "CARE-H07",
+        "CARE-H13"
+      ],
+      "status": "provided_text_checked"
+    },
+    {
+      "receiptId": "C02-2",
+      "issued": "2000-03-31",
+      "section": "1、3、7",
+      "claims": [
+        "施設医師と外部保険医の連携",
+        "外部受診の必要性と保険薬局向け処方箋交付は別問題",
+        "旧通知の例外一覧は現行制度として使用しない"
+      ],
+      "articleIds": [
+        "CARE-H07"
       ],
       "status": "provided_text_checked"
     }
