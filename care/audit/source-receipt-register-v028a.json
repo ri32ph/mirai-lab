@@ -1,0 +1,199 @@
+{
+  "version": "0.2.8A",
+  "note": "既存IDとの暫定対応表。提供資料の再照合が必要。空配列は新規ID候補。既存の公開判定は変更しない。",
+  "records": [
+    {
+      "receiptId": "A01",
+      "sourceIds": [
+        "S16"
+      ],
+      "title": "有料老人ホーム設置運営標準指導指針",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A02",
+      "sourceIds": [
+        "S32"
+      ],
+      "title": "高齢者住まい法施行規則",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A03",
+      "sourceIds": [
+        "S39",
+        "S42"
+      ],
+      "title": "指定居宅サービス基準",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A04",
+      "sourceIds": [
+        "S62"
+      ],
+      "title": "指定介護老人福祉施設基準",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A05",
+      "sourceIds": [
+        "S34",
+        "S38"
+      ],
+      "title": "介護老人保健施設基準",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A06",
+      "sourceIds": [
+        "S21"
+      ],
+      "title": "介護医療院基準",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A07",
+      "sourceIds": [
+        "S23",
+        "S41"
+      ],
+      "title": "地域密着型サービス基準",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A08",
+      "sourceIds": [
+        "S24"
+      ],
+      "title": "軽費老人ホーム基準",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A09",
+      "sourceIds": [
+        "S43"
+      ],
+      "title": "養護老人ホーム基準",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A10",
+      "sourceIds": [
+        "S25"
+      ],
+      "title": "老人福祉法",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A11",
+      "sourceIds": [
+        "S60"
+      ],
+      "title": "老人福祉法施行令",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A12",
+      "sourceIds": [],
+      "title": "老人ホームへの入所措置等の指針",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "A13",
+      "sourceIds": [],
+      "title": "老人福祉法施行規則",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C06",
+      "sourceIds": [
+        "S31"
+      ],
+      "title": "DNAR指示のあり方についての勧告",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    },
+    {
+      "receiptId": "C04-3",
+      "sourceIds": [],
+      "title": "社会福祉士及び介護福祉士法施行規則",
+      "reviewStatus": "pending",
+      "effectiveDateVerified": false,
+      "articleMatched": false,
+      "applied": false
+    }
+  ],
+  "confirmedExcerpts": [
+    {
+      "receiptId": "C04-3",
+      "providedRevision": "362M50000100049_20260718_508M60000100114",
+      "providedEffectiveDate": "2026-07-18",
+      "section": "第1条、第26条の3、附則第4条・第16条",
+      "claims": [
+        "対象行為は5種類",
+        "医師の文書指示、研修、連携、計画、報告、緊急時対応、説明同意が必要"
+      ],
+      "articleIds": [
+        "CARE-H15",
+        "CARE-H13"
+      ],
+      "status": "provided_text_checked"
+    },
+    {
+      "receiptId": "C06",
+      "issued": "2016-12-16",
+      "section": "勧告1～4、注1～4",
+      "claims": [
+        "DNARは心停止時のみ",
+        "他の医療の差し控えは別に合意形成",
+        "繰り返し妥当性を評価"
+      ],
+      "articleIds": [
+        "CARE-H16"
+      ],
+      "status": "provided_text_checked"
+    }
+  ]
+}
