@@ -602,10 +602,10 @@ window.CARE_SOURCES=[
   },
   {
     "id": "S46",
-    "title": "令和8年8月補足給付の見直しに伴う対応",
+    "title": "標準仕様書第6.0版案の対応概要について",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12512000/001713972.pdf#page=2",
-    "section": "PDF2ページ 食費の基準費用額・負担限度額",
+    "section": "PDF2ページの表（食費・居住費・所得・預貯金）、3ページの多床室区分",
     "effectiveAt": "2026-08-01",
     "checkedAt": "2026-12-01",
     "verificationStatus": "partial",
@@ -615,7 +615,7 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "今回の検索結果の表で食費の日額全4段階と基準費用額を取得。居住費全区分、全文は未照合。"
+    "note": "PDF全7ページの抽出テキストおよび第2ページの画像を直接取得。表を目視照合。施行告示、個別例外は未照合。"
   },
   {
     "id": "S47",
@@ -623,14 +623,14 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
     "section": "補足給付",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "今回の検索抜粋で認定申請、第2段階82.65万円以下、世帯非課税条件を取得。全要件未照合。"
+    "note": "2026-12-01再取得時403 Forbidden。未照合。"
   }
 ];
