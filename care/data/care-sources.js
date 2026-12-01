@@ -1714,16 +1714,16 @@ window.CARE_SOURCES=[
   },
   {
     "id": "S70",
-    "title": "介護保険の解説・サービス編（地域密着型サービス）",
+    "title": "地域密着型サービスの概要",
     "publisher": "厚生労働省 介護サービス情報公表システム",
-    "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/service.html",
-    "section": "地域密着型介護予防サービスの利用対象市町村",
+    "url": "https://www.mhlw.go.jp/topics/kaigo/kaigi/051031/dl/2a.pdf#page=2",
+    "section": "資料2ページ・利用する市町村の原則",
     "articleIds": [
       "CARE-H09"
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "公式検索結果の該当記載を確認。ページ全文・地域例外の個別運用は未照合。",
+    "note": "厚生労働省の公式資料の該当記載を検索結果で確認。PDF原本の図表・適用時期・区域外利用例外は別途照合。",
     "sourceRole": "explanation",
     "reviewScope": "地域原則のみの部分確認",
     "claimReviews": [
@@ -1732,7 +1732,7 @@ window.CARE_SOURCES=[
         "topic": "地域要件",
         "provision": "地域密着型サービスの利用市町村",
         "scope": "原則としてサービス事業者のある市町村に住む人が利用。区域外利用の例外や個別の転入条件は別途自治体確認。",
-        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/service.html",
+        "checkedUrl": "https://www.mhlw.go.jp/topics/kaigo/kaigi/051031/dl/2a.pdf#page=2",
         "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
@@ -1788,7 +1788,7 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H05",
         "topic": "前払金の返還条件",
         "provision": "第21条第1・2項",
-        "scope": "入居後3か月以内の解除・死亡時は、家賃等の月額を30で除した額×入居日から終了日までの日数を控除して返還。3か月後も想定居住期間内の解除等について返還規定あり。適用時期・個別契約は別途確認。",
+        "scope": "入居後3か月以内の解除・死亡時は、前払金から実際の入居期間に相当する家賃等を日割計算で控除する仕組み。3か月経過後も想定居住期間内に終了する場合の返還規定あり。個別契約・適用時期は未判定。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82113000",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
