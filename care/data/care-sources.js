@@ -118,14 +118,14 @@ window.CARE_SOURCES=[
     "id": "S10",
     "title": "国土交通省・サービス付き高齢者向け住宅",
     "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
-    "section": "登録制度の概要・登録基準",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "登録制度の概要（登録基準・事業者の義務）",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H01",
       "CARE-H02"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "国交省公式ページ本文取得。登録制度、住宅基準、状況把握・生活相談、契約説明を確認。入居年齢・最新法令は未照合。"
   },
   {
     "id": "S11",
@@ -200,13 +200,19 @@ window.CARE_SOURCES=[
     "title": "有料老人ホームの設置運営標準指導指針",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
-    "section": "別表・健康型の定義",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "通知2(1)(2)、4(2)(3)、別添1 用語の定義",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
-      "CARE-H05"
+      "CARE-H01",
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05",
+      "CARE-H12",
+      "CARE-H13"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "厚労省通知本文1ページ目を取得。有料老人ホームの定義、サ高住との重複、外部サービス選択の尊重を確認。別表の健康型定義と最新改正は未照合。"
   },
   {
     "id": "S17",
