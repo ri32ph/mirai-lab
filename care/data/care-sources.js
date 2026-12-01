@@ -468,7 +468,19 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "topic": "利用対象",
+        "provision": "ここに注意・利用者負担",
+        "scope": "要支援2・要介護1～5、要支援1不可。地域要件と診断の詳細は今回未照合。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group18.html",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S23",
@@ -1414,7 +1426,19 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H11",
+        "topic": "経済的理由",
+        "provision": "第6条第1・2号",
+        "scope": "令和8年4月1日施行版。生活保護世帯、本人及び生計維持者の市町村民税所得割額なし。第3号と環境要件は今回未照合。",
+        "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=338CO0000000247",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S61",
