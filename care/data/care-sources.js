@@ -40,9 +40,9 @@ window.CARE_SOURCES=[
     "title": "高齢者向け住まい",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
-    "section": "関係法令・標準指導指針へのリンク",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "1 高齢者向け住まい、5-1～5-3 養護・軽費",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -53,7 +53,7 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "公式検索取得本文で登録・届出、養護の環境経済要件、軽費60歳以上、措置と契約を確認。 現行法令・個別例外は未照合。"
   },
   {
     "id": "S06",
@@ -148,15 +148,15 @@ window.CARE_SOURCES=[
     "title": "介護サービス情報公表システム・生活関連情報",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish_seikatsu/",
     "section": "有料老人ホームの類型",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H01",
       "CARE-H03",
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "公式検索取得抜粋で一般的な介護利用方法とサ高住との重複を確認。 現行法令・個別例外は未照合。"
   },
   {
     "id": "S13",
@@ -200,9 +200,9 @@ window.CARE_SOURCES=[
     "title": "有料老人ホームの設置運営標準指導指針",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
-    "section": "通知1、別添7(1)",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "別表 有料老人ホームの類型",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -212,7 +212,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "公式検索取得抜粋で一般型・外部型の記載と介護付き表示の指定要件を確認。別表全文未照合。 現行法令・個別例外は未照合。"
   },
   {
     "id": "S17",
@@ -451,13 +451,13 @@ window.CARE_SOURCES=[
     "id": "S35",
     "title": "介護医療院とは",
     "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
-    "section": "施設類型について",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "section": "他の介護施設との違い",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "公式検索取得本文で特養・老健・医療院の基本目的を確認。 現行法令・個別例外は未照合。"
   },
   {
     "id": "S36",
@@ -670,6 +670,46 @@ window.CARE_SOURCES=[
     "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。",
     "articleIds": [
       "CARE-H15"
+    ]
+  },
+  {
+    "id": "S51",
+    "title": "高齢期の住まいとは",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001481759.pdf#page=2",
+    "section": "PDF2ページの比較表",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "検索取得されたページ表の本文を確認。PDF全体未取得。グループホームの要支援2等は別資料で確認が必要。",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05",
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H09",
+      "CARE-H10",
+      "CARE-H12"
+    ]
+  },
+  {
+    "id": "S52",
+    "title": "高齢者住宅・施設の制度別分類",
+    "publisher": "国土交通省",
+    "url": "https://www.mlit.go.jp/common/001351218.pdf#page=11",
+    "section": "PDF11ページ",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "検索取得の比較表を確認。古い資料のため現行要件の根拠には単独使用しない。",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H03",
+      "CARE-H10",
+      "CARE-H11",
+      "CARE-H12"
     ]
   }
 ];
