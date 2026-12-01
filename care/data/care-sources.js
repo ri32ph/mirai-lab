@@ -326,6 +326,16 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "page": "care/housing/costs.html",
+        "topic": "前払金の構成",
+        "provision": "11(2)三～五",
+        "scope": "終身契約の想定居住期間相当額と期間超過に備える額。旧条番号の指針掲載版につき現行指針の確認は別途必要",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
+        "status": "official_page_checked"
       }
     ]
   },
@@ -664,6 +674,16 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
         "currentVersionVerified": false
+      },
+      {
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "page": "care/housing/costs.html",
+        "topic": "前払金保全",
+        "provision": "第29条第9項",
+        "scope": "算定根拠の書面明示と必要な保全措置",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1",
+        "status": "official_search_excerpt_checked"
       }
     ]
   },
@@ -1819,6 +1839,65 @@ window.CARE_SOURCES=[
         "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S74",
+    "title": "厚生労働大臣が定める有料老人ホームの設置者等が講ずべき措置（平成18年告示第266号）",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa8020&dataType=0&pageNo=1",
+    "section": "保全金額の定義",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05",
+      "CARE-H13"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "指定箇所の部分照合。後続改正・適用関係は未確定。",
+    "sourceRole": "law",
+    "reviewScope": "該当記載のみ",
+    "claimReviews": [
+      {
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "page": "care/housing/costs.html",
+        "topic": "保全金額",
+        "provision": "保全金額の定義",
+        "scope": "予定償却期間の残存期間相当額と500万円の低い方以上。個別の保証契約の範囲は確認が必要。",
+        "status": "official_search_excerpt_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa8020&dataType=0&pageNo=1"
+      }
+    ]
+  },
+  {
+    "id": "S75",
+    "title": "介護保険施設等におけるおむつ代に係る利用料の徴収について（改正新旧対照表）",
+    "url": "https://www.mhlw.go.jp/content/12300000/001227967.pdf",
+    "section": "別紙27・1ページ",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "指定箇所の部分照合。後続改正・適用関係は未確定。",
+    "sourceRole": "notice",
+    "reviewScope": "該当記載のみ",
+    "claimReviews": [
+      {
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "page": "care/housing/costs.html",
+        "topic": "おむつ代",
+        "provision": "新旧対照表の新欄第1項",
+        "scope": "介護医療院、地域密着型特養、介護予防短期入所等を含め、おむつ関連費用は保険給付対象で別途徴収不可。PDF画像確認済み。",
+        "status": "official_page_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001227967.pdf"
       }
     ]
   }
