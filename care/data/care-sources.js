@@ -1795,5 +1795,31 @@ window.CARE_SOURCES=[
         "currentVersionVerified": false
       }
     ]
+  },
+  {
+    "id": "S73",
+    "title": "指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7860&dataType=0&pageNo=1",
+    "section": "第74条第1・2項",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "公式検索結果の該当条文を確認。施行日と全文は未照合。",
+    "sourceRole": "law",
+    "reviewScope": "入居条件の部分照合",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "topic": "介護予防サービスの入居条件",
+        "provision": "第74条第1・2項",
+        "scope": "認知症・共同生活・主治医の診断書等による確認。",
+        "status": "official_search_excerpt_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   }
 ];
