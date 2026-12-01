@@ -471,6 +471,15 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "グループホーム",
+        "provision": "第90条第1項",
+        "scope": "住居ごと日中3対1常勤換算、夜勤1以上、宿直除外、3住居同一階隣接等の条件で事業所全体2以上",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -1053,7 +1062,27 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "特養の月額例",
+        "provision": "施設サービス自己負担の1ヶ月あたりの目安",
+        "scope": "要介護5・1割・30日、多床室109930円、ユニット型個室146980円、差37050円。単位告示は未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "補足給付所得資産区分",
+        "provision": "利用者負担の軽減について",
+        "scope": "第1～3段階の所得・資産額、82.65万円・120万円の境界。配偶者等の詳細要件は今回未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S48",
