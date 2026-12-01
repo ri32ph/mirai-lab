@@ -118,14 +118,14 @@ window.CARE_SOURCES=[
     "id": "S10",
     "title": "国土交通省・サービス付き高齢者向け住宅",
     "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
-    "section": "登録制度の概要（登録基準・事業者の義務）",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "登録制度の概要（本文20～29行）",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H01",
       "CARE-H02"
     ],
-    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+    "note": "国交省掲載本文を取得。状況把握・生活相談が必須。具体的な職員要件は未確認。"
   },
   {
     "id": "S11",
@@ -200,9 +200,9 @@ window.CARE_SOURCES=[
     "title": "有料老人ホームの設置運営標準指導指針",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
-    "section": "別表 有料老人ホームの類型",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "通知1、別添7(1)",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -212,7 +212,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+    "note": "厚労省掲載本文を取得。自治体指針の位置付け、提供サービスに応じた配置、夜間対応を確認。最新改正履歴未確認。"
   },
   {
     "id": "S17",
@@ -308,13 +308,13 @@ window.CARE_SOURCES=[
     "id": "S24",
     "title": "軽費老人ホームの設備及び運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
-    "section": "第2条 基本方針",
+    "section": "第1、5～7、11条第13項、12条",
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "厚労省掲載本文を取得。条例との関係、資格、専従、運営規程、夜間体制と例外、契約前説明を確認。類型別人数は未確認。"
   },
   {
     "id": "S25",
@@ -544,12 +544,27 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404&dataType=0&pageNo=3",
     "section": "第192条の2、第192条の4第1～6項",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "今回の検索結果で条文本文を取得し、基本サービス、委託、職種別配置、介護予防一体運営、宿直時間帯の例外を確認。現行施行版との最終照合は未完了。"
+    "note": "旧照合記録の原文取得の裏付け未確立。再確認対象。"
+  },
+  {
+    "id": "S43",
+    "title": "養護老人ホームの設備及び運営に関する基準",
+    "publisher": "e-Gov",
+    "url": "https://laws.e-gov.go.jp/law/341M50000100019",
+    "section": "第12条第1項第1～3号",
+    "effectiveAt": "2025-04-01",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H11",
+      "CARE-H13"
+    ],
+    "note": "検索結果の現行施行表示および条文抜粋で施設長、医師、生活相談員の配置を確認。残りの号、自治体条例は未確認。"
   }
 ];
