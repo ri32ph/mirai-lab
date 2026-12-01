@@ -284,13 +284,13 @@ window.CARE_SOURCES=[
     "id": "S22",
     "title": "認知症対応型共同生活介護",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group18.html",
-    "section": "利用条件・共同生活住居・日常生活費",
+    "section": "サービス概要・ここに注意",
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "取得した検索本文で認知症対象、5～9人、要支援1対象外を確認。地域要件の条文は未照合。"
   },
   {
     "id": "S23",
@@ -320,26 +320,26 @@ window.CARE_SOURCES=[
     "id": "S25",
     "title": "老人福祉法",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
-    "section": "第11条第1項",
+    "section": "第11条第1項第1号・第2号",
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "取得した条文で養護の措置要件と特養の例外的措置を確認。施行履歴未照合。"
   },
   {
     "id": "S26",
     "title": "高齢者向け住まい",
     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
-    "section": "5-2 対象者・5-3 相談先",
+    "section": "5-1、5-2、5-3",
     "articleIds": [
       "CARE-H10",
       "CARE-H11"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "取得した厚労省本文で両施設の目的、年齢、養護の両要件と相談先を確認。"
   },
   {
     "id": "S27",
@@ -458,5 +458,32 @@ window.CARE_SOURCES=[
       "CARE-H08"
     ],
     "note": "取得本文でⅠ型・Ⅱ型の利用者像と組合せを確認。"
+  },
+  {
+    "id": "S36",
+    "title": "調査の結果（用語の解説）",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/toukei/list/23-22d.html",
+    "section": "老人福祉施設 (2)",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H10"
+    ],
+    "note": "検索取得本文でA型、B型、ケアハウス、都市型の区分を確認。"
+  },
+  {
+    "id": "S37",
+    "title": "養護老人ホーム及び軽費老人ホーム・ケアハウスの概要",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12201000/001497173.pdf#page=2",
+    "section": "PDF2ページ",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H10",
+      "CARE-H11"
+    ],
+    "note": "検索取得本文で契約入居と措置入所、一部養護の契約入所を確認。費用数値は採用保留。"
   }
 ];
