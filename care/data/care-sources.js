@@ -491,26 +491,26 @@ window.CARE_SOURCES=[
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
     "section": "第2条第1～7項（取得範囲）",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "厚労省法令DBのHTMLを直接取得。第2条第1項各号、第2～6項および第7項冒頭を確認。第7項全体・附則・適用時期は未照合。"
+    "note": "過去の取得記録の裏付けを再確認するまで未照合扱い。"
   },
   {
     "id": "S39",
     "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準",
-    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404",
-    "section": "第175条（介護予防と一体運営の場合の基準を含む取得部分）",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404&dataType=0",
+    "section": "第175条第1～9項",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
     "articleIds": [
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "厚労省HTML直接取得、本文3089～3156行。3対0.9特例を含む。 附則・適用時期の最終照合は未実施。"
   },
   {
     "id": "S40",
@@ -544,13 +544,13 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404&dataType=0&pageNo=3",
     "section": "第192条の2、第192条の4第1～6項",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
     "articleIds": [
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "厚労省HTML直接取得、本文1115～1154行。 附則・適用時期の最終照合は未実施。"
   },
   {
     "id": "S43",
