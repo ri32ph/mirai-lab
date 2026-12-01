@@ -95,3 +95,13 @@
  .home .lab-card:nth-child(4),.home .lab-card:nth-child(5){grid-column:span 3;padding:32px 24px 180px;min-height:365px}
  .home .lab-card .audience-art,.home .lab-card:nth-child(4) .audience-art,.home .lab-card:nth-child(5) .audience-art{width:65%;height:175px}
 }
+
+/* テーマ別ガイド：PCでは3列、狭い画面では2列・1列 */
+@media screen and (min-width:1250px){.home .medical-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media screen and (max-width:760px){.home .medical-grid{grid-template-columns:1fr}}
+/* 開いている困りごとカードを強調 */
+.home .concern-card[open]{box-shadow:0 8px 20px rgba(69,63,57,.08);border-width:2px}
+/* スマホでナビゲーションが折り返しすぎて高くなるのを防ぐ */
+@media screen and (max-width:760px){
+  .home>header nav{display:flex;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px;white-space:nowrap}
+}
