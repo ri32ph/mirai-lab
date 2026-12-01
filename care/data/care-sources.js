@@ -190,5 +190,84 @@ window.CARE_SOURCES=[
       "CARE-H04"
     ],
     "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+  },
+  {
+    "id": "S16",
+    "title": "有料老人ホームの設置運営標準指導指針",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
+    "section": "別表・健康型の定義",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H05"
+    ],
+    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+  },
+  {
+    "id": "S17",
+    "title": "指定介護老人福祉施設等の入所に関する指針の一部改正（令和5年4月7日）",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
+    "section": "特例入所と優先入所",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+  },
+  {
+    "id": "S18",
+    "title": "特例入所の手続き",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/001085558.pdf#page=8",
+    "section": "PDF8ページ・申込み受付・市町村関与",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+  },
+  {
+    "id": "S19",
+    "title": "介護老人保健施設の基準の解釈通知",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1&pageNo=1",
+    "section": "入退所・少なくとも3か月ごとの検討",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H07"
+    ],
+    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+  },
+  {
+    "id": "S20",
+    "title": "介護医療院公式サイト",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
+    "section": "役割・施設類型",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H07",
+      "CARE-H08"
+    ],
+    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+  },
+  {
+    "id": "S21",
+    "title": "介護医療院の人員、施設及び設備並びに運営に関する基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230&dataType=0",
+    "section": "第3条・Ⅰ型Ⅱ型療養床",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H08"
+    ],
+    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
   }
 ];
