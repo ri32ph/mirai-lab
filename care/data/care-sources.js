@@ -623,15 +623,15 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
     "section": "高額介護サービス費",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "厚労省介護サービス情報公表システム費用解説の検索取得本文を確認。制度概要・補足給付・高額介護・合算制度。所得基準の異なる取得版あり、適用時期は未照合。"
   },
   {
     "id": "S48",
