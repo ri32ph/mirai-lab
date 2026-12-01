@@ -119,13 +119,13 @@ window.CARE_SOURCES=[
     "title": "国土交通省・サービス付き高齢者向け住宅",
     "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
     "section": "登録制度の概要（本文20～29行）",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02"
     ],
-    "note": "国交省掲載本文を取得。状況把握・生活相談が必須。具体的な職員要件は未確認。"
+    "note": "以前の原文照合記録は裏付け未確立。再照合対象。"
   },
   {
     "id": "S11",
@@ -201,8 +201,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
     "section": "通知1、別添7(1)",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -212,7 +212,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "厚労省掲載本文を取得。自治体指針の位置付け、提供サービスに応じた配置、夜間対応を確認。最新改正履歴未確認。"
+    "note": "以前の原文照合記録は裏付け未確立。再照合対象。"
   },
   {
     "id": "S17",
@@ -308,13 +308,13 @@ window.CARE_SOURCES=[
     "id": "S24",
     "title": "軽費老人ホームの設備及び運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
-    "section": "第1、5～7、11条第13項、12条",
+    "section": "第1条、第11条第1～13項、第12条第1項",
     "articleIds": [
       "CARE-H10"
     ],
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
-    "note": "厚労省掲載本文を取得。条例との関係、資格、専従、運営規程、夜間体制と例外、契約前説明を確認。類型別人数は未確認。"
+    "note": "厚労省法令等データベース本文の第11条全13項を取得。一般入所者の区分、配置、常勤換算、例外、夜間体制を確認。類型別規定と最新施行版は追加確認。"
   },
   {
     "id": "S25",
@@ -559,12 +559,12 @@ window.CARE_SOURCES=[
     "url": "https://laws.e-gov.go.jp/law/341M50000100019",
     "section": "第12条第1項第1～3号",
     "effectiveAt": "2025-04-01",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H11",
       "CARE-H13"
     ],
-    "note": "検索結果の現行施行表示および条文抜粋で施設長、医師、生活相談員の配置を確認。残りの号、自治体条例は未確認。"
+    "note": "以前の原文照合記録は裏付け未確立。再照合対象。"
   }
 ];
