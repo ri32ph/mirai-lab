@@ -312,9 +312,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録を再確認する必要あり。"
   },
   {
     "id": "S25",
@@ -490,14 +490,14 @@ window.CARE_SOURCES=[
     "id": "S38",
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
-    "section": "第2条第1項・第2項",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "section": "第2条第1～7項（取得範囲）",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
     "articleIds": [
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "厚労省法令DBのHTMLを直接取得。第2条第1項各号、第2～6項および第7項冒頭を確認。第7項全体・附則・適用時期は未照合。"
   },
   {
     "id": "S39",
@@ -786,9 +786,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録を再確認する必要あり。"
   },
   {
     "id": "S59",
@@ -799,9 +799,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録を再確認する必要あり。"
   },
   {
     "id": "S60",
@@ -812,9 +812,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録を再確認する必要あり。"
   },
   {
     "id": "S61",
@@ -825,8 +825,8 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録を再確認する必要あり。"
   }
 ];
