@@ -308,13 +308,13 @@ window.CARE_SOURCES=[
     "id": "S24",
     "title": "軽費老人ホームの設備及び運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
-    "section": "第13条",
+    "section": "第11条第1項第1・2号、第13項、第13条、附則B型第14条",
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "過去の取得記録を再確認する必要あり。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回の実際の検索取得本文で記載を確認。介護職員人数区分全体、適用時期は未照合。"
   },
   {
     "id": "S25",
@@ -491,13 +491,13 @@ window.CARE_SOURCES=[
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
     "section": "第2条第1～7項",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "厚労省HTML直接取得、84～121行確認。附則・適用時期未照合。"
+    "note": "過去の取得根拠未確認。再照合待ち。"
   },
   {
     "id": "S39",
@@ -863,12 +863,12 @@ window.CARE_SOURCES=[
     "title": "認知症対応型共同生活介護の概要・基準",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12300000/001496639.pdf#page=119",
-    "section": "PDF119ページ 人員配置",
+    "section": "PDF119ページ 人員配置と夜勤例外",
     "articleIds": [
       "CARE-H09"
     ],
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
-    "note": "検索取得ページで日中・夜間の基本配置を確認。例外の全文未確認。"
+    "note": "今回の実際の検索取得PDFページ本文で夜勤例外を確認。省令本文未照合。"
   }
 ];
