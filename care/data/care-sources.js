@@ -566,5 +566,38 @@ window.CARE_SOURCES=[
       "CARE-H13"
     ],
     "note": "以前の原文照合記録は裏付け未確立。再照合対象。"
+  },
+  {
+    "id": "S44",
+    "title": "通所介護等における日常生活に要する費用の取扱いについて",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
+    "section": "平成12年3月30日老企第54号、④⑤",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H12"
+    ],
+    "note": "検索取得抜粋でおむつ関連費用と特養の通常の私物洗濯代の別途徴収不可を確認。介護医療院創設前の通知。"
+  },
+  {
+    "id": "S45",
+    "title": "介護サービス関係Q&A集",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001751840.pdf#page=22",
+    "section": "PDF22ページ、No.370",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H04",
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H09",
+      "CARE-H12"
+    ],
+    "note": "検索取得表のNo.370でおむつパッド代、施設サービス等と認知症共同生活介護・特定施設の区別を確認。PDF全体未照合。"
   }
 ];
