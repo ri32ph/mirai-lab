@@ -200,7 +200,7 @@ window.CARE_SOURCES=[
     "title": "有料老人ホームの設置運営標準指導指針",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
-    "section": "通知2(1)(2)、4(2)(3)、別添1 用語の定義",
+    "section": "別表 有料老人ホームの類型",
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
     "articleIds": [
@@ -212,7 +212,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "厚労省通知本文1ページ目を取得。有料老人ホームの定義、サ高住との重複、外部サービス選択の尊重を確認。別表の健康型定義と最新改正は未照合。"
+    "note": "検索取得した別表本文で一般型・外部サービス利用型・住宅型・健康型を照合。通知全体と最新改正履歴の照合は未完了。"
   },
   {
     "id": "S17",
@@ -406,5 +406,20 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "checkedAt": null,
     "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+  },
+  {
+    "id": "S32",
+    "title": "国土交通省・厚生労働省関係高齢者の居住の安定確保に関する法律施行規則",
+    "publisher": "e-Gov 法令検索",
+    "url": "https://laws.e-gov.go.jp/law/423M60000900002",
+    "section": "第3条",
+    "effectiveAt": "2025-10-01",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "articleIds": [
+      "CARE-H02",
+      "CARE-H12"
+    ],
+    "note": "現行施行表示と第3条の検索取得本文を照合。生涯活躍のまちの例外を含む。"
   }
 ];
