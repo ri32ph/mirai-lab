@@ -272,13 +272,13 @@ window.CARE_SOURCES=[
     "title": "介護医療院の人員、施設及び設備並びに運営に関する基準",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
-    "section": "第4条第1項第1～5号",
+    "section": "第4条第1～4項",
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "今回web検索で取得した厚労省法令DBの条文抜粋を確認。附則・例外全体は未照合。"
+    "note": "2026-12-01 web検索で厚労省条文本文取得。附則・例外全体未照合。"
   },
   {
     "id": "S22",
@@ -491,13 +491,13 @@ window.CARE_SOURCES=[
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
     "section": "第2条第1項第1～5号",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "今回web検索で取得した厚労省法令DBの条文抜粋を確認。附則・例外全体は未照合。"
+    "note": "過去の取得記録を再確認するまで未照合。"
   },
   {
     "id": "S39",
@@ -840,8 +840,22 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録を再確認するまで未照合。"
+  },
+  {
+    "id": "S62",
+    "title": "指定介護老人福祉施設の人員、設備及び運営に関する基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999406&dataType=0&pageNo=1",
+    "section": "第2条",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H13"
+    ],
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
-    "note": "今回web検索で取得した厚労省法令DBの条文抜粋を確認。附則・例外全体は未照合。"
+    "note": "2026-12-01 web検索取得条文で第2条第1～10項を確認。附則等未照合。"
   }
 ];
