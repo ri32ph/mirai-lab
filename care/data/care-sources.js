@@ -269,5 +269,66 @@ window.CARE_SOURCES=[
       "CARE-H08"
     ],
     "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+  },
+  {
+    "id": "S22",
+    "title": "認知症対応型共同生活介護",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group18.html",
+    "section": "利用条件・共同生活住居・日常生活費",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+  },
+  {
+    "id": "S23",
+    "title": "指定地域密着型サービスの人員、設備及び運営に関する基準",
+    "url": "https://laws.e-gov.go.jp/document?lawid=418M60000100034",
+    "section": "第89・93・94条",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+  },
+  {
+    "id": "S24",
+    "title": "軽費老人ホームの設備及び運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
+    "section": "第2条 基本方針",
+    "articleIds": [
+      "CARE-H10"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+  },
+  {
+    "id": "S25",
+    "title": "老人福祉法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
+    "section": "第11条第1項",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+  },
+  {
+    "id": "S26",
+    "title": "高齢者向け住まい",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+    "section": "5-2 対象者・5-3 相談先",
+    "articleIds": [
+      "CARE-H10",
+      "CARE-H11"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
   }
 ];
