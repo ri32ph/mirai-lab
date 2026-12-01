@@ -66,6 +66,18 @@ window.CARE_SOURCES=[
     "reviewScope": "未確定",
     "relatedSourceIds": [
       "S26"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H01",
+        "topic": "住まいの制度",
+        "provision": "1.高齢者向け住まいについて",
+        "scope": "有料老人ホームの届出、サ高住の登録制度",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
     ]
   },
   {
@@ -189,7 +201,19 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H02",
+        "topic": "登録基準",
+        "provision": "登録制度の概要",
+        "scope": "バリアフリー、状況把握・生活相談、前払家賃等の返還・保全措置",
+        "checkedUrl": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S11",
@@ -286,7 +310,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。 旧版掲載ページとして保持。令和6年12月6日改正の別表はS80を参照。",
     "sourceRole": "notice",
     "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
     "claimReviews": [
@@ -1423,7 +1447,19 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "qa",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H02",
+        "topic": "同居者",
+        "provision": "FAQ262",
+        "scope": "特別な理由による知事認定の例。検索抜粋のみ",
+        "checkedUrl": "https://www.satsuki-jutaku.mlit.go.jp/faq/262.html",
+        "status": "official_search_excerpt_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S55",
@@ -2086,6 +2122,66 @@ window.CARE_SOURCES=[
         "scope": "家族等による推定意思を尊重し、推定できない場合には本人の最善をチームで検討。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc6915&dataType=1&pageNo=1",
         "status": "official_search_excerpt_checked"
+      }
+    ]
+  },
+  {
+    "id": "S80",
+    "title": "有料老人ホームの類型・表示事項（令和6年12月6日改正の別表）",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/001347959.pdf",
+    "section": "別表1ページ",
+    "sourceRole": "guideline",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "reviewScope": "公式掲載PDF第1ページの原本画像と本文照合。後続改正の全履歴は未確認。",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H01",
+        "topic": "類型",
+        "provision": "別表1ページ",
+        "scope": "有料老人ホームの類型の違い",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H03",
+        "topic": "類型",
+        "provision": "別表1ページ",
+        "scope": "住宅型は本人選択による居宅サービス利用",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H04",
+        "topic": "類型",
+        "provision": "別表1ページ",
+        "scope": "一般型と外部サービス利用型の区別",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H05",
+        "topic": "類型",
+        "provision": "別表1ページ",
+        "scope": "介護必要時の契約解除・退去",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   }
