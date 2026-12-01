@@ -1516,5 +1516,73 @@ window.CARE_SOURCES=[
         "currentVersionVerified": false
       }
     ]
+  },
+  {
+    "id": "S68",
+    "title": "社会福祉士及び介護福祉士法施行規則",
+    "url": "https://laws.e-gov.go.jp/law/362M50000100049",
+    "publisher": "厚生労働省",
+    "sourceRole": "law",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "reviewScope": "提供資料部分照合",
+    "note": "現行性・リンク未確認",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H15",
+        "topic": "喀痰吸引等の範囲",
+        "provision": "第1条",
+        "scope": "5行為",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H15",
+        "topic": "登録喀痰吸引等事業者",
+        "provision": "第26条の3第1・2号",
+        "scope": "医師文書指示、定期確認、情報共有・役割分担",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S69",
+    "title": "原則として医行為ではない行為に関するガイドライン（2025年3月）",
+    "url": "https://www.jeri.co.jp/report/elderlyhealth-r6",
+    "publisher": "日本経済研究所（令和6年度老人保健健康増進等事業）",
+    "sourceRole": "guideline",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "reviewScope": "提供資料部分照合",
+    "note": "現行性・リンク未確認",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H15",
+        "topic": "服薬介助",
+        "provision": "p107・総論",
+        "scope": "安定状態、連続観察不要、専門的配慮不要、具体的依頼と処方・服薬指導・看護指導",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H15",
+        "topic": "インスリン自己注射支援",
+        "provision": "p37–38",
+        "scope": "声かけ、見守り、手渡し、本人測定値・本人設定目盛の指示との照合、針抜去処分除外",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   }
 ];
