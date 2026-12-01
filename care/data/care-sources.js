@@ -1548,6 +1548,16 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "page": "care/housing/staffing.html",
+        "topic": "特養の常勤換算・看護職員",
+        "provision": "第2条第1～6項",
+        "scope": "看護介護合計3対1、看護職員の段階基準、原則前年度平均、勤務延時間による換算、看護職員のうち1人以上常勤。条文本文取得。特例・後続改正は未照合。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999406&dataType=0&pageNo=1",
+        "status": "official_page_checked"
       }
     ]
   },
@@ -1898,6 +1908,62 @@ window.CARE_SOURCES=[
         "scope": "介護医療院、地域密着型特養、介護予防短期入所等を含め、おむつ関連費用は保険給付対象で別途徴収不可。PDF画像確認済み。",
         "status": "official_page_checked",
         "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001227967.pdf"
+      }
+    ]
+  },
+  {
+    "id": "S76",
+    "title": "労働基準法施行規則",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=73023000",
+    "section": "第23条",
+    "publisher": "厚生労働省",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "sourceRole": "law",
+    "reviewScope": "検索結果で条文該当箇所確認",
+    "articleIds": [
+      "CARE-H13"
+    ],
+    "claimReviews": [
+      {
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "page": "care/housing/staffing.html",
+        "topic": "宿日直",
+        "provision": "第23条",
+        "scope": "断続的宿日直の許可規定。個別施設での許可・業務範囲は未確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=73023000",
+        "status": "official_search_excerpt_checked"
+      }
+    ]
+  },
+  {
+    "id": "S77",
+    "title": "協力医療機関連携体制の構築に係る改正と加算概要（令和6年度介護報酬改定）",
+    "url": "https://www.mhlw.go.jp/content/12300000/001748711.pdf#page=5",
+    "section": "5ページ",
+    "publisher": "厚生労働省",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "sourceRole": "explanation",
+    "reviewScope": "検索結果とPDF抽出本文の部分照合。画像取得失敗。",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H12",
+      "CARE-H13"
+    ],
+    "claimReviews": [
+      {
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "page": "care/housing/staffing.html",
+        "topic": "協力医療機関の連携強化",
+        "provision": "令和6年度改定概要",
+        "scope": "介護保険施設等の相談・診療・入院受入体制に関する改定と3年間の経過措置。個別施設の適用条文と後続改正は未照合。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001748711.pdf#page=5",
+        "status": "official_search_excerpt_checked"
       }
     ]
   }
