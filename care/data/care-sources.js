@@ -5,7 +5,8 @@ window.CARE_SOURCES=[
     "url": "https://www.mhlw.go.jp/",
     "verificationStatus": "candidate",
     "section": null,
-    "checkedAt": null
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S02",
@@ -13,7 +14,8 @@ window.CARE_SOURCES=[
     "url": "https://www.kaigokensaku.mhlw.go.jp/",
     "verificationStatus": "candidate",
     "section": null,
-    "checkedAt": null
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S03",
@@ -21,7 +23,8 @@ window.CARE_SOURCES=[
     "url": "https://www.satsuki-jutaku.jp/",
     "verificationStatus": "candidate",
     "section": null,
-    "checkedAt": null
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S04",
@@ -29,7 +32,8 @@ window.CARE_SOURCES=[
     "url": "https://laws.e-gov.go.jp/",
     "verificationStatus": "candidate",
     "section": null,
-    "checkedAt": null
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S05",
@@ -39,7 +43,6 @@ window.CARE_SOURCES=[
     "section": "関係法令・標準指導指針へのリンク",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "retrievedAt": "2026-12-01",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -49,7 +52,8 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13",
       "CARE-H14"
-    ]
+    ],
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S06",
@@ -57,9 +61,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12300000/001562434.pdf#page=97",
     "section": "令和6年12月6日改正との記載、契約・類型・情報開示の概要",
-    "verificationStatus": "partial",
+    "verificationStatus": "candidate",
     "checkedAt": null,
-    "retrievedAt": "2026-12-01",
     "articleIds": [
       "CARE-H02",
       "CARE-H03",
@@ -68,7 +71,8 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13",
       "CARE-H14"
-    ]
+    ],
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S07",
@@ -76,12 +80,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/10802000/001101622.pdf#page=12",
     "section": "1 医療・ケアの在り方① 本人の意思決定・繰り返す話し合い",
-    "verificationStatus": "partial",
+    "verificationStatus": "candidate",
     "checkedAt": null,
-    "retrievedAt": "2026-12-01",
     "articleIds": [
       "CARE-H16"
-    ]
+    ],
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S08",
@@ -89,12 +93,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/newpage_02783.html",
     "section": "平成30年3月改訂ガイドラインの案内",
-    "verificationStatus": "partial",
+    "verificationStatus": "candidate",
     "checkedAt": null,
-    "retrievedAt": "2026-12-01",
     "articleIds": [
       "CARE-H16"
-    ]
+    ],
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S09",
@@ -104,32 +108,32 @@ window.CARE_SOURCES=[
     "section": "ガイドラインへのリンク（本文未照合）",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "retrievedAt": "2026-12-01",
     "articleIds": [
       "CARE-H09",
       "CARE-H16"
-    ]
+    ],
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S10",
     "title": "国土交通省・サービス付き高齢者向け住宅",
     "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
     "section": "登録制度の概要・登録基準",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02"
     ],
-    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S11",
     "title": "介護サービス情報公表システム・サ高住について",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish_sumai/",
     "section": "有料老人ホームとの関係・介護保険利用・契約",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -137,59 +141,59 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S12",
     "title": "介護サービス情報公表システム・生活関連情報",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish_seikatsu/",
     "section": "有料老人ホームの類型",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H03",
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S13",
     "title": "介護サービス情報公表システム・特定施設入居者生活介護",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group17.html",
     "section": "サービス内容・外部サービス利用型・費用",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S14",
     "title": "サ高住登録制度の概要",
     "url": "https://www.mlit.go.jp/jutakukentiku/house/content/001863762.pdf#page=16",
     "section": "PDF16ページ・入居者要件と登録基準",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H02"
     ],
-    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S15",
     "title": "外部サービス利用型特定施設入居者生活介護の概要",
     "url": "https://www.mhlw.go.jp/content/12300000/001763608.pdf#page=33",
     "section": "PDF33ページ・対象施設・人員基準",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H04"
     ],
-    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S16",
@@ -197,12 +201,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
     "section": "別表・健康型の定義",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H05"
     ],
-    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S17",
@@ -210,12 +214,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
     "section": "特例入所と優先入所",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S18",
@@ -223,12 +227,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/001085558.pdf#page=8",
     "section": "PDF8ページ・申込み受付・市町村関与",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S19",
@@ -236,12 +240,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1&pageNo=1",
     "section": "入退所・少なくとも3か月ごとの検討",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S20",
@@ -249,13 +253,13 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
     "section": "役割・施設類型",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H07",
       "CARE-H08"
     ],
-    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S21",
@@ -263,12 +267,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230&dataType=0",
     "section": "第3条・Ⅰ型Ⅱ型療養床",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "該当箇所の公開原文・抜粋を確認。全文および最新改正の照合は未完了。"
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S22",
@@ -278,9 +282,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S23",
@@ -290,9 +294,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S24",
@@ -302,9 +306,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S25",
@@ -314,9 +318,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S26",
@@ -327,9 +331,9 @@ window.CARE_SOURCES=[
       "CARE-H10",
       "CARE-H11"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S27",
@@ -341,9 +345,9 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H15"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S28",
@@ -354,9 +358,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S29",
@@ -367,9 +371,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S30",
@@ -380,9 +384,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   },
   {
     "id": "S31",
@@ -393,8 +397,8 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
   }
 ];
