@@ -102,7 +102,36 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "guideline",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H16",
+        "topic": "看取り・治療方針",
+        "provision": "1①～③",
+        "scope": "本人の意思、医学的妥当性、苦痛緩和・総合的支援",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H16",
+        "topic": "ACP・意思決定",
+        "provision": "2(1)①～③",
+        "scope": "本人意思を基本、繰り返す話し合い、文書記録",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H16",
+        "topic": "意思確認困難",
+        "provision": "2(2)①～④・2(3)",
+        "scope": "推定意思、本人の最善、文書記録、合意困難時の専門家協議",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S08",
@@ -689,7 +718,18 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "guideline",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H16",
+        "topic": "DNARの範囲",
+        "provision": "勧告1～4・注1～4",
+        "scope": "心停止時のみ、他の治療は別個に検討、繰り返す評価。学会公式ページ2026-12-02閲覧。",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S32",
