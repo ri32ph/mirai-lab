@@ -119,13 +119,13 @@ window.CARE_SOURCES=[
     "title": "国土交通省・サービス付き高齢者向け住宅",
     "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
     "section": "登録制度の概要（登録基準・事業者の義務）",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02"
     ],
-    "note": "国交省公式ページ本文取得。登録制度、住宅基準、状況把握・生活相談、契約説明を確認。入居年齢・最新法令は未照合。"
+    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
   },
   {
     "id": "S11",
@@ -201,8 +201,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
     "section": "別表 有料老人ホームの類型",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -212,7 +212,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "検索取得した別表本文で一般型・外部サービス利用型・住宅型・健康型を照合。通知全体と最新改正履歴の照合は未完了。"
+    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
   },
   {
     "id": "S17",
@@ -220,12 +220,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
     "section": "令和5年4月7日通知・冒頭",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "取得本文で原則要介護3以上、要介護1・2の特例、必要性による優先入所を確認。 最新改正・全文は未照合。"
+    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
   },
   {
     "id": "S18",
@@ -233,12 +233,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/001085558.pdf#page=7",
     "section": "別紙2(1)",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "取得本文で特例入所の4つの考慮事情を確認。 最新改正・全文は未照合。"
+    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
   },
   {
     "id": "S19",
@@ -246,12 +246,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1",
     "section": "入退所（五）",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "取得本文で早期・適宜・少なくとも3か月ごとの在宅復帰検討を確認。 最新改正・全文は未照合。"
+    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
   },
   {
     "id": "S20",
@@ -259,26 +259,26 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000196478.html",
     "section": "2.介護医療院について",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H07",
       "CARE-H08"
     ],
-    "note": "取得本文で長期療養・医療・生活施設としての役割を確認。 最新改正・全文は未照合。"
+    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
   },
   {
     "id": "S21",
     "title": "介護医療院の人員、施設及び設備並びに運営に関する基準",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230&dataType=0",
-    "section": "第3条・Ⅰ型Ⅱ型療養床",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "第3条第2号・第3号",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "今回取得した厚労省掲載本文でⅠ型・Ⅱ型療養床の定義を確認。改正履歴・他条文は未照合。"
   },
   {
     "id": "S22",
@@ -414,25 +414,49 @@ window.CARE_SOURCES=[
     "url": "https://laws.e-gov.go.jp/law/423M60000900002",
     "section": "第3条",
     "effectiveAt": "2025-10-01",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "verified",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H02",
       "CARE-H12"
     ],
-    "note": "現行施行表示と第3条の検索取得本文を照合。生涯活躍のまちの例外を含む。"
+    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
   },
   {
     "id": "S33",
     "title": "介護サービス情報公表システム：介護医療院",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group26.html",
     "section": "サービス概要・ここに注意・利用者負担",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "取得本文で要支援利用不可、要介護1～5、費用構成を確認。法令・報酬詳細は未照合。"
+    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+  },
+  {
+    "id": "S34",
+    "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
+    "url": "https://laws.e-gov.go.jp/law/411M50000100040",
+    "section": "第8条第1項・第2項",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H07"
+    ],
+    "note": "検索取得条文で対象者と優先入所の規定を確認。施行版・改正履歴は未照合。"
+  },
+  {
+    "id": "S35",
+    "title": "介護医療院とは",
+    "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
+    "section": "施設類型について",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H08"
+    ],
+    "note": "取得本文でⅠ型・Ⅱ型の利用者像と組合せを確認。"
   }
 ];
