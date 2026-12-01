@@ -273,12 +273,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
     "section": "第4条第1項第1～5号、第2～4項",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "今回の検索取得条文で医師・薬剤師・看護・介護・リハ職配置と常勤換算を確認。第3条および例外規定全文は再照合対象。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S22",
@@ -288,9 +288,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "取得した検索本文で認知症対象、5～9人、要支援1対象外を確認。地域要件の条文は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S23",
@@ -324,9 +324,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "取得した条文で養護の措置要件と特養の例外的措置を確認。施行履歴未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S26",
@@ -337,9 +337,9 @@ window.CARE_SOURCES=[
       "CARE-H10",
       "CARE-H11"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "取得した厚労省本文で両施設の目的、年齢、養護の両要件と相談先を確認。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S27",
@@ -439,25 +439,25 @@ window.CARE_SOURCES=[
     "id": "S34",
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://laws.e-gov.go.jp/law/411M50000100040",
-    "section": "第8条第1項・第2項",
+    "section": "第2条",
     "checkedAt": "2026-12-01",
     "verificationStatus": "partial",
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "検索取得条文で対象者と優先入所の規定を確認。施行版・改正履歴は未照合。"
+    "note": "今回取得したe-Gov条文で基本配置を確認。第8条は再照合対象。"
   },
   {
     "id": "S35",
     "title": "介護医療院とは",
     "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
     "section": "施設類型について",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "取得本文でⅠ型・Ⅱ型の利用者像と組合せを確認。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S36",
@@ -465,12 +465,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/toukei/list/23-22d.html",
     "section": "老人福祉施設 (2)",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H10"
     ],
-    "note": "検索取得本文でA型、B型、ケアハウス、都市型の区分を確認。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S37",
@@ -478,38 +478,64 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12201000/001497173.pdf#page=2",
     "section": "PDF2ページ",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H10",
       "CARE-H11"
     ],
-    "note": "検索取得本文で契約入居と措置入所、一部養護の契約入所を確認。費用数値は採用保留。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S38",
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
-    "section": "第2条第1項第1～5号、第2項",
+    "section": "第2条第1項・第2項",
     "checkedAt": "2026-12-01",
     "verificationStatus": "partial",
     "articleIds": [
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "検索取得条文で配置基準を確認。例外・改正履歴未照合。"
+    "note": "今回取得した厚労省掲載条文で医師、薬剤師、看護介護職員、リハ職の基本配置を確認。例外・全文未照合。"
   },
   {
     "id": "S39",
     "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404",
     "section": "第175条（介護予防と一体運営の場合の基準を含む取得部分）",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "検索取得条文で生活相談員、看護・介護職員配置、要支援者の換算係数0.3を確認。例外・全文未照合。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+  },
+  {
+    "id": "S40",
+    "title": "介護老人福祉施設の基準（第260回介護給付費分科会資料1）",
+    "url": "https://www.mhlw.go.jp/content/12300000/001765516.pdf#page=44",
+    "section": "44ページ・人員基準",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H13"
+    ],
+    "note": "検索取得本文で2026年7月9日資料の基本人員基準確認。PDF全体未確認。"
+  },
+  {
+    "id": "S41",
+    "title": "指定地域密着型サービスの事業の人員、設備及び運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0",
+    "section": "第90条第1項、第93条第2・3項",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H09",
+      "CARE-H13"
+    ],
+    "note": "今回取得した条文で日中・夜間配置、3住居の例外、定員と居室を確認。全文・改正履歴未確認。"
   }
 ];
