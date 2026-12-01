@@ -330,5 +330,71 @@ window.CARE_SOURCES=[
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
     "note": "検索結果に表示された該当原文を確認。全文・改正履歴・自治体基準は未照合。"
+  },
+  {
+    "id": "S27",
+    "title": "原則として医行為ではない行為について",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/gensoku_ikoui.html",
+    "section": "通知一覧・医療職との連携",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H13",
+      "CARE-H15"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+  },
+  {
+    "id": "S28",
+    "title": "医政発1226第12号（令和7年12月26日）",
+    "url": "https://www.mhlw.go.jp/content/001624372.pdf#page=1",
+    "section": "1ページ・個別判断と安全確保",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+  },
+  {
+    "id": "S29",
+    "title": "医政発1201第4号（令和4年12月1日）",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7177&dataType=1",
+    "section": "別紙1・2、注記：インスリン自己注射支援と医学的判断",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+  },
+  {
+    "id": "S30",
+    "title": "医政発第0726005号（平成17年7月26日）",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb2895&dataType=1&pageNo=1",
+    "section": "注2・3：病状、異常値、研修",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
+  },
+  {
+    "id": "S31",
+    "title": "DNAR指示のあり方についての勧告",
+    "url": "https://www.jsicm.org/publication/kankoku_dnar.html",
+    "section": "勧告1～4・注1",
+    "publisher": "日本集中治療医学会",
+    "articleIds": [
+      "CARE-H16"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公開原文抜粋と照合。全文・個別行為の条件・最新改訂は別途確認。"
   }
 ];
