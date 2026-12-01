@@ -870,5 +870,19 @@ window.CARE_SOURCES=[
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
     "note": "今回の実際の検索取得PDFページ本文で夜勤例外を確認。省令本文未照合。"
+  },
+  {
+    "id": "S64",
+    "title": "介護保険最新情報Vol.1486 老老発0327第1号",
+    "publisher": "厚生労働省",
+    "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/0331124858172/ksvol.1486.pdf",
+    "section": "PDF2～3ページ、通知本文及び新旧対照表7(2)",
+    "articleIds": [
+      "CARE-H07"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "effectiveAt": "2026-06-01",
+    "note": "WAM NET掲載通知の検索取得本文で適用日と変更3項目を確認。省略された例外は未照合。"
   }
 ];
