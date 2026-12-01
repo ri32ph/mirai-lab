@@ -573,14 +573,14 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
     "section": "平成12年3月30日老企第54号、④⑤",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "検索取得本文で記1・2、別紙(6)①②④⑤、別添Q&A問1～8を確認。改正履歴・現行適用範囲は未照合。"
   },
   {
     "id": "S45",
@@ -588,8 +588,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12300000/001751840.pdf#page=22",
     "section": "PDF22ページ、No.370",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
     "articleIds": [
       "CARE-H04",
       "CARE-H06",
@@ -598,7 +598,7 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "検索取得PDF22ページ No.370・371確認。介護医療院個別規定は未照合。"
   },
   {
     "id": "S46",
