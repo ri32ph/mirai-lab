@@ -271,14 +271,14 @@ window.CARE_SOURCES=[
     "id": "S21",
     "title": "介護医療院の人員、施設及び設備並びに運営に関する基準",
     "publisher": "厚生労働省",
-    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230&dataType=0",
-    "section": "第3条第2号・第3号",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
+    "section": "第4条第1項第1～5号、第2～4項",
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "今回取得した厚労省掲載本文でⅠ型・Ⅱ型療養床の定義を確認。改正履歴・他条文は未照合。"
+    "note": "今回の検索取得条文で医師・薬剤師・看護・介護・リハ職配置と常勤換算を確認。第3条および例外規定全文は再照合対象。"
   },
   {
     "id": "S22",
@@ -485,5 +485,31 @@ window.CARE_SOURCES=[
       "CARE-H11"
     ],
     "note": "検索取得本文で契約入居と措置入所、一部養護の契約入所を確認。費用数値は採用保留。"
+  },
+  {
+    "id": "S38",
+    "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
+    "section": "第2条第1項第1～5号、第2項",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H07",
+      "CARE-H13"
+    ],
+    "note": "検索取得条文で配置基準を確認。例外・改正履歴未照合。"
+  },
+  {
+    "id": "S39",
+    "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404",
+    "section": "第175条（介護予防と一体運営の場合の基準を含む取得部分）",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H04",
+      "CARE-H13"
+    ],
+    "note": "検索取得条文で生活相談員、看護・介護職員配置、要支援者の換算係数0.3を確認。例外・全文未照合。"
   }
 ];
