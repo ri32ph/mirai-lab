@@ -6,7 +6,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S02",
@@ -15,7 +15,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S03",
@@ -24,7 +24,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S04",
@@ -33,7 +33,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S05",
@@ -53,7 +53,7 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S06",
@@ -72,7 +72,7 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S07",
@@ -85,7 +85,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S08",
@@ -93,12 +93,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/newpage_02783.html",
     "section": "人生会議の定義・繰り返し話し合い共有",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H16"
     ],
-    "note": "公式HTML本文を今回取得し該当記載を照合。関連資料・最新版の網羅性は未確認。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S09",
@@ -112,7 +112,7 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H16"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S10",
@@ -125,7 +125,7 @@ window.CARE_SOURCES=[
       "CARE-H01",
       "CARE-H02"
     ],
-    "note": "以前の原文照合記録は裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S11",
@@ -141,7 +141,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S12",
@@ -156,7 +156,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S13",
@@ -169,7 +169,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S14",
@@ -181,7 +181,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H02"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S15",
@@ -193,7 +193,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H04"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S16",
@@ -212,7 +212,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "以前の原文照合記録は裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S17",
@@ -225,7 +225,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S18",
@@ -238,7 +238,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S19",
@@ -251,7 +251,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S20",
@@ -265,7 +265,7 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H08"
     ],
-    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S21",
@@ -278,7 +278,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S22",
@@ -290,7 +290,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S23",
@@ -302,7 +302,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S24",
@@ -314,7 +314,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文取得を裏付ける記録がないため未照合に訂正。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S25",
@@ -326,7 +326,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S26",
@@ -339,7 +339,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S27",
@@ -353,7 +353,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "前回の原文取得記録は再確認が必要。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S28",
@@ -366,7 +366,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "前回の原文取得記録は再確認が必要。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S29",
@@ -379,7 +379,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S30",
@@ -392,7 +392,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S31",
@@ -403,9 +403,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "公式HTML本文を今回取得し該当記載を照合。関連資料・最新版の網羅性は未確認。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S32",
@@ -420,7 +420,7 @@ window.CARE_SOURCES=[
       "CARE-H02",
       "CARE-H12"
     ],
-    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S33",
@@ -433,7 +433,7 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "過去の照合記録の裏付けが未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S34",
@@ -445,7 +445,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S35",
@@ -457,7 +457,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S36",
@@ -470,7 +470,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S37",
@@ -484,7 +484,7 @@ window.CARE_SOURCES=[
       "CARE-H10",
       "CARE-H11"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S38",
@@ -497,7 +497,7 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S39",
@@ -510,7 +510,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S40",
@@ -523,7 +523,7 @@ window.CARE_SOURCES=[
       "CARE-H06",
       "CARE-H13"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S41",
@@ -536,7 +536,7 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H13"
     ],
-    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S42",
@@ -550,7 +550,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "旧照合記録の原文取得の裏付け未確立。再確認対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S43",
@@ -565,7 +565,7 @@ window.CARE_SOURCES=[
       "CARE-H11",
       "CARE-H13"
     ],
-    "note": "以前の原文照合記録は裏付け未確立。再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S44",
@@ -580,7 +580,7 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H12"
     ],
-    "note": "前回の取得記録の裏付けを確認できないため再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S45",
@@ -598,7 +598,7 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H12"
     ],
-    "note": "前回の取得記録の裏付けを確認できないため再照合対象。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S46",
@@ -615,7 +615,7 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原文取得記録を再確認する必要あり。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S47",
@@ -631,7 +631,7 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原文照合の裏付け未確立。S47は直接取得403。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S48",
@@ -641,7 +641,7 @@ window.CARE_SOURCES=[
     "section": "第51条、第51条の2",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文照合の裏付け未確立。S47は直接取得403。",
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。",
     "articleIds": [
       "CARE-H12"
     ]
@@ -657,7 +657,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "note": "前回の原文取得記録は再確認が必要。"
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
   },
   {
     "id": "S50",
@@ -667,7 +667,7 @@ window.CARE_SOURCES=[
     "section": "PDF1～2ページ",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "以前の取得記録の裏付けが未確立。原文再照合が必要。",
+    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。",
     "articleIds": [
       "CARE-H15"
     ]
