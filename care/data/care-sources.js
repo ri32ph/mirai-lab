@@ -312,9 +312,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "厚労省法令等データベース本文の第11条全13項を取得。一般入所者の区分、配置、常勤換算、例外、夜間体制を確認。類型別規定と最新施行版は追加確認。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原文取得を裏付ける記録がないため未照合に訂正。"
   },
   {
     "id": "S25",
