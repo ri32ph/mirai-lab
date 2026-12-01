@@ -247,7 +247,49 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "notice",
-    "reviewScope": "未確定"
+    "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H01",
+        "topic": "定義",
+        "provision": "1(3)",
+        "scope": "サ高住と有料老人ホームの重複",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H03",
+        "topic": "類型",
+        "provision": "別表",
+        "scope": "住宅型は本人の選択で地域の介護サービスを利用",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H04",
+        "topic": "類型",
+        "provision": "別表",
+        "scope": "一般型・外部サービス利用型、指定なしの介護付表示不可",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H05",
+        "topic": "類型",
+        "provision": "別表",
+        "scope": "介護が必要となった場合の契約解除・退去という類型の説明",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S17",
@@ -404,7 +446,7 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "提供原文の指定条文と記述の部分照合。URL・現行性・資料全体は未照合。",
+    "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
     "claimReviews": [
       {
         "articleId": "CARE-H06",
@@ -431,6 +473,26 @@ window.CARE_SOURCES=[
         "heading": "どのような施設？",
         "provision": "第20条の4",
         "scope": "養護、自立生活及び社会参加の援助という施設目的。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H03",
+        "topic": "定義",
+        "provision": "第29条第1項",
+        "scope": "有料老人ホームの定義",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H13",
+        "topic": "契約",
+        "provision": "第29条第10項",
+        "scope": "前払金返還契約の義務",
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
@@ -550,7 +612,29 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定"
+    "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H02",
+        "topic": "入居条件",
+        "provision": "第3条",
+        "scope": "60歳以上又は要介護・要支援認定者。その他の要件は未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H02",
+        "topic": "サービス",
+        "provision": "第11条第1号",
+        "scope": "原則夜間を除く敷地内・隣接・近接建物の常駐と状況把握・生活相談。例外未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S33",
