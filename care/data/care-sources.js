@@ -368,7 +368,29 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定"
+    "reviewScope": "提供原文の指定条文と記述の部分照合。URL・現行性・資料全体は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H10",
+        "heading": "入居条件",
+        "provision": "第13条",
+        "scope": "60歳以上、同居者の年齢例外、生活上の不安と家族援助困難。旧類型・所得条件は別途照合。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H14",
+        "heading": "施設による違い",
+        "provision": "第14条第2項",
+        "scope": "生活継続困難時の本人・家族の希望を考慮した情報提供及び移行援助の努力義務。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S25",
@@ -382,7 +404,39 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定"
+    "reviewScope": "提供原文の指定条文と記述の部分照合。URL・現行性・資料全体は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H06",
+        "heading": "どのような施設？",
+        "provision": "第20条の5",
+        "scope": "特養の施設目的。指定施設サービスの詳細は別途照合。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H10",
+        "heading": "どのような施設？",
+        "provision": "第20条の6",
+        "scope": "無料又は低額の料金で日常生活上必要な便宜を供与する目的。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H11",
+        "heading": "どのような施設？",
+        "provision": "第20条の4",
+        "scope": "養護、自立生活及び社会参加の援助という施設目的。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S26",
