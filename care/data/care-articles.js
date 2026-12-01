@@ -69,7 +69,9 @@ window.CARE_ARTICLES=[
       "S10",
       "S11",
       "S12",
-      "S16"
+      "S16",
+      "S51",
+      "S52"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -200,7 +202,8 @@ window.CARE_ARTICLES=[
       "S11",
       "S14",
       "S32",
-      "S16"
+      "S16",
+      "S51"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -311,7 +314,9 @@ window.CARE_ARTICLES=[
       "S06",
       "S11",
       "S12",
-      "S16"
+      "S16",
+      "S51",
+      "S52"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -441,7 +446,8 @@ window.CARE_ARTICLES=[
       "S15",
       "S16",
       "S39",
-      "S42"
+      "S42",
+      "S51"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -551,7 +557,8 @@ window.CARE_ARTICLES=[
       "S02",
       "S05",
       "S06",
-      "S16"
+      "S16",
+      "S51"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -676,7 +683,8 @@ window.CARE_ARTICLES=[
       "S02",
       "S17",
       "S18",
-      "S40"
+      "S40",
+      "S51"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -806,7 +814,8 @@ window.CARE_ARTICLES=[
       "S19",
       "S20",
       "S34",
-      "S38"
+      "S38",
+      "S51"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -944,7 +953,8 @@ window.CARE_ARTICLES=[
       "S20",
       "S21",
       "S33",
-      "S35"
+      "S35",
+      "S51"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1072,7 +1082,8 @@ window.CARE_ARTICLES=[
       "S09",
       "S22",
       "S23",
-      "S41"
+      "S41",
+      "S51"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1195,7 +1206,9 @@ window.CARE_ARTICLES=[
       "S24",
       "S26",
       "S36",
-      "S37"
+      "S37",
+      "S51",
+      "S52"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1323,7 +1336,8 @@ window.CARE_ARTICLES=[
       "S25",
       "S26",
       "S37",
-      "S43"
+      "S43",
+      "S52"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1446,7 +1460,9 @@ window.CARE_ARTICLES=[
       "S18",
       "S19",
       "S20",
-      "S33"
+      "S33",
+      "S51",
+      "S52"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
