@@ -1433,7 +1433,18 @@ window.CARE_SOURCES=[
     "effectiveAt": "2026-06-01",
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "notice",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "老健処方箋",
+        "provision": "7(2)",
+        "scope": "原則交付不可、例外11区分等、JAK・生物学的製剤の条件、在宅透析腎性貧血薬の拡大",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S65",
@@ -1451,5 +1462,59 @@ window.CARE_SOURCES=[
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "portal",
     "reviewScope": "未確定"
+  },
+  {
+    "id": "S66",
+    "title": "特別養護老人ホーム等における療養の給付の取扱いについての一部改正（保医発0327第5号）",
+    "url": "https://www.mhlw.go.jp/content/001681750.pdf",
+    "section": "別添1・3",
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "publisher": "厚生労働省",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "effectiveAt": "2026-06-01",
+    "sourceRole": "notice",
+    "reviewScope": "提供PDF部分照合。URL現行性未確認",
+    "note": "正式公開前に原典の現行性を確認",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "特養配置医師",
+        "provision": "別添1・3",
+        "scope": "通常診療の初再診・往診料等算定制限、特別の必要・専門外・緊急時の条件",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S67",
+    "title": "医療保険と介護保険の給付調整に関する留意事項等の一部改正（老老発0327第2号・保医発0327第4号）",
+    "url": "https://www.mhlw.go.jp/content/001697767.pdf",
+    "section": "第3の1・2",
+    "articleIds": [
+      "CARE-H08"
+    ],
+    "publisher": "厚生労働省",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "effectiveAt": "2026-06-01",
+    "sourceRole": "notice",
+    "reviewScope": "提供PDF部分照合。URL現行性未確認",
+    "note": "正式公開前に原典の現行性を確認",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "介護医療院",
+        "provision": "第3の1・2",
+        "scope": "必要医療提供困難時の転医対診、施設サービス費に含まれる診療の重複算定不可",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   }
 ];
