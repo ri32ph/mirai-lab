@@ -219,53 +219,53 @@ window.CARE_SOURCES=[
     "title": "指定介護老人福祉施設等の入所に関する指針の一部改正（令和5年4月7日）",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
-    "section": "特例入所と優先入所",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "令和5年4月7日通知・冒頭",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "取得本文で原則要介護3以上、要介護1・2の特例、必要性による優先入所を確認。 最新改正・全文は未照合。"
   },
   {
     "id": "S18",
     "title": "特例入所の手続き",
     "publisher": "厚生労働省",
-    "url": "https://www.mhlw.go.jp/content/001085558.pdf#page=8",
-    "section": "PDF8ページ・申込み受付・市町村関与",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "url": "https://www.mhlw.go.jp/content/001085558.pdf#page=7",
+    "section": "別紙2(1)",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "取得本文で特例入所の4つの考慮事情を確認。 最新改正・全文は未照合。"
   },
   {
     "id": "S19",
     "title": "介護老人保健施設の基準の解釈通知",
     "publisher": "厚生労働省",
-    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1&pageNo=1",
-    "section": "入退所・少なくとも3か月ごとの検討",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1",
+    "section": "入退所（五）",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "取得本文で早期・適宜・少なくとも3か月ごとの在宅復帰検討を確認。 最新改正・全文は未照合。"
   },
   {
     "id": "S20",
     "title": "介護医療院公式サイト",
     "publisher": "厚生労働省",
-    "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
-    "section": "役割・施設類型",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000196478.html",
+    "section": "2.介護医療院について",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H07",
       "CARE-H08"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "取得本文で長期療養・医療・生活施設としての役割を確認。 最新改正・全文は未照合。"
   },
   {
     "id": "S21",
@@ -421,5 +421,18 @@ window.CARE_SOURCES=[
       "CARE-H12"
     ],
     "note": "現行施行表示と第3条の検索取得本文を照合。生涯活躍のまちの例外を含む。"
+  },
+  {
+    "id": "S33",
+    "title": "介護サービス情報公表システム：介護医療院",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group26.html",
+    "section": "サービス概要・ここに注意・利用者負担",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H08",
+      "CARE-H12"
+    ],
+    "note": "取得本文で要支援利用不可、要介護1～5、費用構成を確認。法令・報酬詳細は未照合。"
   }
 ];
