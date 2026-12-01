@@ -342,7 +342,18 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "notice",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H06",
+        "topic": "入所資格",
+        "provision": "通知冒頭・改正後全文冒頭",
+        "scope": "原則要介護3以上、在宅生活困難なやむを得ない事由がある要介護1・2の特例。令和5年改正別紙画像未照合。",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S18",
@@ -372,7 +383,18 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "notice",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H07",
+        "topic": "在宅復帰検討",
+        "provision": "第四 三(五)",
+        "scope": "掲載された平成12年通知本文では入所後早期、状態に応じ適宜、少なくとも三月ごと、経過結果記録。現行改正通知未照合。",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S20",
@@ -1336,7 +1358,18 @@ window.CARE_SOURCES=[
       "CARE-H06"
     ],
     "sourceRole": "notice",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H06",
+        "topic": "特例入所",
+        "provision": "別紙2(1)・(2)",
+        "scope": "平成26年通知掲載本文の4事情と申立て時の受付。令和5年改正後の別紙との照合は未完了。",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S58",
