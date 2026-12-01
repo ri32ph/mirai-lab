@@ -41,8 +41,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
     "section": "1 高齢者向け住まい、5-1～5-3 養護・軽費",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -53,7 +53,7 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "公式検索取得本文で登録・届出、養護の環境経済要件、軽費60歳以上、措置と契約を確認。 現行法令・個別例外は未照合。"
+    "note": "過去の照合記録は再確認対象。"
   },
   {
     "id": "S06",
@@ -148,15 +148,15 @@ window.CARE_SOURCES=[
     "title": "介護サービス情報公表システム・生活関連情報",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish_seikatsu/",
     "section": "有料老人ホームの類型",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H03",
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "公式検索取得抜粋で一般的な介護利用方法とサ高住との重複を確認。 現行法令・個別例外は未照合。"
+    "note": "過去の照合記録は再確認対象。"
   },
   {
     "id": "S13",
@@ -201,8 +201,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
     "section": "別表 有料老人ホームの類型",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -212,7 +212,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "公式検索取得抜粋で一般型・外部型の記載と介護付き表示の指定要件を確認。別表全文未照合。 現行法令・個別例外は未照合。"
+    "note": "過去の照合記録は再確認対象。"
   },
   {
     "id": "S17",
@@ -452,12 +452,12 @@ window.CARE_SOURCES=[
     "title": "介護医療院とは",
     "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
     "section": "他の介護施設との違い",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "公式検索取得本文で特養・老健・医療院の基本目的を確認。 現行法令・個別例外は未照合。"
+    "note": "過去の照合記録は再確認対象。"
   },
   {
     "id": "S36",
@@ -678,9 +678,9 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12300000/001481759.pdf#page=2",
     "section": "PDF2ページの比較表",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "検索取得されたページ表の本文を確認。PDF全体未取得。グループホームの要支援2等は別資料で確認が必要。",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の照合記録は再確認対象。",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -701,9 +701,9 @@ window.CARE_SOURCES=[
     "publisher": "国土交通省",
     "url": "https://www.mlit.go.jp/common/001351218.pdf#page=11",
     "section": "PDF11ページ",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "検索取得の比較表を確認。古い資料のため現行要件の根拠には単独使用しない。",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の照合記録は再確認対象。",
     "articleIds": [
       "CARE-H01",
       "CARE-H03",
@@ -711,5 +711,57 @@ window.CARE_SOURCES=[
       "CARE-H11",
       "CARE-H12"
     ]
+  },
+  {
+    "id": "S53",
+    "title": "サービス付き高齢者向け住宅の登録基準",
+    "publisher": "国土交通省",
+    "url": "https://www.cgr.mlit.go.jp/chiki/kensei/jyutaku/pdf/jyutaku11.pdf#page=6",
+    "section": "PDF6ページ 入居者",
+    "articleIds": [
+      "CARE-H02"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回の検索取得本文で該当項目を確認。現行法令全文・個別例外は未照合。"
+  },
+  {
+    "id": "S54",
+    "title": "入居者資格に関するFAQ",
+    "publisher": "サービス付き高齢者向け住宅情報提供システム",
+    "url": "https://www.satsuki-jutaku.mlit.go.jp/faq/262.html",
+    "section": "特別な理由による同居者",
+    "articleIds": [
+      "CARE-H02"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回の検索取得本文で該当項目を確認。現行法令全文・個別例外は未照合。"
+  },
+  {
+    "id": "S55",
+    "title": "介護老人福祉施設（特別養護老人ホーム）",
+    "publisher": "厚生労働省",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group14.html",
+    "section": "ここに注意！",
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回の検索取得本文で該当項目を確認。現行法令全文・個別例外は未照合。"
+  },
+  {
+    "id": "S56",
+    "title": "入居契約、入居者資格及び入居開始時期",
+    "publisher": "サービス付き高齢者向け住宅情報提供システム",
+    "url": "https://www.satsuki-jutaku.mlit.go.jp/doc/manual11.pdf#page=20",
+    "section": "PDF20ページ 入居者資格",
+    "articleIds": [
+      "CARE-H02"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回の検索取得本文で該当項目を確認。現行法令全文・個別例外は未照合。"
   }
 ];
