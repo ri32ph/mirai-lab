@@ -92,13 +92,13 @@ window.CARE_SOURCES=[
     "title": "人生会議してみませんか",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/newpage_02783.html",
-    "section": "平成30年3月改訂ガイドラインの案内",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "人生会議の定義・繰り返し話し合い共有",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H16"
     ],
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "note": "公式HTML本文を今回取得し該当記載を照合。関連資料・最新版の網羅性は未確認。"
   },
   {
     "id": "S09",
@@ -398,14 +398,14 @@ window.CARE_SOURCES=[
     "id": "S31",
     "title": "DNAR指示のあり方についての勧告",
     "url": "https://www.jsicm.org/publication/kankoku_dnar.html",
-    "section": "勧告1～4・注1",
+    "section": "2016年12月16日勧告1～4、注1～4",
     "publisher": "日本集中治療医学会",
     "articleIds": [
       "CARE-H16"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "公式HTML本文を今回取得し該当記載を照合。関連資料・最新版の網羅性は未確認。"
   },
   {
     "id": "S32",
@@ -665,9 +665,9 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/000464962.pdf",
     "section": "PDF1～2ページ",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "PDF本文2ページ取得。対象行為、事業所登録、研修、医師指示と連携を確認。現行法令の全条文は未照合。",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "以前の取得記録の裏付けが未確立。原文再照合が必要。",
     "articleIds": [
       "CARE-H15"
     ]
