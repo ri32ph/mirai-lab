@@ -884,5 +884,20 @@ window.CARE_SOURCES=[
     "checkedAt": "2026-12-01",
     "effectiveAt": "2026-06-01",
     "note": "WAM NET掲載通知の検索取得本文で適用日と変更3項目を確認。省略された例外は未照合。"
+  },
+  {
+    "id": "S65",
+    "title": "令和8年度診療報酬改定について",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/stf/newpage_67729.html",
+    "section": "第3 関係法令・通知等(1) 4 給付調整",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "公式ページ取得本文で告示第119号、保医発0327第4号・老老発0327第2号、保医発0327第5号の掲載を確認。リンク先PDFの算定要件は未照合。"
   }
 ];
