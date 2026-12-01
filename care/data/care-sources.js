@@ -1,0 +1,1628 @@
+window.CARE_SOURCES=[
+  {
+    "id": "S01",
+    "title": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/",
+    "verificationStatus": "candidate",
+    "section": null,
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S02",
+    "title": "介護サービス情報公表システム",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/",
+    "verificationStatus": "candidate",
+    "section": null,
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S03",
+    "title": "サービス付き高齢者向け住宅情報提供システム",
+    "url": "https://www.satsuki-jutaku.jp/",
+    "verificationStatus": "candidate",
+    "section": null,
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S04",
+    "title": "e-Gov法令検索",
+    "url": "https://laws.e-gov.go.jp/",
+    "verificationStatus": "candidate",
+    "section": null,
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S05",
+    "title": "高齢者向け住まい",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+    "section": "5-2 対象者、5-3 相談先",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05",
+      "CARE-H12",
+      "CARE-H13",
+      "CARE-H14"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S26"
+    ]
+  },
+  {
+    "id": "S06",
+    "title": "有料老人ホームの設置運営標準指導指針の概要",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001562434.pdf#page=97",
+    "section": "令和6年12月6日改正との記載、契約・類型・情報開示の概要",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05",
+      "CARE-H12",
+      "CARE-H13",
+      "CARE-H14"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S07",
+    "title": "人生の最終段階における医療・ケアの決定プロセスに関するガイドライン",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/10802000/001101622.pdf#page=12",
+    "section": "1 医療・ケアの在り方① 本人の意思決定・繰り返す話し合い",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H16"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "guideline",
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H16",
+        "topic": "看取り・治療方針",
+        "provision": "1①～③",
+        "scope": "本人の意思、医学的妥当性、苦痛緩和・総合的支援",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H16",
+        "topic": "ACP・意思決定",
+        "provision": "2(1)①～③",
+        "scope": "本人意思を基本、繰り返す話し合い、文書記録",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H16",
+        "topic": "意思確認困難",
+        "provision": "2(2)①～④・2(3)",
+        "scope": "推定意思、本人の最善、文書記録、合意困難時の専門家協議",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S08",
+    "title": "人生会議してみませんか",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/stf/newpage_02783.html",
+    "section": "人生会議の定義・繰り返し話し合い共有",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H16"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S09",
+    "title": "認知症の人の日常生活・社会生活における意思決定支援ガイドラインへの案内",
+    "publisher": "厚生労働省",
+    "url": "https://guardianship.mhlw.go.jp/organization/welfare/",
+    "section": "ガイドラインへのリンク（本文未照合）",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H09",
+      "CARE-H16"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S10",
+    "title": "国土交通省・サービス付き高齢者向け住宅",
+    "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
+    "section": "登録制度の概要（本文20～29行）",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S11",
+    "title": "介護サービス情報公表システム・サ高住について",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish_sumai/",
+    "section": "有料老人ホームとの関係・介護保険利用・契約",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S12",
+    "title": "介護サービス情報公表システム・生活関連情報",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish_seikatsu/",
+    "section": "有料老人ホームの類型",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S13",
+    "title": "介護サービス情報公表システム・特定施設入居者生活介護",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group17.html",
+    "section": "サービス内容・外部サービス利用型・費用",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H04",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S14",
+    "title": "サ高住登録制度の概要",
+    "url": "https://www.mlit.go.jp/jutakukentiku/house/content/001863762.pdf#page=16",
+    "section": "PDF16ページ・入居者要件と登録基準",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H02"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S15",
+    "title": "外部サービス利用型特定施設入居者生活介護の概要",
+    "url": "https://www.mhlw.go.jp/content/12300000/001763608.pdf#page=33",
+    "section": "PDF33ページ・対象施設・人員基準",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H04"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S16",
+    "title": "有料老人ホームの設置運営標準指導指針",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
+    "section": "別表 有料老人ホームの類型",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05",
+      "CARE-H12",
+      "CARE-H13"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H01",
+        "topic": "定義",
+        "provision": "1(3)",
+        "scope": "サ高住と有料老人ホームの重複",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H03",
+        "topic": "類型",
+        "provision": "別表",
+        "scope": "住宅型は本人の選択で地域の介護サービスを利用",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H04",
+        "topic": "類型",
+        "provision": "別表",
+        "scope": "一般型・外部サービス利用型、指定なしの介護付表示不可",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H05",
+        "topic": "類型",
+        "provision": "別表",
+        "scope": "介護が必要となった場合の契約解除・退去という類型の説明",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "住宅型・健康型",
+        "provision": "7(1)",
+        "scope": "サービス内容に応じた職員配置、夜間緊急対応",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S17",
+    "title": "指定介護老人福祉施設等の入所に関する指針の一部改正（令和5年4月7日）",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
+    "section": "令和5年4月7日通知・冒頭",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S18",
+    "title": "特例入所の手続き",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/001085558.pdf#page=7",
+    "section": "別紙2(1)",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S19",
+    "title": "介護老人保健施設の基準の解釈通知",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1",
+    "section": "入退所（五）",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H07"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S20",
+    "title": "介護医療院公式サイト",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000196478.html",
+    "section": "2.介護医療院について",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H07",
+      "CARE-H08"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S21",
+    "title": "介護医療院の人員、施設及び設備並びに運営に関する基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
+    "section": "第4条第1～4項",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H08"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H08",
+        "topic": "施設の目的",
+        "provision": "第2条",
+        "scope": "長期療養と医療・介護・生活支援",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H08",
+        "topic": "生活環境",
+        "provision": "第44条",
+        "scope": "ユニット型の生活の連続性",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "介護医療院",
+        "provision": "第4条",
+        "scope": "医師・薬剤師・看護・介護・リハ職の基本基準と医師端数処理",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S22",
+    "title": "認知症対応型共同生活介護",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group18.html",
+    "section": "サービス概要・ここに注意・利用者負担（認定区分のみ）",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S23",
+    "title": "指定地域密着型サービスの人員、設備及び運営に関する基準",
+    "url": "https://laws.e-gov.go.jp/document?lawid=418M60000100034",
+    "section": "第89・93・94条",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "relatedSourceIds": [
+      "S41"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "topic": "施設の目的",
+        "provision": "第89条",
+        "scope": "家庭的環境と自立支援",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H09",
+        "topic": "生活環境",
+        "provision": "第93条第2・3項",
+        "scope": "5～9人、原則個室",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H09",
+        "topic": "入居条件",
+        "provision": "第94条第1～3項",
+        "scope": "要介護・認知症確認・共同生活。予防サービスは未確認",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H14",
+        "topic": "退居支援",
+        "provision": "第94条第5・6項",
+        "scope": "本人家族の希望と介護継続性、退居援助",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "グループホーム",
+        "provision": "第90条第1項",
+        "scope": "住居ごと日中3対1常勤換算、夜勤1以上、宿直除外、3住居同一階隣接等の条件で事業所全体2以上",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S24",
+    "title": "軽費老人ホームの設備及び運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
+    "section": "第11条第1項第1・2号、第13項、第13条、附則B型第14条",
+    "articleIds": [
+      "CARE-H10"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "提供原文の指定条文と記述の部分照合。URL・現行性・資料全体は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H10",
+        "heading": "入居条件",
+        "provision": "第13条",
+        "scope": "60歳以上、同居者の年齢例外、生活上の不安と家族援助困難。旧類型・所得条件は別途照合。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H14",
+        "heading": "施設による違い",
+        "provision": "第14条第2項",
+        "scope": "生活継続困難時の本人・家族の希望を考慮した情報提供及び移行援助の努力義務。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "軽費老人ホーム",
+        "provision": "第11条第1項",
+        "scope": "相談員120対1、一般入所者30以下1、80以下2、80超2＋適当数",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S25",
+    "title": "老人福祉法",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
+    "section": "第11条第1項第1号",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H06",
+        "heading": "どのような施設？",
+        "provision": "第20条の5",
+        "scope": "特養の施設目的。指定施設サービスの詳細は別途照合。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H10",
+        "heading": "どのような施設？",
+        "provision": "第20条の6",
+        "scope": "無料又は低額の料金で日常生活上必要な便宜を供与する目的。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H11",
+        "heading": "どのような施設？",
+        "provision": "第20条の4",
+        "scope": "養護、自立生活及び社会参加の援助という施設目的。",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H03",
+        "topic": "定義",
+        "provision": "第29条第1項",
+        "scope": "有料老人ホームの定義",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H13",
+        "topic": "契約",
+        "provision": "第29条第10項",
+        "scope": "前払金返還契約の義務",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S26",
+    "title": "高齢者向け住まい",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+    "section": "5-1、5-2、5-3",
+    "articleIds": [
+      "CARE-H10",
+      "CARE-H11"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S05"
+    ]
+  },
+  {
+    "id": "S27",
+    "title": "原則として医行為ではない行為について",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/gensoku_ikoui.html",
+    "section": "掲載通知一覧・ガイドラインの趣旨",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H13",
+      "CARE-H15"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S28",
+    "title": "医政発1226第12号（令和7年12月26日）",
+    "url": "https://www.mhlw.go.jp/content/001624372.pdf",
+    "section": "別紙1・注1～2、5～6",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S29",
+    "title": "医政発1201第4号（令和4年12月1日）",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7177&dataType=1",
+    "section": "別紙1・2、注記：インスリン自己注射支援と医学的判断",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S49"
+    ]
+  },
+  {
+    "id": "S30",
+    "title": "医政発第0726005号（平成17年7月26日）",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb2895&dataType=1&pageNo=1",
+    "section": "注2・3：病状、異常値、研修",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S31",
+    "title": "DNAR指示のあり方についての勧告",
+    "url": "https://www.jsicm.org/publication/kankoku_dnar.html",
+    "section": "2016年12月16日勧告1～4、注1～4",
+    "publisher": "日本集中治療医学会",
+    "articleIds": [
+      "CARE-H16"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "guideline",
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H16",
+        "topic": "DNARの範囲",
+        "provision": "勧告1～4・注1～4",
+        "scope": "心停止時のみ、他の治療は別個に検討、繰り返す評価。学会公式ページ2026-12-02閲覧。",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S32",
+    "title": "国土交通省・厚生労働省関係高齢者の居住の安定確保に関する法律施行規則",
+    "publisher": "e-Gov 法令検索",
+    "url": "https://laws.e-gov.go.jp/law/423M60000900002",
+    "section": "第3条",
+    "effectiveAt": "2025-10-01",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H02",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H02",
+        "topic": "入居条件",
+        "provision": "第3条",
+        "scope": "60歳以上又は要介護・要支援認定者。その他の要件は未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H02",
+        "topic": "サービス",
+        "provision": "第11条第1号",
+        "scope": "原則夜間を除く敷地内・隣接・近接建物の常駐と状況把握・生活相談。例外未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "source": "2026-12-01提供原文",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "サ高住",
+        "provision": "第11条第1～5号",
+        "scope": "日中常駐、毎日1回、通報装置、承諾等の例外条件。例外時の全要件は未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S33",
+    "title": "介護サービス情報公表システム：介護医療院",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group26.html",
+    "section": "サービス概要・ここに注意・利用者負担",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H08",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S34",
+    "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
+    "url": "https://laws.e-gov.go.jp/law/411M50000100040",
+    "section": "第2条",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H07"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S38"
+    ]
+  },
+  {
+    "id": "S35",
+    "title": "介護医療院とは",
+    "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
+    "section": "他の介護施設との違い",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H08"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S36",
+    "title": "調査の結果（用語の解説）",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/toukei/list/23-22d.html",
+    "section": "老人福祉施設 (2)",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H10"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S37",
+    "title": "養護老人ホーム及び軽費老人ホーム・ケアハウスの概要",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12201000/001497173.pdf#page=2",
+    "section": "PDF2ページ",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H10",
+      "CARE-H11"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S38",
+    "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
+    "section": "第2条第1～7項",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H07",
+      "CARE-H13"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "relatedSourceIds": [
+      "S34"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H07",
+        "topic": "入所条件",
+        "provision": "第8条第1・2項",
+        "scope": "医学的管理・機能訓練等の必要性",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "入所期間",
+        "provision": "第8条第4～6項",
+        "scope": "定期検討・記録、多職種協議、退所連携。3か月という頻度は未確認",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "施設の目的",
+        "provision": "第40条",
+        "scope": "ユニット型の居宅復帰を念頭に置く支援",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "老健",
+        "provision": "第2条",
+        "scope": "医師100対1、薬剤師適当数、看護介護3対1・7分の2と7分の5の標準、リハ職100対1",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S39",
+    "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404&dataType=0",
+    "section": "第175条第1～9項",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H04",
+      "CARE-H13"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S42"
+    ],
+    "claimReviews": [
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "介護付き一般型",
+        "provision": "第175条第2項",
+        "scope": "介護予防一体運営の0.3係数、看護職員数、常時介護職員。第1項と特例は今回未再照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "外部サービス利用型",
+        "provision": "第192条の4第1項",
+        "scope": "基本サービス介護職員10対1、相談員100対1、計画担当者",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S40",
+    "title": "介護老人福祉施設の基準（第260回介護給付費分科会資料1）",
+    "url": "https://www.mhlw.go.jp/content/12300000/001765516.pdf#page=44",
+    "section": "44ページ・人員基準",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H13"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S41",
+    "title": "指定地域密着型サービスの事業の人員、設備及び運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0",
+    "section": "第90条第1項、第93条第2・3項",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H09",
+      "CARE-H13"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S23"
+    ]
+  },
+  {
+    "id": "S42",
+    "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404&dataType=0&pageNo=3",
+    "section": "第192条の2、第192条の4第1～6項",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H04",
+      "CARE-H13"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S39"
+    ]
+  },
+  {
+    "id": "S43",
+    "title": "養護老人ホームの設備及び運営に関する基準",
+    "publisher": "e-Gov",
+    "url": "https://laws.e-gov.go.jp/law/341M50000100019",
+    "section": "第12条第1項第1～3号",
+    "effectiveAt": "2025-04-01",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H11",
+      "CARE-H13"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "養護老人ホーム",
+        "provision": "第12条第1・2項",
+        "scope": "相談員30対1、一般入所者支援員15対1、看護100対1、医師必要数、障害7割超の別基準",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S44",
+    "title": "通所介護等における日常生活に要する費用の取扱いについて",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
+    "section": "平成12年3月30日老企第54号、④⑤",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S45",
+    "title": "介護サービス関係Q&A集",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001751840.pdf#page=22",
+    "section": "PDF22ページ、No.370",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H04",
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H09",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "qa",
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "おむつ代",
+        "provision": "Q&A 370",
+        "scope": "パッド含む徴収不可と通所・GH・特定の例外。医療院は未確認",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "洗濯代",
+        "provision": "Q&A 1799・令和3年vol.3問73",
+        "scope": "短期入所生活介護の通常洗濯と個別外部クリーニング実費、特養との同様性",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S46",
+    "title": "標準仕様書第6.0版案の対応概要について",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12512000/001713972.pdf#page=2",
+    "section": "PDF2ページの表（食費・居住費・所得・預貯金）、3ページの多床室区分",
+    "effectiveAt": "2026-08-01",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S47",
+    "title": "サービスにかかる利用料",
+    "publisher": "厚生労働省",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+    "section": "高額介護サービス費",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H12"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "特養の月額例",
+        "provision": "施設サービス自己負担の1ヶ月あたりの目安",
+        "scope": "要介護5・1割・30日、多床室109930円、ユニット型個室146980円、差37050円。単位告示は未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "補足給付所得資産区分",
+        "provision": "利用者負担の軽減について",
+        "scope": "第1～3段階の所得・資産額、82.65万円・120万円の境界。配偶者等の詳細要件は今回未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "区分支給限度額",
+        "provision": "p1–2",
+        "scope": "公表円額7区分と超過全額負担。単位数は10円換算であり告示未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "高額介護サービス費",
+        "provision": "p4–5",
+        "scope": "所得別上限、個人世帯区分、65歳以上課税所得、除外費用の例",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "補足給付日額",
+        "provision": "p3–4",
+        "scope": "特養・老健・医療院の食費居住費日額、短期入所の食費差",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S48",
+    "title": "介護保険法",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82998034&dataType=0",
+    "section": "第51条、第51条の2",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "articleIds": [
+      "CARE-H12"
+    ],
+    "sourceRole": "law",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S49",
+    "title": "医師法等の解釈について（その２）医政発1201第4号",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/001486239.pdf",
+    "section": "別紙1～9、15、注2",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定",
+    "relatedSourceIds": [
+      "S29"
+    ]
+  },
+  {
+    "id": "S50",
+    "title": "介護職員等によるたんの吸引等の実施のための制度について",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/000464962.pdf",
+    "section": "PDF1～2ページ",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S51",
+    "title": "高齢期の住まいとは",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001481759.pdf#page=2",
+    "section": "PDF2ページの比較表",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05",
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H09",
+      "CARE-H10",
+      "CARE-H12"
+    ],
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S52",
+    "title": "高齢者住宅・施設の制度別分類",
+    "publisher": "国土交通省",
+    "url": "https://www.mlit.go.jp/common/001351218.pdf#page=11",
+    "section": "PDF11ページ",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H03",
+      "CARE-H10",
+      "CARE-H11",
+      "CARE-H12"
+    ],
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S53",
+    "title": "サービス付き高齢者向け住宅の登録基準",
+    "publisher": "国土交通省",
+    "url": "https://www.cgr.mlit.go.jp/chiki/kensei/jyutaku/pdf/jyutaku11.pdf#page=6",
+    "section": "PDF6ページ 入居者",
+    "articleIds": [
+      "CARE-H02"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S54",
+    "title": "入居者資格に関するFAQ",
+    "publisher": "サービス付き高齢者向け住宅情報提供システム",
+    "url": "https://www.satsuki-jutaku.mlit.go.jp/faq/262.html",
+    "section": "特別な理由による同居者",
+    "articleIds": [
+      "CARE-H02"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "qa",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S55",
+    "title": "介護老人福祉施設（特別養護老人ホーム）",
+    "publisher": "厚生労働省",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group14.html",
+    "section": "ここに注意！",
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S56",
+    "title": "入居契約、入居者資格及び入居開始時期",
+    "publisher": "サービス付き高齢者向け住宅情報提供システム",
+    "url": "https://www.satsuki-jutaku.mlit.go.jp/doc/manual11.pdf#page=20",
+    "section": "PDF20ページ 入居者資格",
+    "articleIds": [
+      "CARE-H02"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S57",
+    "title": "指定介護老人福祉施設等の入所に関する指針について",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc0609&dataType=1&pageNo=1",
+    "section": "特例入所の対象者(1)、申込み(2)①",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "sourceRole": "notice",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S58",
+    "title": "地域密着型サービスの市町村域を超えた利用",
+    "url": "https://www.mhlw.go.jp/content/12300000/001669794.pdf#page=104",
+    "section": "PDF104ページ",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S59",
+    "title": "介護保険の解説 用語編",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/term.html",
+    "section": "軽費老人ホーム A型・B型",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H10"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S60",
+    "title": "老人福祉法施行令",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
+    "section": "第6条第1・2号",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S61",
+    "title": "措置の対象となる者",
+    "url": "https://www.mhlw.go.jp/content/001460033.pdf#page=1",
+    "section": "PDF1ページ 経済的理由",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S62",
+    "title": "指定介護老人福祉施設の人員、設備及び運営に関する基準",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999406&dataType=0&pageNo=1",
+    "publisher": "厚生労働省",
+    "section": "第2条第1～10項",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H12",
+      "CARE-H13"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "law",
+    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H06",
+        "topic": "入所条件",
+        "provision": "第7条第1・2項",
+        "scope": "常時介護・居宅での介護困難、必要性による優先",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H06",
+        "topic": "退所支援",
+        "provision": "第7条第4～7項",
+        "scope": "居宅生活の定期検討と退所援助",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "特養",
+        "provision": "第2条",
+        "scope": "看護介護3対1、看護職員の段階基準、医師・相談員・機能訓練・介護支援専門員",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S63",
+    "title": "認知症対応型共同生活介護の概要・基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001496639.pdf#page=119",
+    "section": "PDF119ページ 人員配置と夜勤例外",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S64",
+    "title": "介護保険最新情報Vol.1486 老老発0327第1号",
+    "publisher": "厚生労働省",
+    "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/0331124858172/ksvol.1486.pdf",
+    "section": "PDF2～3ページ、通知本文及び新旧対照表7(2)",
+    "articleIds": [
+      "CARE-H07"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "effectiveAt": "2026-06-01",
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "notice",
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "老健処方箋",
+        "provision": "7(2)",
+        "scope": "原則交付不可、例外11区分等、JAK・生物学的製剤の条件、在宅透析腎性貧血薬の拡大",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S65",
+    "title": "令和8年度診療報酬改定について",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/stf/newpage_67729.html",
+    "section": "第3 関係法令・通知等(1) 4 給付調整",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "sourceRole": "portal",
+    "reviewScope": "未確定"
+  },
+  {
+    "id": "S66",
+    "title": "特別養護老人ホーム等における療養の給付の取扱いについての一部改正（保医発0327第5号）",
+    "url": "https://www.mhlw.go.jp/content/001681750.pdf",
+    "section": "別添1・3",
+    "articleIds": [
+      "CARE-H06"
+    ],
+    "publisher": "厚生労働省",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "effectiveAt": "2026-06-01",
+    "sourceRole": "notice",
+    "reviewScope": "提供PDF部分照合。URL現行性未確認",
+    "note": "正式公開前に原典の現行性を確認",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "特養配置医師",
+        "provision": "別添1・3",
+        "scope": "通常診療の初再診・往診料等算定制限、特別の必要・専門外・緊急時の条件",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S67",
+    "title": "医療保険と介護保険の給付調整に関する留意事項等の一部改正（老老発0327第2号・保医発0327第4号）",
+    "url": "https://www.mhlw.go.jp/content/001697767.pdf",
+    "section": "第3の1・2",
+    "articleIds": [
+      "CARE-H08"
+    ],
+    "publisher": "厚生労働省",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "effectiveAt": "2026-06-01",
+    "sourceRole": "notice",
+    "reviewScope": "提供PDF部分照合。URL現行性未確認",
+    "note": "正式公開前に原典の現行性を確認",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "介護医療院",
+        "provision": "第3の1・2",
+        "scope": "必要医療提供困難時の転医対診、施設サービス費に含まれる診療の重複算定不可",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S68",
+    "title": "社会福祉士及び介護福祉士法施行規則",
+    "url": "https://laws.e-gov.go.jp/law/362M50000100049",
+    "publisher": "厚生労働省",
+    "sourceRole": "law",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "reviewScope": "提供資料部分照合",
+    "note": "現行性・リンク未確認",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H15",
+        "topic": "喀痰吸引等の範囲",
+        "provision": "第1条",
+        "scope": "5行為",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H15",
+        "topic": "登録喀痰吸引等事業者",
+        "provision": "第26条の3第1・2号",
+        "scope": "医師文書指示、定期確認、情報共有・役割分担",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S69",
+    "title": "原則として医行為ではない行為に関するガイドライン（2025年3月）",
+    "url": "https://www.jeri.co.jp/report/elderlyhealth-r6",
+    "publisher": "日本経済研究所（令和6年度老人保健健康増進等事業）",
+    "sourceRole": "guideline",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "reviewScope": "提供資料部分照合",
+    "note": "現行性・リンク未確認",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H15",
+        "topic": "服薬介助",
+        "provision": "p107・総論",
+        "scope": "安定状態、連続観察不要、専門的配慮不要、具体的依頼と処方・服薬指導・看護指導",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H15",
+        "topic": "インスリン自己注射支援",
+        "provision": "p37–38",
+        "scope": "声かけ、見守り、手渡し、本人測定値・本人設定目盛の指示との照合、針抜去処分除外",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  }
+];
