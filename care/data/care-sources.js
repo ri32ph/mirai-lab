@@ -273,12 +273,12 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
     "section": "第4条第1～4項",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "2026-12-01 web検索で厚労省条文本文取得。附則・例外全体未照合。"
+    "note": "以前の取得記録の裏付け未確認。再照合対象。"
   },
   {
     "id": "S22",
@@ -490,14 +490,14 @@ window.CARE_SOURCES=[
     "id": "S38",
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
-    "section": "第2条第1項第1～5号",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "section": "第2条第1～7項",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
     "articleIds": [
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "過去の取得記録を再確認するまで未照合。"
+    "note": "厚労省HTML直接取得、84～121行確認。附則・適用時期未照合。"
   },
   {
     "id": "S39",
@@ -854,8 +854,21 @@ window.CARE_SOURCES=[
       "CARE-H06",
       "CARE-H13"
     ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "以前の取得記録の裏付け未確認。再照合対象。"
+  },
+  {
+    "id": "S63",
+    "title": "認知症対応型共同生活介護の概要・基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001496639.pdf#page=119",
+    "section": "PDF119ページ 人員配置",
+    "articleIds": [
+      "CARE-H09"
+    ],
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
-    "note": "2026-12-01 web検索取得条文で第2条第1～10項を確認。附則等未照合。"
+    "note": "検索取得ページで日中・夜間の基本配置を確認。例外の全文未確認。"
   }
 ];
