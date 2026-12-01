@@ -734,7 +734,19 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "notice",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H15",
+        "topic": "服薬準備",
+        "provision": "別紙1・注1～2、5～6",
+        "scope": "PDF2～3ページ画像確認。服薬カレンダーへのセット、直前のPTP取り出し、限定された湿布貼付。依頼・処方・薬剤師の服薬指導・看護職員の助言、安全管理薬の専門的判断。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001624372.pdf",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S29",
@@ -752,6 +764,18 @@ window.CARE_SOURCES=[
     "reviewScope": "未確定",
     "relatedSourceIds": [
       "S49"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H15",
+        "topic": "自己注射・血糖確認",
+        "provision": "別紙1～4、注2・6",
+        "scope": "本人設定目盛の照合、CGMセンサー貼付・読み取り、血糖・食事安定条件、医学的判断と異常時報告の区別。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7177&dataType=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
     ]
   },
   {
@@ -767,7 +791,19 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "notice",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H15",
+        "topic": "服薬介助",
+        "provision": "5、注2",
+        "scope": "安定状態、連続観察不要、使用方法の専門的配慮不要、具体的依頼と処方・服薬指導・看護助言。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb2895&dataType=1&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S31",
@@ -1703,6 +1739,16 @@ window.CARE_SOURCES=[
         "provision": "第26条の3第1・2号",
         "scope": "医師文書指示、定期確認、情報共有・役割分担",
         "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H15",
+        "topic": "登録事業者",
+        "provision": "第26条の3第1項第1～5号、第2項第1号",
+        "scope": "文書指示、定期確認、計画・報告、緊急連絡、研修。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82023000&dataType=0&pageNo=1",
+        "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
