@@ -398,6 +398,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H06",
+        "topic": "特例入所・優先入所",
+        "provision": "令和5年4月7日改正通知",
+        "scope": "原則要介護3以上、要介護1・2の特例、必要性に基づく優先入所",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
+        "status": "official_search_excerpt_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -437,6 +447,16 @@ window.CARE_SOURCES=[
         "provision": "第四 三(五)",
         "scope": "掲載された平成12年通知本文では入所後早期、状態に応じ適宜、少なくとも三月ごと、経過結果記録。現行改正通知未照合。",
         "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "入所期間",
+        "provision": "老企第44号",
+        "scope": "状態に応じた適宜の検討、少なくとも3か月ごとの検討",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1",
+        "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
@@ -497,6 +517,16 @@ window.CARE_SOURCES=[
         "provision": "第4条",
         "scope": "医師・薬剤師・看護・介護・リハ職の基本基準と医師端数処理",
         "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H08",
+        "topic": "施設目的・入所優先",
+        "provision": "第2条・入所に関する規定",
+        "scope": "長期療養と生活支援、必要性の高い申込者の優先",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
+        "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
@@ -642,6 +672,16 @@ window.CARE_SOURCES=[
         "provision": "第11条第1項",
         "scope": "相談員120対1、一般入所者30以下1、80以下2、80超2＋適当数",
         "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H10",
+        "topic": "年齢要件の例外",
+        "provision": "第13条",
+        "scope": "配偶者・三親等内親族等の同居例外",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
+        "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
@@ -1063,6 +1103,16 @@ window.CARE_SOURCES=[
         "provision": "第2条",
         "scope": "医師100対1、薬剤師適当数、看護介護3対1・7分の2と7分の5の標準、リハ職100対1",
         "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "施設目的",
+        "provision": "第1条の2",
+        "scope": "居宅生活への復帰を目指す基本方針",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
+        "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
@@ -1579,6 +1629,16 @@ window.CARE_SOURCES=[
         "scope": "災害その他の事情により65歳以上の本人が属する世帯の生活状態が困窮していると認められること。第1・2号とは別の経済的理由。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
         "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "経済的理由",
+        "provision": "第6条第2・3号",
+        "scope": "市町村民税所得割額なし、災害等の事情による世帯の生活困窮",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
+        "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
