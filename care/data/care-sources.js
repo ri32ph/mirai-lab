@@ -40,9 +40,9 @@ window.CARE_SOURCES=[
     "title": "高齢者向け住まい",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
-    "section": "1 高齢者向け住まい、5-1～5-3 養護・軽費",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "5-2 対象者、5-3 相談先",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -53,7 +53,7 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "過去の照合記録は再確認対象。"
+    "note": "今回の公式検索結果の該当本文を取得。全文・例外規定は未照合。"
   },
   {
     "id": "S06",
@@ -284,13 +284,13 @@ window.CARE_SOURCES=[
     "id": "S22",
     "title": "認知症対応型共同生活介護",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group18.html",
-    "section": "サービス概要・ここに注意",
+    "section": "サービス概要・ここに注意・利用者負担（認定区分のみ）",
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回の公式検索結果の該当本文を取得。全文・例外規定は未照合。"
   },
   {
     "id": "S23",
@@ -320,13 +320,13 @@ window.CARE_SOURCES=[
     "id": "S25",
     "title": "老人福祉法",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
-    "section": "第11条第1項第1号・第2号",
+    "section": "第11条第1項第1号",
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回の公式検索結果の該当本文を取得。全文・例外規定は未照合。"
   },
   {
     "id": "S26",
@@ -721,9 +721,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H02"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回の検索取得本文で該当項目を確認。現行法令全文・個別例外は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S54",
@@ -734,9 +734,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H02"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回の検索取得本文で該当項目を確認。現行法令全文・個別例外は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S55",
@@ -747,9 +747,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H06"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回の検索取得本文で該当項目を確認。現行法令全文・個別例外は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S56",
@@ -760,8 +760,21 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H02"
     ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の取得記録の裏付け未確立。再照合対象。"
+  },
+  {
+    "id": "S57",
+    "title": "指定介護老人福祉施設等の入所に関する指針について",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc0609&dataType=1&pageNo=1",
+    "section": "特例入所の対象者(1)、申込み(2)①",
     "verificationStatus": "partial",
     "checkedAt": "2026-12-01",
-    "note": "今回の検索取得本文で該当項目を確認。現行法令全文・個別例外は未照合。"
+    "note": "公式検索結果に表示された通知本文の4勘案事項・地域事情・申込書の記載を確認。全文未照合。",
+    "articleIds": [
+      "CARE-H06"
+    ]
   }
 ];
