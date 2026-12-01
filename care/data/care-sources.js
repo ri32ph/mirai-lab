@@ -607,22 +607,6 @@ window.CARE_SOURCES=[
     "url": "https://www.mhlw.go.jp/content/12512000/001713972.pdf#page=2",
     "section": "PDF2ページの表（食費・居住費・所得・預貯金）、3ページの多床室区分",
     "effectiveAt": "2026-08-01",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
-    "articleIds": [
-      "CARE-H06",
-      "CARE-H07",
-      "CARE-H08",
-      "CARE-H12"
-    ],
-    "note": "PDF全7ページの抽出テキストおよび第2ページの画像を直接取得。表を目視照合。施行告示、個別例外は未照合。"
-  },
-  {
-    "id": "S47",
-    "title": "サービスにかかる利用料",
-    "publisher": "厚生労働省",
-    "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
-    "section": "補足給付",
     "checkedAt": null,
     "verificationStatus": "candidate",
     "articleIds": [
@@ -631,6 +615,35 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "2026-12-01再取得時403 Forbidden。未照合。"
+    "note": "原文取得記録を再確認する必要あり。"
+  },
+  {
+    "id": "S47",
+    "title": "サービスにかかる利用料",
+    "publisher": "厚生労働省",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+    "section": "高額介護サービス費",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H06",
+      "CARE-H07",
+      "CARE-H08",
+      "CARE-H12"
+    ],
+    "note": "検索結果の本文抜粋で82.65万円基準及び上限額、世帯定義を確認。直接アクセス403。"
+  },
+  {
+    "id": "S48",
+    "title": "介護保険法",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82998034&dataType=0",
+    "section": "第51条、第51条の2",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "検索結果の条文抜粋を確認。現行施行版全体未照合。",
+    "articleIds": [
+      "CARE-H12"
+    ]
   }
 ];
