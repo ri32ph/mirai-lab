@@ -146,7 +146,19 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H16",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "topic": "ACP",
+        "provision": "本人の意思決定と合意形成",
+        "scope": "厚労省公式掲載ページの検索抜粋。十分な話合いと本人意思決定、多職種チーム。",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/newpage_02783.html",
+        "status": "official_search_excerpt_checked"
+      }
+    ]
   },
   {
     "id": "S09",
@@ -828,6 +840,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H16",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "topic": "心肺蘇生以外の治療",
+        "provision": "2016年勧告の学会誌掲載案内",
+        "scope": "蘇生以外の治療の不開始・中止等には別途合意形成が必要。学会公式検索抜粋。",
+        "checkedUrl": "https://www.jsicm.org/news/news170316.html",
+        "status": "official_search_excerpt_checked"
       }
     ]
   },
@@ -2009,6 +2031,60 @@ window.CARE_SOURCES=[
         "provision": "令和6年度改定概要",
         "scope": "介護保険施設等の相談・診療・入院受入体制に関する改定と3年間の経過措置。個別施設の適用条文と後続改正は未照合。",
         "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001748711.pdf#page=5",
+        "status": "official_search_excerpt_checked"
+      }
+    ]
+  },
+  {
+    "id": "S78",
+    "title": "令和6年版消防白書・救急業務高度化の推進",
+    "publisher": "総務省消防庁",
+    "url": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68134.html",
+    "section": "心肺蘇生を望まない傷病者への対応",
+    "articleIds": [
+      "CARE-H16"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "公式検索抜粋のみ確認。個別地域の現行手順は未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "地域の救急対応体制",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H16",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "topic": "救急対応",
+        "provision": "心肺蘇生を望まない傷病者",
+        "scope": "地域の医療介護関係者、消防機関、メディカルコントロール協議会等で検討。全国一律の蘇生中止手順とは扱わない。",
+        "checkedUrl": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68134.html",
+        "status": "official_search_excerpt_checked"
+      }
+    ]
+  },
+  {
+    "id": "S79",
+    "title": "身寄りがない人の入院及び医療に係る意思決定が困難な人への支援に関するガイドラインに基づく事例集",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc6915&dataType=1&pageNo=1",
+    "section": "本人の意思の推定と最善の方針",
+    "articleIds": [
+      "CARE-H16"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "公式検索抜粋のみ確認。事例集全文は未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "意思推定の部分確認",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H16",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "topic": "意思決定支援",
+        "provision": "本人意思を推定できない場合",
+        "scope": "家族等による推定意思を尊重し、推定できない場合には本人の最善をチームで検討。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc6915&dataType=1&pageNo=1",
         "status": "official_search_excerpt_checked"
       }
     ]
