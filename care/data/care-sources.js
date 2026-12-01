@@ -6,7 +6,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S02",
@@ -15,7 +15,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S03",
@@ -24,7 +24,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S04",
@@ -33,7 +33,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "section": null,
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S05",
@@ -53,7 +53,7 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "過去の照合記録は裏付け再確認待ち。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S06",
@@ -72,7 +72,7 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S07",
@@ -85,7 +85,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S08",
@@ -98,7 +98,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S09",
@@ -112,7 +112,7 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H16"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S10",
@@ -125,7 +125,7 @@ window.CARE_SOURCES=[
       "CARE-H01",
       "CARE-H02"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S11",
@@ -141,7 +141,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S12",
@@ -156,7 +156,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "過去の照合記録は再確認対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S13",
@@ -169,7 +169,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S14",
@@ -181,7 +181,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H02"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S15",
@@ -193,7 +193,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H04"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S16",
@@ -212,7 +212,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "過去の照合記録は再確認対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S17",
@@ -225,7 +225,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S18",
@@ -238,7 +238,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S19",
@@ -251,7 +251,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S20",
@@ -265,7 +265,7 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H08"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S21",
@@ -278,7 +278,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "以前の取得記録の裏付け未確認。再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S22",
@@ -290,7 +290,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の照合記録は裏付け再確認待ち。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S23",
@@ -302,7 +302,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S24",
@@ -312,9 +312,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回の実際の検索取得本文で記載を確認。介護職員人数区分全体、適用時期は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S25",
@@ -326,7 +326,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の照合記録は裏付け再確認待ち。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S26",
@@ -339,7 +339,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S27",
@@ -353,7 +353,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S28",
@@ -366,7 +366,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S29",
@@ -379,7 +379,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S30",
@@ -392,7 +392,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S31",
@@ -405,7 +405,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S32",
@@ -420,7 +420,7 @@ window.CARE_SOURCES=[
       "CARE-H02",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S33",
@@ -433,7 +433,7 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S34",
@@ -445,7 +445,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S35",
@@ -457,7 +457,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "過去の照合記録は再確認対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S36",
@@ -470,7 +470,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S37",
@@ -484,7 +484,7 @@ window.CARE_SOURCES=[
       "CARE-H10",
       "CARE-H11"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S38",
@@ -497,7 +497,7 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "過去の取得根拠未確認。再照合待ち。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S39",
@@ -510,7 +510,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "過去の取得記録の裏付け未確認。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S40",
@@ -523,7 +523,7 @@ window.CARE_SOURCES=[
       "CARE-H06",
       "CARE-H13"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S41",
@@ -536,7 +536,7 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H13"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S42",
@@ -550,7 +550,7 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H13"
     ],
-    "note": "過去の取得記録の裏付け未確認。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S43",
@@ -565,7 +565,7 @@ window.CARE_SOURCES=[
       "CARE-H11",
       "CARE-H13"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S44",
@@ -573,14 +573,14 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
     "section": "平成12年3月30日老企第54号、④⑤",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H12"
     ],
-    "note": "検索取得本文で記1・2、別紙(6)①②④⑤、別添Q&A問1～8を確認。改正履歴・現行適用範囲は未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S45",
@@ -588,8 +588,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12300000/001751840.pdf#page=22",
     "section": "PDF22ページ、No.370",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H04",
       "CARE-H06",
@@ -598,7 +598,7 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H12"
     ],
-    "note": "検索取得PDF22ページ No.370・371確認。介護医療院個別規定は未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S46",
@@ -615,7 +615,7 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S47",
@@ -623,15 +623,15 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
     "section": "高額介護サービス費",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "厚労省介護サービス情報公表システム費用解説の検索取得本文を確認。制度概要・補足給付・高額介護・合算制度。所得基準の異なる取得版あり、適用時期は未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S48",
@@ -641,7 +641,7 @@ window.CARE_SOURCES=[
     "section": "第51条、第51条の2",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。",
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
       "CARE-H12"
     ]
@@ -657,7 +657,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S50",
@@ -667,7 +667,7 @@ window.CARE_SOURCES=[
     "section": "PDF1～2ページ",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。",
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
       "CARE-H15"
     ]
@@ -680,7 +680,7 @@ window.CARE_SOURCES=[
     "section": "PDF2ページの比較表",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の照合記録は再確認対象。",
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -703,7 +703,7 @@ window.CARE_SOURCES=[
     "section": "PDF11ページ",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の照合記録は再確認対象。",
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
       "CARE-H01",
       "CARE-H03",
@@ -723,7 +723,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録の裏付け未確立。再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S54",
@@ -736,7 +736,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録の裏付け未確立。再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S55",
@@ -749,7 +749,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録の裏付け未確立。再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S56",
@@ -762,7 +762,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録の裏付け未確立。再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S57",
@@ -772,7 +772,7 @@ window.CARE_SOURCES=[
     "section": "特例入所の対象者(1)、申込み(2)①",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の照合記録は裏付け再確認待ち。",
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
       "CARE-H06"
     ]
@@ -788,7 +788,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録を再確認する必要あり。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S59",
@@ -801,7 +801,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録を再確認する必要あり。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S60",
@@ -814,7 +814,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録を再確認する必要あり。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S61",
@@ -827,7 +827,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録を再確認する必要あり。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S62",
@@ -842,21 +842,7 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "note": "過去の取得記録を再確認するまで未照合。"
-  },
-  {
-    "id": "S62",
-    "title": "指定介護老人福祉施設の人員、設備及び運営に関する基準",
-    "publisher": "厚生労働省",
-    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999406&dataType=0&pageNo=1",
-    "section": "第2条",
-    "articleIds": [
-      "CARE-H06",
-      "CARE-H13"
-    ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "以前の取得記録の裏付け未確認。再照合対象。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S63",
@@ -867,9 +853,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回の実際の検索取得PDFページ本文で夜勤例外を確認。省令本文未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S64",
@@ -880,10 +866,10 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H07"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "effectiveAt": "2026-06-01",
-    "note": "WAM NET掲載通知の検索取得本文で適用日と変更3項目を確認。省略された例外は未照合。"
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   },
   {
     "id": "S65",
@@ -896,8 +882,8 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H08"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "公式ページ取得本文で告示第119号、保医発0327第4号・老老発0327第2号、保医発0327第5号の掲載を確認。リンク先PDFの算定要件は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。"
   }
 ];
