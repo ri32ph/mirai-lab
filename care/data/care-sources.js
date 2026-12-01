@@ -440,12 +440,12 @@ window.CARE_SOURCES=[
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://laws.e-gov.go.jp/law/411M50000100040",
     "section": "第2条",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "今回取得したe-Gov条文で基本配置を確認。第8条は再照合対象。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S35",
@@ -491,13 +491,13 @@ window.CARE_SOURCES=[
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
     "section": "第2条第1項・第2項",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "今回取得した厚労省掲載条文で医師、薬剤師、看護介護職員、リハ職の基本配置を確認。例外・全文未照合。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S39",
@@ -517,25 +517,39 @@ window.CARE_SOURCES=[
     "title": "介護老人福祉施設の基準（第260回介護給付費分科会資料1）",
     "url": "https://www.mhlw.go.jp/content/12300000/001765516.pdf#page=44",
     "section": "44ページ・人員基準",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H06",
       "CARE-H13"
     ],
-    "note": "検索取得本文で2026年7月9日資料の基本人員基準確認。PDF全体未確認。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
   },
   {
     "id": "S41",
     "title": "指定地域密着型サービスの事業の人員、設備及び運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0",
     "section": "第90条第1項、第93条第2・3項",
-    "checkedAt": "2026-12-01",
-    "verificationStatus": "partial",
+    "checkedAt": null,
+    "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H09",
       "CARE-H13"
     ],
-    "note": "今回取得した条文で日中・夜間配置、3住居の例外、定員と居室を確認。全文・改正履歴未確認。"
+    "note": "従前の原文照合記録の裏付け未確立。再照合対象。"
+  },
+  {
+    "id": "S42",
+    "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404&dataType=0&pageNo=3",
+    "section": "第192条の2、第192条の4第1～6項",
+    "checkedAt": "2026-12-01",
+    "verificationStatus": "partial",
+    "articleIds": [
+      "CARE-H04",
+      "CARE-H13"
+    ],
+    "note": "今回の検索結果で条文本文を取得し、基本サービス、委託、職種別配置、介護予防一体運営、宿直時間帯の例外を確認。現行施行版との最終照合は未完了。"
   }
 ];
