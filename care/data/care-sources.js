@@ -109,5 +109,86 @@ window.CARE_SOURCES=[
       "CARE-H09",
       "CARE-H16"
     ]
+  },
+  {
+    "id": "S10",
+    "title": "国土交通省・サービス付き高齢者向け住宅",
+    "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
+    "section": "登録制度の概要・登録基準",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02"
+    ],
+    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+  },
+  {
+    "id": "S11",
+    "title": "介護サービス情報公表システム・サ高住について",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish_sumai/",
+    "section": "有料老人ホームとの関係・介護保険利用・契約",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H02",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H12"
+    ],
+    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+  },
+  {
+    "id": "S12",
+    "title": "介護サービス情報公表システム・生活関連情報",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish_seikatsu/",
+    "section": "有料老人ホームの類型",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H12"
+    ],
+    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+  },
+  {
+    "id": "S13",
+    "title": "介護サービス情報公表システム・特定施設入居者生活介護",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group17.html",
+    "section": "サービス内容・外部サービス利用型・費用",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H04",
+      "CARE-H12"
+    ],
+    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+  },
+  {
+    "id": "S14",
+    "title": "サ高住登録制度の概要",
+    "url": "https://www.mlit.go.jp/jutakukentiku/house/content/001863762.pdf#page=16",
+    "section": "PDF16ページ・入居者要件と登録基準",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H02"
+    ],
+    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
+  },
+  {
+    "id": "S15",
+    "title": "外部サービス利用型特定施設入居者生活介護の概要",
+    "url": "https://www.mhlw.go.jp/content/12300000/001763608.pdf#page=33",
+    "section": "PDF33ページ・対象施設・人員基準",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H04"
+    ],
+    "note": "公開資料の該当記述を確認。法令全文・適用時期の最終照合は未完了。"
   }
 ];
