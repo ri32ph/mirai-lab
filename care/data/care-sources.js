@@ -288,6 +288,15 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
         "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "住宅型・健康型",
+        "provision": "7(1)",
+        "scope": "サービス内容に応じた職員配置、夜間緊急対応",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -498,6 +507,15 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
         "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "軽費老人ホーム",
+        "provision": "第11条第1項",
+        "scope": "相談員120対1、一般入所者30以下1、80以下2、80超2＋適当数",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -700,6 +718,15 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
         "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "サ高住",
+        "provision": "第11条第1～5号",
+        "scope": "日中常駐、毎日1回、通報装置、承諾等の例外条件。例外時の全要件は未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -852,6 +879,26 @@ window.CARE_SOURCES=[
     "reviewScope": "未確定",
     "relatedSourceIds": [
       "S42"
+    ],
+    "claimReviews": [
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "介護付き一般型",
+        "provision": "第175条第2項",
+        "scope": "介護予防一体運営の0.3係数、看護職員数、常時介護職員。第1項と特例は今回未再照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "外部サービス利用型",
+        "provision": "第192条の4第1項",
+        "scope": "基本サービス介護職員10対1、相談員100対1、計画担当者",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
     ]
   },
   {
@@ -921,7 +968,18 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "page": "care/housing/staffing.html",
+        "topic": "養護老人ホーム",
+        "provision": "第12条第1・2項",
+        "scope": "相談員30対1、一般入所者支援員15対1、看護100対1、医師必要数、障害7割超の別基準",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S44",
