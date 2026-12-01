@@ -543,6 +543,16 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H09",
+        "topic": "認知症の確認",
+        "provision": "第94条第2項",
+        "scope": "主治医の診断書等で認知症であることを事業者が確認。認知症の自己申告のみで入居可とはしない。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -808,6 +818,16 @@ window.CARE_SOURCES=[
         "provision": "第11条第1～5号",
         "scope": "日中常駐、毎日1回、通報装置、承諾等の例外条件。例外時の全要件は未照合",
         "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H02",
+        "topic": "同居者要件",
+        "provision": "第3条第2号",
+        "scope": "配偶者（事実婚を含む）、60歳以上の親族、要介護・要支援認定を受けた60歳未満の親族、病気その他特別の事情で同居必要と知事が認める者。個別住宅の契約条件と別に判断。",
+        "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=423M60000900002_20220901_504M60000900002",
+        "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
@@ -1437,6 +1457,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "経済的理由・災害等",
+        "provision": "第6条第3号",
+        "scope": "災害その他の事情により65歳以上の本人が属する世帯の生活状態が困窮していると認められること。第1・2号とは別の経済的理由。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
       }
     ]
   },
@@ -1677,6 +1707,90 @@ window.CARE_SOURCES=[
         "provision": "p37–38",
         "scope": "声かけ、見守り、手渡し、本人測定値・本人設定目盛の指示との照合、針抜去処分除外",
         "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S70",
+    "title": "介護保険の解説・サービス編（地域密着型サービス）",
+    "publisher": "厚生労働省 介護サービス情報公表システム",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/service.html",
+    "section": "地域密着型介護予防サービスの利用対象市町村",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "公式検索結果の該当記載を確認。ページ全文・地域例外の個別運用は未照合。",
+    "sourceRole": "explanation",
+    "reviewScope": "地域原則のみの部分確認",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "topic": "地域要件",
+        "provision": "地域密着型サービスの利用市町村",
+        "scope": "原則としてサービス事業者のある市町村に住む人が利用。区域外利用の例外や個別の転入条件は別途自治体確認。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/service.html",
+        "status": "official_search_excerpt_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S71",
+    "title": "高齢者向け住まい（養護老人ホームの説明）",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+    "section": "養護老人ホーム・環境上の事情",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "環境上の事情に関する公式説明の該当箇所を確認。個別の措置判断は市町村による。",
+    "sourceRole": "explanation",
+    "reviewScope": "環境上の理由の部分確認",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H11",
+        "topic": "環境上の理由",
+        "provision": "老人福祉法第11条第1項第1号に関する説明",
+        "scope": "家族や住居の状況など、現在の環境では在宅生活が困難な場合。経済的理由と併せて市町村が措置判断。",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
+  },
+  {
+    "id": "S72",
+    "title": "老人福祉法施行規則（有料老人ホーム前払金返還）",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82113000",
+    "section": "第21条第1・2項",
+    "articleIds": [
+      "CARE-H03",
+      "CARE-H04",
+      "CARE-H05",
+      "CARE-H14"
+    ],
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "前払金返還に関する指定条項を部分照合。個別契約の妥当性や法改正適用関係は未判定。",
+    "sourceRole": "law",
+    "reviewScope": "第21条に限る部分確認",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H05",
+        "topic": "前払金の返還条件",
+        "provision": "第21条第1・2項",
+        "scope": "入居後3か月以内の解除・死亡時は、家賃等の月額を30で除した額×入居日から終了日までの日数を控除して返還。3か月後も想定居住期間内の解除等について返還規定あり。適用時期・個別契約は別途確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82113000",
+        "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
