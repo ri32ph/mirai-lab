@@ -1025,7 +1025,27 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "qa",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "page": "care/housing/costs.html",
+        "topic": "おむつ代",
+        "provision": "Q&A 370",
+        "scope": "パッド含む徴収不可と通所・GH・特定の例外。医療院は未確認",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "洗濯代",
+        "provision": "Q&A 1799・令和3年vol.3問73",
+        "scope": "短期入所生活介護の通常洗濯と個別外部クリーニング実費、特養との同様性",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S46",
@@ -1078,6 +1098,33 @@ window.CARE_SOURCES=[
         "topic": "補足給付所得資産区分",
         "provision": "利用者負担の軽減について",
         "scope": "第1～3段階の所得・資産額、82.65万円・120万円の境界。配偶者等の詳細要件は今回未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "区分支給限度額",
+        "provision": "p1–2",
+        "scope": "公表円額7区分と超過全額負担。単位数は10円換算であり告示未照合",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "高額介護サービス費",
+        "provision": "p4–5",
+        "scope": "所得別上限、個人世帯区分、65歳以上課税所得、除外費用の例",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "page": "care/housing/costs.html",
+        "topic": "補足給付日額",
+        "provision": "p3–4",
+        "scope": "特養・老健・医療院の食費居住費日額、短期入所の食費差",
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
