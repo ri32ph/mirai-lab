@@ -41,8 +41,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
     "section": "5-2 対象者、5-3 相談先",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -53,7 +53,7 @@ window.CARE_SOURCES=[
       "CARE-H13",
       "CARE-H14"
     ],
-    "note": "今回の公式検索結果の該当本文を取得。全文・例外規定は未照合。"
+    "note": "過去の照合記録は裏付け再確認待ち。"
   },
   {
     "id": "S06",
@@ -288,9 +288,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回の公式検索結果の該当本文を取得。全文・例外規定は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の照合記録は裏付け再確認待ち。"
   },
   {
     "id": "S23",
@@ -308,13 +308,13 @@ window.CARE_SOURCES=[
     "id": "S24",
     "title": "軽費老人ホームの設備及び運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
-    "section": "第1条、第11条第1～13項、第12条第1項",
+    "section": "第13条",
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原文・該当箇所・適用時期の確認を裏付ける取得記録が未確立。公開前再照合対象。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
   },
   {
     "id": "S25",
@@ -324,9 +324,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "今回の公式検索結果の該当本文を取得。全文・例外規定は未照合。"
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の照合記録は裏付け再確認待ち。"
   },
   {
     "id": "S26",
@@ -770,11 +770,63 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc0609&dataType=1&pageNo=1",
     "section": "特例入所の対象者(1)、申込み(2)①",
-    "verificationStatus": "partial",
-    "checkedAt": "2026-12-01",
-    "note": "公式検索結果に表示された通知本文の4勘案事項・地域事情・申込書の記載を確認。全文未照合。",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "note": "過去の照合記録は裏付け再確認待ち。",
     "articleIds": [
       "CARE-H06"
     ]
+  },
+  {
+    "id": "S58",
+    "title": "地域密着型サービスの市町村域を超えた利用",
+    "url": "https://www.mhlw.go.jp/content/12300000/001669794.pdf#page=104",
+    "section": "PDF104ページ",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
+  },
+  {
+    "id": "S59",
+    "title": "介護保険の解説 用語編",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/term.html",
+    "section": "軽費老人ホーム A型・B型",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H10"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
+  },
+  {
+    "id": "S60",
+    "title": "老人福祉法施行令",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
+    "section": "第6条第1・2号",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
+  },
+  {
+    "id": "S61",
+    "title": "措置の対象となる者",
+    "url": "https://www.mhlw.go.jp/content/001460033.pdf#page=1",
+    "section": "PDF1ページ 経済的理由",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回取得した公式検索結果の該当記載を確認。全文・適用時期未照合。"
   }
 ];
