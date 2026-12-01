@@ -332,7 +332,8 @@ window.CARE_ARTICLES=[
       "S12",
       "S16",
       "S51",
-      "S52"
+      "S52",
+      "S25"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -736,7 +737,8 @@ window.CARE_ARTICLES=[
       "S55",
       "S57",
       "S62",
-      "S65"
+      "S65",
+      "S25"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1348,7 +1350,8 @@ window.CARE_ARTICLES=[
       "S51",
       "S52",
       "S05",
-      "S59"
+      "S59",
+      "S25"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1760,7 +1763,8 @@ window.CARE_ARTICLES=[
       "S38",
       "S39",
       "S21",
-      "S42"
+      "S42",
+      "S25"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -1872,7 +1876,9 @@ window.CARE_ARTICLES=[
       "S01",
       "S02",
       "S05",
-      "S06"
+      "S06",
+      "S23",
+      "S24"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
@@ -2009,7 +2015,9 @@ window.CARE_ARTICLES=[
       "S29",
       "S30",
       "S49",
-      "S50"
+      "S50",
+      "S68",
+      "S69"
     ],
     "verificationStatus": "pending",
     "relatedIds": [
