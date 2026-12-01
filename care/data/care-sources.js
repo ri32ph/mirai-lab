@@ -345,28 +345,28 @@ window.CARE_SOURCES=[
     "id": "S27",
     "title": "原則として医行為ではない行為について",
     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/gensoku_ikoui.html",
-    "section": "通知一覧・医療職との連携",
+    "section": "掲載通知一覧・ガイドラインの趣旨",
     "publisher": "厚生労働省",
     "articleIds": [
       "CARE-H13",
       "CARE-H15"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回公式掲載本文を直接取得。該当部分を照合。"
   },
   {
     "id": "S28",
     "title": "医政発1226第12号（令和7年12月26日）",
-    "url": "https://www.mhlw.go.jp/content/001624372.pdf#page=1",
-    "section": "1ページ・個別判断と安全確保",
+    "url": "https://www.mhlw.go.jp/content/001624372.pdf",
+    "section": "別紙1・注1～2、5～6",
     "publisher": "厚生労働省",
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "候補資料。原文・URL・該当箇所・適用時期の照合記録が未確立。"
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "note": "今回公式掲載本文を直接取得。該当部分を照合。"
   },
   {
     "id": "S29",
@@ -645,5 +645,18 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H12"
     ]
+  },
+  {
+    "id": "S49",
+    "title": "医師法等の解釈について（その２）医政発1201第4号",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/001486239.pdf",
+    "section": "別紙1～9、15、注2",
+    "verificationStatus": "partial",
+    "checkedAt": "2026-12-01",
+    "articleIds": [
+      "CARE-H15"
+    ],
+    "note": "公式PDF本文取得。該当行為と条件を照合。"
   }
 ];
