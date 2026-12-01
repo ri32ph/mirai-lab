@@ -365,7 +365,27 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定"
+    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H08",
+        "topic": "施設の目的",
+        "provision": "第2条",
+        "scope": "長期療養と医療・介護・生活支援",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H08",
+        "topic": "生活環境",
+        "provision": "第44条",
+        "scope": "ユニット型の生活の連続性",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S22",
@@ -393,9 +413,47 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定",
+    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
     "relatedSourceIds": [
       "S41"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "topic": "施設の目的",
+        "provision": "第89条",
+        "scope": "家庭的環境と自立支援",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H09",
+        "topic": "生活環境",
+        "provision": "第93条第2・3項",
+        "scope": "5～9人、原則個室",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H09",
+        "topic": "入居条件",
+        "provision": "第94条第1～3項",
+        "scope": "要介護・認知症確認・共同生活。予防サービスは未確認",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H14",
+        "topic": "退居支援",
+        "provision": "第94条第5・6項",
+        "scope": "本人家族の希望と介護継続性、退居援助",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
     ]
   },
   {
@@ -726,9 +784,38 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定",
+    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
     "relatedSourceIds": [
       "S34"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H07",
+        "topic": "入所条件",
+        "provision": "第8条第1・2項",
+        "scope": "医学的管理・機能訓練等の必要性",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "入所期間",
+        "provision": "第8条第4～6項",
+        "scope": "定期検討・記録、多職種協議、退所連携。3か月という頻度は未確認",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "施設の目的",
+        "provision": "第40条",
+        "scope": "ユニット型の居宅復帰を念頭に置く支援",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
     ]
   },
   {
@@ -1134,7 +1221,27 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
-    "reviewScope": "未確定"
+    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H06",
+        "topic": "入所条件",
+        "provision": "第7条第1・2項",
+        "scope": "常時介護・居宅での介護困難、必要性による優先",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H06",
+        "topic": "退所支援",
+        "provision": "第7条第4～7項",
+        "scope": "居宅生活の定期検討と退所援助",
+        "status": "supplied_text_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false
+      }
+    ]
   },
   {
     "id": "S63",
