@@ -32,12 +32,24 @@ assert(node('#v-age-numbers').innerHTML.includes('data-age="0"'));assert(node('#
 function click(selector,dataset){const target={dataset,setAttribute(){}};handler({target:{closest(s){return s===selector?target:null}}});}
 click('[data-age]',{age:'0'});assert.equal(node('#v-month-box').hidden,false);assert.equal(node('#v-age-results').innerHTML,'');
 click('[data-month]',{month:'2'});assert(node('#v-age-results').innerHTML.includes('5種混合'));assert(node('#v-age-results').innerHTML.includes('<details'));
-click('[data-age-group]',{ageGroup:'60-101'});assert(node('#v-age-numbers').innerHTML.includes('101歳以上'));assert.equal(node('#v-age-results').innerHTML,'');
+click('[data-age-group]',{ageGroup:'adult'});
+assert.equal(node('#v-child-controls').hidden,true);assert.equal(node('#v-adult-overview').hidden,false);
+assert.equal(node('#v-age-status').hidden,true);assert.equal(node('#v-age-results').hidden,true);
+const overview=node('#v-adult-overview').innerHTML,table=overview.split('<tbody>')[1].split('</tbody>')[0];
+assert.equal((table.match(/<tr>/g)||[]).length,3);assert(table.includes('65歳の間'));assert(table.includes('70・75・80・85・90・95・100歳'));
+assert(!table.includes('インフルエンザ'));assert(overview.includes('毎年の接種'));assert(overview.includes('60～64歳'));
+assert(!node('#v-age-numbers').innerHTML.includes('data-age="20"'));
+click('[data-age-group]',{ageGroup:'0-19'});assert.equal(node('#v-child-controls').hidden,false);assert.equal(node('#v-adult-overview').hidden,true);
+assert.equal(node('#v-age-status').hidden,false);assert.equal(node('#v-age-results').hidden,false);
+click('[data-age]',{age:'7'});assert.equal(node('#v-month-box').hidden,false);
+click('[data-month]',{month:'5'});assert(node('#v-age-results').innerHTML.includes('5種混合'));
+click('[data-month]',{month:'6'});assert(!node('#v-age-results').innerHTML.includes('5種混合'));
+
 assert(!node('#v-age-numbers').innerHTML.includes('v-age-window'));assert(!node('#v-age-numbers').innerHTML.includes('肺炎球菌'));
 click('[data-age]',{age:'66'});assert(node('#v-age-results').innerHTML.includes('インフルエンザ'));assert(!node('#v-age-results').innerHTML.includes('高齢者の肺炎球菌'));
 assert(node('#v-pregnancy-result').innerHTML.includes('RSウイルス'));
 const expired={window:{MIRAI_VACCINE_AGE_DATA:data},document:{querySelector(){return host}},Date:class extends Date{constructor(...a){super(...(a.length?a:['2027-04-01T00:00:00+09:00']))}}};
-vm.runInNewContext(fs.readFileSync(path.join(root,'age-picker.js'),'utf8'),expired);assert.equal(node('#v-age-controls').hidden,true);assert.equal(node('.v-pregnancy').hidden,true);
+vm.runInNewContext(fs.readFileSync(path.join(root,'age-picker.js'),'utf8'),expired);assert.equal(node('#v-age-controls').hidden,true);assert.equal(node('.v-pregnancy').hidden,true);assert.equal(node('#v-adult-overview').hidden,true);assert.equal(node('#v-age-status').hidden,false);
 vm.runInNewContext(fs.readFileSync(path.join(root,'age-picker.js'),'utf8'),ui);
 const pneumo=data.vaccines.find(x=>x.id==='pneumo-adult');
 assert.equal(attention(pneumo,64),null);assert(attention(pneumo,65));assert.equal(attention(pneumo,66),null);
@@ -48,5 +60,8 @@ assert(age65.indexOf('高齢者の肺炎球菌')<age65.indexOf('インフルエ�
 assert.equal(age65.split('高齢者の肺炎球菌</span>').length-1,1);
 click('[data-age]',{age:'64'});assert(!node('#v-age-results').innerHTML.includes('対象期間は原則65歳の間'));
 click('[data-age]',{age:'66'});assert(!node('#v-age-results').innerHTML.includes('高齢者の肺炎球菌'));
-const result={fiscal_expiry_guard:'PASS',status:'PASS',limited_window_cases:'PASS (64/65/66歳・MR第1期・先頭表示・重複なし)',boundary_cases:count,age_month_combinations_checked:102*12,ui_initialization_and_selection:'PASS',scope:'対象候補・境界・条件ラベル・DOMスタブの操作。医療者承認やブラウザ目視ではない。'};
+const deepLink={window:{MIRAI_VACCINE_AGE_DATA:data,location:{search:'?audience=adult'}},document:{querySelector(){return host}},URLSearchParams};
+vm.runInNewContext(fs.readFileSync(path.join(root,'age-picker.js'),'utf8'),deepLink);
+assert.equal(node('#v-adult-overview').hidden,false);assert.equal(node('#v-child-controls').hidden,true);
+const result={adult_overview_and_deep_link:'PASS',fiscal_expiry_guard:'PASS',status:'PASS',limited_window_cases:'PASS (64/65/66歳・MR第1期・先頭表示・重複なし)',boundary_cases:count,age_month_combinations_checked:102*12,ui_initialization_and_selection:'PASS',scope:'対象候補・境界・条件ラベル・DOMスタブの操作。医療者承認やブラウザ目視ではない。'};
 console.log(JSON.stringify(result,null,2));
