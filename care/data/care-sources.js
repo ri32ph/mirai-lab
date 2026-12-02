@@ -577,6 +577,15 @@ window.CARE_SOURCES=[
         "scope": "老健の目的、在宅復帰支援、入所後の生活・医療の範囲を確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1",
         "status": "official_source_checked"
+      },
+      {
+        "topic": "老健の支援・入所継続",
+        "provision": "介護老人保健施設基準解釈通知",
+        "scope": "在宅復帰支援を目的とし、入所継続の必要性を施設サービス計画等で確認する説明を現行通知で照合。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -683,6 +692,15 @@ window.CARE_SOURCES=[
         "scope": "勤務延時間数を常勤職員の勤務すべき時間数で除する常勤換算の考え方を確認。実際の勤務時間帯・同時配置は勤務表で別途確認する説明を支持。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
         "status": "official_current_version_checked"
+      },
+      {
+        "topic": "介護医療院の療養体制",
+        "provision": "介護医療院基準省令",
+        "scope": "介護医療院の人員・設備・運営基準を確認し、必要な療養体制を個別に確認する説明を支持。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1911,7 +1929,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H09"
     ],
-    "note": "現行の厚生労働省所管・介護サービス情報公表システムの費用解説を確認。記事本文に記載した費用項目・軽減制度の存在のみを照合し、個別額は施設・所得等で異なる。",
+    "note": "介護サービス情報公表システムの利用料解説を確認。介護保険自己負担の説明の参考。",
     "sourceRole": "official_explanation",
     "reviewScope": "介護保険利用者負担割合と高額介護サービス費",
     "claimReviews": [
@@ -2008,6 +2026,15 @@ window.CARE_SOURCES=[
         "scope": "介護保険自己負担割合と高額介護サービス費を確認。",
         "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
         "status": "official_source_checked"
+      },
+      {
+        "topic": "介護サービスの費用",
+        "provision": "介護サービス利用料の解説",
+        "scope": "介護保険サービス費の利用者負担と費用確認の参考資料を確認。施設の住居費等と保険サービス費を分けて見る説明を支持。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -2927,18 +2954,18 @@ window.CARE_SOURCES=[
   },
   {
     "id": "S78",
-    "title": "令和6年版消防白書・救急業務高度化の推進",
-    "publisher": "総務省消防庁",
-    "url": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68134.html",
+    "title": "疾病・事業及び在宅医療に係る医療体制について",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7580&dataType=1",
     "section": "心肺蘇生を望まない傷病者への対応",
     "articleIds": [
       "CARE-H16"
     ],
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
-    "note": "厚生労働省の現行在宅医療通知を確認。ACP・心肺蘇生を望まない傷病者への対応方針は地域の関係者が地域の実情に応じ検討する記載を照合.",
-    "sourceRole": "explanation",
-    "reviewScope": "地域の救急対応体制",
+    "note": "厚生労働省令和5年通知の現行掲載本文を確認。",
+    "sourceRole": "notice",
+    "reviewScope": "ACP・心肺蘇生を望まない傷病者への地域の救急連携",
     "claimReviews": [
       {
         "articleId": "CARE-H16",
@@ -3034,9 +3061,18 @@ window.CARE_SOURCES=[
         "scope": "有料老人ホームの類型・介護付き表示条件を確認。",
         "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
         "status": "official_source_checked"
+      },
+      {
+        "topic": "有料老人ホームの類型",
+        "provision": "類型・表示事項（令和6年12月6日改正）",
+        "scope": "健康型等の類型・表示事項を確認。類型名だけで個別契約を判断しない説明に使用。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ],
-    "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。"
+    "note": "厚生労働省公開の有料老人ホーム類型表（令和6年改正）を確認。"
   },
   {
     "id": "S81",
@@ -3087,7 +3123,7 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "note": "厚生労働省掲載PDFの対象施設と指定制度の記載を確認。",
+    "note": "厚生労働省公開の特定施設資料を確認。施設介護の指定・計画の説明を照合。",
     "sourceRole": "official_guidance",
     "reviewScope": "養護老人ホームが特定施設の対象となること、および指定特定施設のサービスの枠組み。",
     "claimReviews": [
@@ -3098,6 +3134,15 @@ window.CARE_SOURCES=[
         "scope": "養護老人ホームが特定施設の対象施設に含まれ、指定を受けた場合に特定施設入居者生活介護の提供対象となる制度概要を確認。",
         "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001489165.pdf#page=111",
         "status": "official_document_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "topic": "特定施設の介護",
+        "provision": "特定施設入居者生活介護の概要・基準",
+        "scope": "特定施設の指定サービスと施設計画に基づく介護提供を確認。住宅型等の居宅サービス利用との違いを説明する参考として照合。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001489165.pdf#page=111",
+        "articleId": "CARE-H14",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
