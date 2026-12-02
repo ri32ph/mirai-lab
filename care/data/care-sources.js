@@ -496,7 +496,6 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "checkedAt": null,
     "articleIds": [
-      "CARE-H07",
       "CARE-H08"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
@@ -1478,7 +1477,6 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H04",
       "CARE-H06",
-      "CARE-H07",
       "CARE-H08",
       "CARE-H09",
       "CARE-H12"
@@ -1518,7 +1516,6 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H06",
-      "CARE-H07",
       "CARE-H08",
       "CARE-H12"
     ],
@@ -1674,7 +1671,6 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H05",
       "CARE-H06",
-      "CARE-H07",
       "CARE-H08",
       "CARE-H09",
       "CARE-H10",
@@ -2052,7 +2048,6 @@ window.CARE_SOURCES=[
     "section": "第3 関係法令・通知等(1) 4 給付調整",
     "articleIds": [
       "CARE-H06",
-      "CARE-H07",
       "CARE-H08"
     ],
     "verificationStatus": "candidate",
@@ -2381,7 +2376,6 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "articleIds": [
       "CARE-H06",
-      "CARE-H07",
       "CARE-H08"
     ],
     "verificationStatus": "candidate",
@@ -2450,7 +2444,6 @@ window.CARE_SOURCES=[
     "reviewScope": "検索結果とPDF抽出本文の部分照合。画像取得失敗。",
     "articleIds": [
       "CARE-H06",
-      "CARE-H07",
       "CARE-H08",
       "CARE-H12",
       "CARE-H13"
@@ -2669,6 +2662,33 @@ window.CARE_SOURCES=[
         "scope": "所得割がない一方で均等割が課税される場合があることを自治体の公式説明で確認。養護老人ホームの所得要件は施行令を優先し、税判定は居住自治体に相談するよう本文で案内。",
         "checkedUrl": "https://www.city.habikino.lg.jp/soshiki/soumu/zeimuka/shiminzei/9570.html",
         "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
+  },
+  {
+    "id": "S84",
+    "title": "介護老人保健施設（老健）",
+    "publisher": "厚生労働省・介護サービス情報公表システム",
+    "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group15.html",
+    "section": "老健のサービス内容、利用対象、利用者負担",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "articleIds": [
+      "CARE-H07"
+    ],
+    "note": "現行掲載ページを確認。要介護1～5の利用者、在宅復帰を目指したリハビリ・医療・介護、自己負担と食費・居住費・日常生活費の説明を照合。",
+    "sourceRole": "official_explanation",
+    "reviewScope": "老健の対象者、目的、提供するサービスに関する現行の公表情報。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H07",
+        "topic": "施設の目的・サービス",
+        "provision": "介護サービス情報公表システム・老健のサービス説明",
+        "scope": "要介護1～5の認定を受けた人が対象。可能な限り自立した日常生活と在宅復帰を目指し、リハビリテーション、必要な医療、介護を提供するとの説明を確認。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group15.html",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
