@@ -351,10 +351,10 @@ window.CARE_SOURCES=[
         "topic": "類型",
         "provision": "別表",
         "scope": "住宅型は本人の選択で地域の介護サービスを利用",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H04",
@@ -372,10 +372,10 @@ window.CARE_SOURCES=[
         "topic": "類型",
         "provision": "別表",
         "scope": "介護が必要となった場合の契約解除・退去という類型の説明",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "page": "care/housing/staffing.html",
@@ -791,10 +791,10 @@ window.CARE_SOURCES=[
         "topic": "定義",
         "provision": "第29条第1項",
         "scope": "有料老人ホームの定義",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H13",
@@ -2232,9 +2232,9 @@ window.CARE_SOURCES=[
         "provision": "第21条第1・2項",
         "scope": "入居後3か月以内の解除・死亡時は、前払金から実際の入居期間に相当する家賃等を日割計算で控除する仕組み。3か月経過後も想定居住期間内に終了する場合の返還規定あり。個別契約・適用時期は未判定。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82113000",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H04",
@@ -2487,9 +2487,9 @@ window.CARE_SOURCES=[
         "provision": "別表1ページ",
         "scope": "住宅型は本人選択による居宅サービス利用",
         "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H04",
@@ -2507,9 +2507,9 @@ window.CARE_SOURCES=[
         "provision": "別表1ページ",
         "scope": "介護必要時の契約解除・退去",
         "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ],
     "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。"
