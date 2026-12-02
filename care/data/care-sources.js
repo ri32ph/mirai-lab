@@ -465,34 +465,25 @@ window.CARE_SOURCES=[
     "title": "介護老人保健施設の基準の解釈通知",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1",
-    "section": "入退所（五）",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "第四・三（五）入所者の在宅復帰可能性の定期検討",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省の掲載本文を現行省令第8条第4・5項と照合。3か月は検討頻度であり、退所期限ではない。",
     "sourceRole": "notice",
-    "reviewScope": "未確定",
+    "reviewScope": "厚生労働省掲載通知の現行本文。入所後早期、状態に応じた適宜の実施、少なくとも3か月ごとの検討及び経過・結果の記録。",
     "claimReviews": [
       {
         "articleId": "CARE-H07",
         "topic": "在宅復帰検討",
-        "provision": "第四 三(五)",
-        "scope": "掲載された平成12年通知本文では入所後早期、状態に応じ適宜、少なくとも三月ごと、経過結果記録。現行改正通知未照合。",
-        "status": "official_page_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
-        "articleId": "CARE-H07",
-        "topic": "入所期間",
-        "provision": "老企第44号",
-        "scope": "状態に応じた適宜の検討、少なくとも3か月ごとの検討",
+        "provision": "老企第44号・第四 三(五)",
+        "scope": "入所後早期に多職種で検討し、病状・身体状態に応じて適宜、少なくとも3か月ごとに居宅復帰の可否を検討し、記録する。これは3か月の退所期限を意味しない。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4388&dataType=1",
-        "status": "official_search_excerpt_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1113,14 +1104,14 @@ window.CARE_SOURCES=[
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://laws.e-gov.go.jp/law/411M50000100040",
     "section": "第2条",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H07"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省掲載の現行基準本文で人員配置を照合。小規模施設等には例外がある。",
     "sourceRole": "law",
-    "reviewScope": "未確定",
+    "reviewScope": "介護老人保健施設基準第2条の職員配置。現行掲載条文を確認。",
     "relatedSourceIds": [
       "S38"
     ],
@@ -1128,10 +1119,10 @@ window.CARE_SOURCES=[
       {
         "articleId": "CARE-H07",
         "topic": "老健の職員配置",
-        "provision": "介護老人保健施設基準第2条第1～3項",
-        "scope": "医師及び理学療法士・作業療法士・言語聴覚士は各入所者100人ごとに常勤換算1人以上、看護・介護職員合計は3人ごとに1人以上、薬剤師は実情に応じた適当数と確認。小規模施設等の例外に注意。",
+        "provision": "介護老人保健施設基準第2条第1項",
+        "scope": "医師・理学療法士等は入所者100人につき常勤換算1人以上、看護・介護職員は合計で3人または端数ごとに1人以上、薬剤師は施設の実情に応じた適当数。小規模施設等の例外を含む。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0&pageNo=1",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
@@ -1198,65 +1189,59 @@ window.CARE_SOURCES=[
     "id": "S38",
     "title": "介護老人保健施設の人員、施設及び設備並びに運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
-    "section": "第2条第1～7項",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "section": "第1条の2、第2条、第8条第1・2・4～6項",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H07",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省掲載の現行基準本文で確認。定期検討と多職種協議は省令第8条、3か月の頻度は別途解釈通知S19で照合。",
     "sourceRole": "law",
-    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "reviewScope": "現行掲載省令本文の老健の基本方針、配置、入所対象・優先、在宅生活可能性の定期検討と多職種協議、退所時連携。",
     "relatedSourceIds": [
       "S34"
     ],
     "claimReviews": [
       {
         "articleId": "CARE-H07",
-        "topic": "入所条件",
+        "topic": "入所対象・優先",
         "provision": "第8条第1・2項",
-        "scope": "医学的管理・機能訓練等の必要性",
-        "status": "supplied_text_checked",
+        "scope": "心身・病状・環境から看護、医学的管理下の介護、機能訓練その他必要な医療が必要な者を対象とする。空床を超える申込みの場合は必要性の高い人を優先するよう努める。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0&pageNo=1",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H07",
-        "topic": "入所期間",
+        "topic": "入所期間・退所支援",
         "provision": "第8条第4～6項",
-        "scope": "定期検討・記録、多職種協議、退所連携。3か月という頻度は未確認",
-        "status": "supplied_text_checked",
+        "scope": "居宅で日常生活を営めるか定期的に検討して記録し、多職種で協議する。退所時の本人・家族への指導、ケアマネジャー・主治医等との連携を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0&pageNo=1",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H07",
-        "topic": "施設の目的",
-        "provision": "第40条",
-        "scope": "ユニット型の居宅復帰を念頭に置く支援",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
-        "page": "care/housing/staffing.html",
-        "topic": "老健",
-        "provision": "第2条",
-        "scope": "医師100対1、薬剤師適当数、看護介護3対1・7分の2と7分の5の標準、リハ職100対1",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
-        "articleId": "CARE-H07",
-        "topic": "施設目的",
+        "topic": "施設の基本方針",
         "provision": "第1条の2",
-        "scope": "居宅生活への復帰を目指す基本方針",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
-        "status": "official_search_excerpt_checked",
+        "scope": "看護、医学的管理下の介護、機能訓練、必要な医療、日常生活上の世話を通じ、自立した生活と居宅での生活への復帰を目指す。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0&pageNo=1",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "老健の職員配置",
+        "provision": "第2条第1～3項",
+        "scope": "医師100人対1人、薬剤師は適当数、看護・介護職員合計3人対1人、リハビリ専門職100人対1人を基本とする。常勤換算・小規模施設等の例外を含む。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0&pageNo=1",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1458,17 +1443,29 @@ window.CARE_SOURCES=[
     "title": "通所介護等における日常生活に要する費用の取扱いについて",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
-    "section": "平成12年3月30日老企第54号、④⑤",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "section": "別紙（4）介護保健施設サービスの入所者のおむつ費用",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省掲載通知の現行本文を確認。",
     "sourceRole": "notice",
-    "reviewScope": "未確定"
+    "reviewScope": "老健入所者のおむつ、おむつカバー、関連洗濯費は介護保険給付対象で徴収不可であることを確認。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H07",
+        "topic": "おむつ代",
+        "provision": "別紙（4）",
+        "scope": "介護保健施設サービスのおむつ代、おむつカバー代、関連洗濯費は保険給付対象のため徴収できない。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S45",
@@ -1535,17 +1532,17 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
     "section": "高額介護サービス費",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "現行の厚生労働省所管・介護サービス情報公表システムの費用解説を確認。記事本文に記載した費用項目・軽減制度の存在のみを照合し、個別額は施設・所得等で異なる。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定",
+    "reviewScope": "介護サービス情報公表システムの現行費用解説。介護サービス自己負担、食費・居住費等、負担軽減制度の区別を確認。",
     "claimReviews": [
       {
         "page": "care/housing/costs.html",
@@ -1596,6 +1593,16 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H06",
         "topic": "施設費用・負担軽減",
         "scope": "介護保険自己負担は1～3割、補足給付は所得等に応じた食費・居住費の軽減、高額介護サービス費は介護自己負担の上限制度で食費・居住費とは別であることを厚労省・公表システム資料で確認。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "老健の費用",
+        "provision": "介護サービス情報公表システム・利用料解説",
+        "scope": "施設サービス費の自己負担、食費、居住費、日常生活費が生じ、条件により食費・居住費等の負担軽減制度を利用できる。個別額は施設・負担割合・所得等で異なる。",
         "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
@@ -2002,19 +2009,19 @@ window.CARE_SOURCES=[
   },
   {
     "id": "S64",
-    "title": "介護保険最新情報Vol.1486 老老発0327第1号",
+    "title": "介護老人保健施設入所者に係る往診及び通院（対診）についての一部改正",
     "publisher": "厚生労働省",
-    "url": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/0331124858172/ksvol.1486.pdf",
-    "section": "PDF2～3ページ、通知本文及び新旧対照表7(2)",
+    "url": "https://www.mhlw.go.jp/content/001681894.pdf#page=2",
+    "section": "介護保険最新情報Vol.1486・通知本文と新旧対照表",
     "articleIds": [
       "CARE-H07"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "effectiveAt": "2026-06-01",
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省サイト掲載の介護保険最新情報Vol.1486を確認。適用日は令和8年6月1日。",
     "sourceRole": "notice",
-    "reviewScope": "未確定",
+    "reviewScope": "令和8年6月1日適用の老企第59号改正。老健入所前から継続し、他の治療薬で代替不能な免疫・アレルギー疾患に対するJAK阻害薬又は生物学的製剤の処方箋例外を確認。",
     "claimReviews": [
       {
         "page": "care/housing/costs.html",
@@ -2029,9 +2036,9 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H07",
         "topic": "老健入所者の処方箋例外",
         "provision": "令和8年老老発0327第1号・老企第59号改正",
-        "scope": "免疫・アレルギー疾患で入所前から投与継続、他の治療薬で代替不能な場合のJAK阻害薬又は生物学的製剤の処方箋例外及び2026年6月1日適用を確認。",
-        "checkedUrl": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/0331124858172/ksvol.1486.pdf#page=3",
-        "status": "official_page_checked",
+        "scope": "免疫・アレルギー疾患で入所前から継続投与され、他の治療薬で代替不能の場合のJAK阻害薬又は生物学的製剤の処方箋例外。令和8年6月1日適用。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001681894.pdf#page=2",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
