@@ -735,11 +735,11 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
     "sourceRole": "law",
-    "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
+    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H06",
@@ -765,11 +765,12 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H11",
         "heading": "どのような施設？",
         "provision": "第20条の4",
-        "scope": "養護、自立生活及び社会参加の援助という施設目的。",
-        "status": "supplied_text_checked",
+        "scope": "養護老人ホームが措置対象者を養護し、自立した日常生活と社会参加のために指導・訓練等の援助を行う施設であることを現行掲載条文で確認。",
+        "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1"
       },
       {
         "articleId": "CARE-H03",
@@ -806,7 +807,7 @@ window.CARE_SOURCES=[
         "topic": "養護老人ホームの対象と措置",
         "provision": "老人福祉法第11条第1項第1号",
         "scope": "65歳以上で環境上及び経済的理由により居宅で養護を受けることが困難な場合に、市町村が養護老人ホームへの入所又は委託の措置を行うこと。厚生労働省の現行掲載法令の条文を確認。",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
@@ -816,6 +817,16 @@ window.CARE_SOURCES=[
         "topic": "費用",
         "provision": "老人福祉法第28条第1項",
         "scope": "市町村が措置費用を当該措置対象者又は扶養義務者から徴収できる旨を確認。具体的な徴収額・自治体別基準は本照合の対象外。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "特養との違い・例外的な措置",
+        "provision": "老人福祉法第11条第1項第2号",
+        "scope": "要介護者がやむを得ない事由により介護保険施設への入所が著しく困難と認められる場合、市町村が特養への措置入所を行う制度があることを現行条文で確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
@@ -832,11 +843,11 @@ window.CARE_SOURCES=[
       "CARE-H10",
       "CARE-H11"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定",
+    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
     "relatedSourceIds": [
       "S05"
     ],
@@ -1126,15 +1137,15 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/12201000/001497173.pdf#page=2",
     "section": "PDF2ページ",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H10",
       "CARE-H11"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定",
+    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H11",
@@ -1356,15 +1367,15 @@ window.CARE_SOURCES=[
     "url": "https://laws.e-gov.go.jp/law/341M50000100019",
     "section": "第12条第1項第1～3号",
     "effectiveAt": "2025-04-01",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H11",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
     "sourceRole": "law",
-    "reviewScope": "未確定",
+    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
     "claimReviews": [
       {
         "page": "care/housing/staffing.html",
@@ -1767,41 +1778,41 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
     "sourceRole": "law",
-    "reviewScope": "未確定",
+    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H11",
         "topic": "経済的理由",
         "provision": "第6条第1・2号",
-        "scope": "令和8年4月1日施行版。生活保護世帯、本人及び生計維持者の市町村民税所得割額なし。第3号と環境要件は今回未照合。",
-        "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=338CO0000000247",
+        "scope": "厚生労働省掲載の現行施行令第6条第1～3号を確認。生活保護、市町村民税所得割、災害等による生活困窮の経済要件。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H11",
         "topic": "経済的理由・災害等",
         "provision": "第6条第3号",
-        "scope": "災害その他の事情により65歳以上の本人が属する世帯の生活状態が困窮していると認められること。第1・2号とは別の経済的理由。",
+        "scope": "厚生労働省掲載の現行施行令第6条第1～3号を確認。生活保護、市町村民税所得割、災害等による生活困窮の経済要件。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H11",
         "topic": "経済的理由",
         "provision": "第6条第2・3号",
-        "scope": "市町村民税所得割額なし、災害等の事情による世帯の生活困窮",
+        "scope": "厚生労働省掲載の現行施行令第6条第1～3号を確認。生活保護、市町村民税所得割、災害等による生活困窮の経済要件。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
-        "status": "official_search_excerpt_checked",
+        "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H11",
@@ -1824,11 +1835,11 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定",
+    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H11",
@@ -2159,7 +2170,7 @@ window.CARE_SOURCES=[
         "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H11",
@@ -2492,6 +2503,60 @@ window.CARE_SOURCES=[
         "scope": "予定日程を含む公式資料の該当箇所を確認。確定法令・対象範囲の詳細・個別施設の適用は未確認。",
         "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001766404.pdf#page=11",
         "status": "official_document_partially_checked"
+      }
+    ]
+  },
+  {
+    "id": "S82",
+    "title": "特定施設入居者生活介護の概要・基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001489165.pdf#page=111",
+    "section": "資料内「特定施設入居者生活介護の概要」",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "note": "厚生労働省掲載PDFの対象施設と指定制度の記載を確認。",
+    "sourceRole": "official_guidance",
+    "reviewScope": "養護老人ホームが特定施設の対象となること、および指定特定施設のサービスの枠組み。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H11",
+        "topic": "生活支援と介護",
+        "provision": "特定施設入居者生活介護の対象施設・指定",
+        "scope": "養護老人ホームが特定施設の対象施設に含まれ、指定を受けた場合に特定施設入居者生活介護の提供対象となる制度概要を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001489165.pdf#page=111",
+        "status": "official_document_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
+  },
+  {
+    "id": "S83",
+    "title": "個人市・府民税の課税・非課税の範囲",
+    "publisher": "羽曳野市",
+    "url": "https://www.city.habikino.lg.jp/soshiki/soumu/zeimuka/shiminzei/9570.html",
+    "section": "個人市・府民税の課税・非課税判定",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "articleIds": [
+      "CARE-H11"
+    ],
+    "note": "所得割が課税されず均等割が課税される場合があることを示す自治体の例。具体的な基準は居住自治体で確認する。",
+    "sourceRole": "official_local_government",
+    "reviewScope": "所得割・均等割の課税判定が別である点の例示。自治体ごとの適用額を一般化しない。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H11",
+        "topic": "経済的な要件",
+        "provision": "市町村民税の所得割と均等割の課税判定",
+        "scope": "所得割がない一方で均等割が課税される場合があることを自治体の公式説明で確認。養護老人ホームの所得要件は施行令を優先し、税判定は居住自治体に相談するよう本文で案内。",
+        "checkedUrl": "https://www.city.habikino.lg.jp/soshiki/soumu/zeimuka/shiminzei/9570.html",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   }
