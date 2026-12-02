@@ -59,8 +59,7 @@ window.CARE_SOURCES=[
       "CARE-H03",
       "CARE-H04",
       "CARE-H05",
-      "CARE-H12",
-      "CARE-H14"
+      "CARE-H12"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
@@ -104,8 +103,7 @@ window.CARE_SOURCES=[
       "CARE-H03",
       "CARE-H04",
       "CARE-H05",
-      "CARE-H12",
-      "CARE-H14"
+      "CARE-H12"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
@@ -123,18 +121,19 @@ window.CARE_SOURCES=[
       "CARE-H16",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省ガイドライン本文を確認。本人意思、繰り返す話し合い、記録・共有、推定意思、合意困難時の専門家協議を照合。",
     "sourceRole": "official_guideline",
     "reviewScope": "人生の最終段階における本人の意思決定、ACPの反復、記録共有",
     "claimReviews": [
       {
         "articleId": "CARE-H16",
-        "topic": "看取り・治療方針",
-        "provision": "1①～③",
-        "scope": "本人の意思、医学的妥当性、苦痛緩和・総合的支援",
+        "topic": "最終段階の医療・ケアの決定",
+        "provision": "厚生労働省ガイドライン第1・2章",
+        "scope": "本人の意思を基本とした繰り返す話し合い、記録共有、本人意思の推定と最善の方針、合意困難時の専門家協議を本文と照合。",
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "checkedUrl": "https://www.mhlw.go.jp/content/10802000/001101622.pdf"
       },
       {
         "articleId": "CARE-H16",
@@ -178,18 +177,18 @@ window.CARE_SOURCES=[
       "CARE-H16",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省人生会議ポータルの現行ページを確認。ACPの目的と本人・家族・医療介護職との話し合いを参照。",
     "sourceRole": "official_explanation",
     "reviewScope": "ACPの考え方、本人の希望と繰り返しの話し合い",
     "claimReviews": [
       {
         "articleId": "CARE-H16",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false,
-        "topic": "ACP",
-        "provision": "本人の意思決定と合意形成",
-        "scope": "厚労省公式掲載ページの検索抜粋。十分な話合いと本人意思決定、多職種チーム。",
-        "checkedUrl": "https://www.mhlw.go.jp/stf/newpage_02783.html",
+        "currentVersionVerified": true,
+        "topic": "人生会議（ACP）",
+        "provision": "厚生労働省人生会議ポータル",
+        "scope": "本人が希望する医療・ケアについて家族等・医療介護職と話し合うACPの説明を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/acp-jinseikaigi/about/",
         "status": "official_search_excerpt_checked"
       },
       {
@@ -216,7 +215,7 @@ window.CARE_SOURCES=[
       "CARE-H16",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省所管の成年後見制度ポータル現行ページを確認。意思決定支援の本人参加・意思形成・記録共有の解説を参照。",
     "sourceRole": "official_explanation",
     "reviewScope": "本人の意思の把握、支援チームによる記録・共有",
     "claimReviews": [
@@ -229,6 +228,15 @@ window.CARE_SOURCES=[
         "scope": "本人の参加を検討し、必要情報を集め、本人の意思・支援方法についてチームで話し合い、内容を文書に記録・共有することを確認。",
         "checkedUrl": "https://guardianship.mhlw.go.jp/guardian/awareness/",
         "status": "official_current_page_checked"
+      },
+      {
+        "topic": "意思決定支援",
+        "provision": "意思決定支援について総合的に学ぼう",
+        "scope": "本人の意思形成・表明・実現を支えるという説明を参照。家族の希望と本人の意思を同一視しない本文の注意を支える補助資料として位置付け。",
+        "checkedUrl": "https://guardianship.mhlw.go.jp/guardian/awareness/",
+        "articleId": "CARE-H16",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -377,7 +385,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
+    "note": "有料老人ホーム標準指導指針の現行掲載本文を確認。契約解除要件、契約内容・費用・サービス内容の明示を確認。",
     "sourceRole": "guideline",
     "reviewScope": "有料老人ホームの運営、勤務表、契約、重要事項説明、前払金",
     "claimReviews": [
@@ -460,6 +468,15 @@ window.CARE_SOURCES=[
         "scope": "職員の勤務状況を勤務表で把握すること、入居前の説明、契約条件、前払金の算定根拠・返還額・保全措置の確認事項を照合。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
         "status": "official_current_version_checked"
+      },
+      {
+        "topic": "契約解除・施設対応",
+        "provision": "有料老人ホーム設置運営標準指導指針第12項",
+        "scope": "契約上の解除要件、介護内容・費用の明示。介護度上昇だけで一律退去とする記事ではなく、契約と受入体制の個別確認を促す説明を支持。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -537,7 +554,7 @@ window.CARE_SOURCES=[
       "CARE-H07",
       "CARE-H12"
     ],
-    "note": "厚生労働省の掲載本文を現行省令第8条第4・5項と照合。3か月は検討頻度であり、退所期限ではない。",
+    "note": "老健の現行基準解釈通知を確認。在宅復帰支援、入所継続判断、退所時支援の参照元として確認。",
     "sourceRole": "notice",
     "reviewScope": "厚生労働省掲載通知の現行本文。入所後早期、状態に応じた適宜の実施、少なくとも3か月ごとの検討及び経過・結果の記録。",
     "claimReviews": [
@@ -613,7 +630,7 @@ window.CARE_SOURCES=[
       "CARE-H08",
       "CARE-H13"
     ],
-    "note": "厚生労働省掲載の現行省令本文を確認。医師配置の最低人数・端数処理・宿直医配置等の例外を本文と照合。",
+    "note": "介護医療院の現行基準省令を確認。人員・設備・運営、療養生活の体制に関する参照元として確認。",
     "sourceRole": "law",
     "reviewScope": "介護医療院の職員配置の常勤換算と施設基準",
     "claimReviews": [
@@ -725,15 +742,6 @@ window.CARE_SOURCES=[
     ],
     "claimReviews": [
       {
-        "articleId": "CARE-H14",
-        "topic": "退居支援",
-        "provision": "第94条第5・6項",
-        "scope": "本人家族の希望と介護継続性、退居援助",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
         "page": "care/housing/staffing.html",
         "topic": "グループホーム",
         "provision": "第90条第1項",
@@ -809,19 +817,21 @@ window.CARE_SOURCES=[
     ],
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
-    "note": "厚生労働省掲載の現行基準省令と附則を条文ごとに確認。",
+    "note": "軽費老人ホームの現行基準を確認。生活継続困難時の本人・家族の希望を踏まえた情報提供・移行援助を確認。",
     "sourceRole": "law",
     "reviewScope": "軽費老人ホームの基準と常勤換算による職員数",
     "claimReviews": [
       {
         "articleId": "CARE-H14",
         "heading": "施設による違い",
-        "provision": "第14条第2項",
-        "scope": "生活継続困難時の本人・家族の希望を考慮した情報提供及び移行援助の努力義務。",
+        "provision": "軽費老人ホーム基準第14条第2・3項",
+        "scope": "日常生活の継続が困難となる場合、本人・家族の希望を考慮した情報提供・他サービス利用援助・退所時連携を確認。",
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "topic": "軽費老人ホームの退所時支援",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1"
       },
       {
         "page": "care/housing/staffing.html",
@@ -1087,11 +1097,22 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "厚生労働省の現行案内ページで平成17年・令和4年・令和7年各通知と安全実施ガイドラインの掲載を確認。",
     "sourceRole": "portal",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "topic": "介護職員による医行為でない支援",
+        "provision": "厚生労働省現行掲載ページ",
+        "scope": "通知・ガイドラインが医療職と連携した実施を前提とし、個々の行為の具体的態様で判断する旨を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/gensoku_ikoui.html",
+        "articleId": "CARE-H15",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S28",
@@ -1102,21 +1123,21 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "令和7年12月26日通知PDFを確認。服薬カレンダー等への準備・PTP取り出しに関する限定条件の記載を照合。",
     "sourceRole": "notice",
     "reviewScope": "未確定",
     "claimReviews": [
       {
         "articleId": "CARE-H15",
-        "topic": "服薬準備",
-        "provision": "別紙1・注1～2、5～6",
-        "scope": "PDF2～3ページ画像確認。服薬カレンダーへのセット、直前のPTP取り出し、限定された湿布貼付。依頼・処方・薬剤師の服薬指導・看護職員の助言、安全管理薬の専門的判断。",
+        "topic": "服薬準備・PTPからの取り出し",
+        "provision": "医政発1226第12号別紙1",
+        "scope": "薬剤師の服薬指導、本人・家族の具体的依頼、看護職助言等の前提、安全管理に特に注意を要する薬剤等の例外を含め照合。",
         "checkedUrl": "https://www.mhlw.go.jp/content/001624372.pdf",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1129,9 +1150,9 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "令和4年12月1日通知の現行掲載本文を確認。自己注射の声かけ・見守り、本人が行う手技への支援、CGM等の条件を照合。",
     "sourceRole": "notice",
     "reviewScope": "未確定",
     "relatedSourceIds": [
@@ -1140,13 +1161,13 @@ window.CARE_SOURCES=[
     "claimReviews": [
       {
         "articleId": "CARE-H15",
-        "topic": "自己注射・血糖確認",
-        "provision": "別紙1～4、注2・6",
-        "scope": "本人設定目盛の照合、CGMセンサー貼付・読み取り、血糖・食事安定条件、医学的判断と異常時報告の区別。",
+        "topic": "インスリン自己注射・CGM支援",
+        "provision": "医政発1201第4号別紙",
+        "scope": "本人が行う自己注射への声かけ・見守り、医師指示範囲の確認、CGMセンサー貼付・値読取等と医療判断の境界を確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7177&dataType=1",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1159,21 +1180,21 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "平成17年7月26日通知の現行掲載本文を確認。病状安定、専門的配慮不要等の服薬介助条件を照合。",
     "sourceRole": "notice",
     "reviewScope": "未確定",
     "claimReviews": [
       {
         "articleId": "CARE-H15",
         "topic": "服薬介助",
-        "provision": "5、注2",
-        "scope": "安定状態、連続観察不要、使用方法の専門的配慮不要、具体的依頼と処方・服薬指導・看護助言。",
+        "provision": "医政発第0726005号別紙1 5・注",
+        "scope": "病状安定、継続的医学的観察や服薬方法に専門的配慮が不要など、通知に示された前提を確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb2895&dataType=1&pageNo=1",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1186,20 +1207,21 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "日本集中治療医学会の公式掲載勧告本文を確認。DNARを心停止時の心肺蘇生に限定し、その他の治療方針と区別する説明を照合。",
     "sourceRole": "guideline",
     "reviewScope": "未確定",
     "claimReviews": [
       {
         "articleId": "CARE-H16",
-        "topic": "DNARの範囲",
-        "provision": "勧告1～4・注1～4",
-        "scope": "心停止時のみ、他の治療は別個に検討、繰り返す評価。学会公式ページ2026-12-02閲覧。",
+        "topic": "DNARの意味と限界",
+        "provision": "日本集中治療医学会2016年勧告",
+        "scope": "DNARは心停止時の心肺蘇生不開始に限り、その他の医療・ケアの不開始・中止を自動的に意味しないことを確認。",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "checkedUrl": "https://www.jsicm.org/publication/kankoku_dnar.html"
       },
       {
         "articleId": "CARE-H16",
@@ -1997,7 +2019,7 @@ window.CARE_SOURCES=[
     "section": "第51条、第51条の2",
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "介護保険法の現行掲載条文第29条で有効期間中の区分変更申請ができることを確認。",
     "articleIds": [
       "CARE-H12",
       "CARE-H09"
@@ -2024,6 +2046,15 @@ window.CARE_SOURCES=[
         "scope": "負担軽減給付の対象施設・サービスと介護保険の給付関係を確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82998034&dataType=0",
         "status": "official_source_checked"
+      },
+      {
+        "topic": "要介護状態区分の変更",
+        "provision": "介護保険法第29条",
+        "scope": "有効期間中であっても要介護状態区分の変更申請ができる旨を現行条文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82998034",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -2035,9 +2066,7 @@ window.CARE_SOURCES=[
     "section": "別紙1～9、15、注2",
     "verificationStatus": "candidate",
     "checkedAt": null,
-    "articleIds": [
-      "CARE-H15"
-    ],
+    "articleIds": [],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "notice",
     "reviewScope": "未確定",
@@ -2054,9 +2083,7 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "articleIds": [
-      "CARE-H15"
-    ],
+    "articleIds": [],
     "sourceRole": "explanation",
     "reviewScope": "未確定"
   },
@@ -2581,19 +2608,20 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H15"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "reviewScope": "提供資料部分照合",
-    "note": "現行性・リンク未確認",
+    "note": "社会福祉士及び介護福祉士法施行規則の現行条文を確認。対象行為、事業所登録、医師文書指示、看護職との連携、計画・報告、緊急連絡、実地研修を照合。",
     "claimReviews": [
       {
         "articleId": "CARE-H15",
-        "topic": "喀痰吸引等の範囲",
-        "provision": "第1条",
-        "scope": "5行為",
+        "topic": "喀痰吸引・経管栄養の制度要件",
+        "provision": "社会福祉士及び介護福祉士法施行規則第1条・第26条の2・第26条の3",
+        "scope": "対象5行為、事業所登録、医師の文書指示、定期状態確認、計画・報告、緊急連絡、実地研修の要件を現行条文で確認。",
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82023000&dataType=0&pageNo=1"
       },
       {
         "articleId": "CARE-H15",
@@ -2622,33 +2650,12 @@ window.CARE_SOURCES=[
     "url": "https://www.jeri.co.jp/report/elderlyhealth-r6",
     "publisher": "日本経済研究所（令和6年度老人保健健康増進等事業）",
     "sourceRole": "guideline",
-    "articleIds": [
-      "CARE-H15"
-    ],
+    "articleIds": [],
     "verificationStatus": "candidate",
     "checkedAt": null,
     "reviewScope": "提供資料部分照合",
     "note": "現行性・リンク未確認",
-    "claimReviews": [
-      {
-        "articleId": "CARE-H15",
-        "topic": "服薬介助",
-        "provision": "p107・総論",
-        "scope": "安定状態、連続観察不要、専門的配慮不要、具体的依頼と処方・服薬指導・看護指導",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
-        "articleId": "CARE-H15",
-        "topic": "インスリン自己注射支援",
-        "provision": "p37–38",
-        "scope": "声かけ、見守り、手渡し、本人測定値・本人設定目盛の指示との照合、針抜去処分除外",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      }
-    ]
+    "claimReviews": []
   },
   {
     "id": "S70",
@@ -2927,20 +2934,20 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H16"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "公式検索抜粋のみ確認。個別地域の現行手順は未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "厚生労働省の現行在宅医療通知を確認。ACP・心肺蘇生を望まない傷病者への対応方針は地域の関係者が地域の実情に応じ検討する記載を照合.",
     "sourceRole": "explanation",
     "reviewScope": "地域の救急対応体制",
     "claimReviews": [
       {
         "articleId": "CARE-H16",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false,
-        "topic": "救急対応",
-        "provision": "心肺蘇生を望まない傷病者",
-        "scope": "地域の医療介護関係者、消防機関、メディカルコントロール協議会等で検討。全国一律の蘇生中止手順とは扱わない。",
-        "checkedUrl": "https://www.fdma.go.jp/publication/hakusho/r6/chapter2/section5/68134.html",
+        "currentVersionVerified": true,
+        "topic": "救急時の地域連携",
+        "provision": "疾病・事業及び在宅医療に係る医療体制について（令和5年3月31日）",
+        "scope": "心肺蘇生を望まない傷病者への救急対応方針は地域の医療・介護・消防関係者が地域の実情に応じ協力して検討する旨を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7580&dataType=1",
         "status": "official_search_excerpt_checked"
       }
     ]
@@ -2951,26 +2958,13 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc6915&dataType=1&pageNo=1",
     "section": "本人の意思の推定と最善の方針",
-    "articleIds": [
-      "CARE-H16"
-    ],
+    "articleIds": [],
     "verificationStatus": "candidate",
     "checkedAt": null,
     "note": "公式検索抜粋のみ確認。事例集全文は未照合。",
     "sourceRole": "explanation",
     "reviewScope": "意思推定の部分確認",
-    "claimReviews": [
-      {
-        "articleId": "CARE-H16",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false,
-        "topic": "意思決定支援",
-        "provision": "本人意思を推定できない場合",
-        "scope": "家族等による推定意思を尊重し、推定できない場合には本人の最善をチームで検討。",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc6915&dataType=1&pageNo=1",
-        "status": "official_search_excerpt_checked"
-      }
-    ]
+    "claimReviews": []
   },
   {
     "id": "S80",
@@ -3214,7 +3208,7 @@ window.CARE_SOURCES=[
     "checkedAt": "2026-12-02",
     "sourceRole": "official_guidance",
     "reviewScope": "高齢者の新たな症状、せん妄、薬剤起因性の確認",
-    "note": "高齢者の新たな症状・生活変化では薬剤起因性を確認し、せん妄に注意する説明を確認。",
+    "note": "厚生労働省資料の原典PDFを確認。薬剤起因性症状・せん妄に関する参照箇所を照合。",
     "claimReviews": [
       {
         "articleId": "CARE-H09",
@@ -3226,6 +3220,65 @@ window.CARE_SOURCES=[
         "checkedUrl": "https://www.mhlw.go.jp/content/11120000/001766144.pdf#page=17",
         "supplementalUrl": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12300000-Roukenkyoku/0000140335.pdf#page=74",
         "status": "official_documents_checked"
+      },
+      {
+        "topic": "薬剤による生活機能への影響",
+        "provision": "高齢者の薬剤起因性症状・せん妄に関する資料",
+        "scope": "薬剤起因性症状・せん妄の評価に関する厚労省資料を確認し、急な状態変化では医療職に相談する説明の参考とした。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/11120000/001766144.pdf#page=17",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
+  },
+  {
+    "id": "S87",
+    "title": "高齢者の低栄養予防",
+    "url": "https://kennet.mhlw.go.jp/information/information/food/e-02-014.html",
+    "publisher": "厚生労働省（健康日本21アクション支援システム）",
+    "articleIds": [
+      "CARE-H14"
+    ],
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "厚生労働省e-ヘルスネット掲載本文を確認。",
+    "sourceRole": "explanation",
+    "reviewScope": "低栄養とフレイル等の関連",
+    "claimReviews": [
+      {
+        "topic": "低栄養と生活機能",
+        "provision": "高齢者の低栄養予防",
+        "scope": "低栄養とフレイル、活動・歩行・筋力低下等との関連、および薬剤副作用による食欲低下を確認。",
+        "checkedUrl": "https://kennet.mhlw.go.jp/information/information/food/e-02-014.html",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
+  },
+  {
+    "id": "S88",
+    "title": "ケアプラン点検項目マニュアル",
+    "url": "https://www.mhlw.go.jp/content/001155348.pdf#page=9",
+    "publisher": "厚生労働省",
+    "articleIds": [
+      "CARE-H14"
+    ],
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "厚生労働省公開PDFの該当ページを確認。",
+    "sourceRole": "manual",
+    "reviewScope": "脱水リスク・水分摂取のアセスメント",
+    "claimReviews": [
+      {
+        "topic": "脱水・水分摂取",
+        "provision": "ケアプラン点検項目マニュアル p.6",
+        "scope": "高齢者の脱水リスク、水分摂取不足が認知機能や併発疾患に影響しうる記載を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001155348.pdf#page=9",
+        "articleId": "CARE-H14",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   }
