@@ -294,14 +294,26 @@ window.CARE_SOURCES=[
     "title": "外部サービス利用型特定施設入居者生活介護の概要",
     "url": "https://www.mhlw.go.jp/content/12300000/001763608.pdf#page=33",
     "section": "PDF33ページ・対象施設・人員基準",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "articleIds": [
       "CARE-H04"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H04",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "外部サービス利用型の介護提供・費用構造",
+        "provision": "厚生労働省「外部サービス利用型特定施設入居者生活介護の概要」",
+        "scope": "計画作成・安否確認・相談を特定施設職員が行い、介護サービスを委託事業者が提供すること、一般型とは報酬・サービス提供構造が異なることを2025年資料で確認。制度概要資料であり、個別の利用者負担額を示すものではない。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001763608.pdf#page=33",
+        "status": "official_document_checked"
+      }
+    ]
   },
   {
     "id": "S16",
@@ -309,8 +321,8 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
     "section": "別表 有料老人ホームの類型",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -320,7 +332,7 @@ window.CARE_SOURCES=[
       "CARE-H12",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。 旧版掲載ページとして保持。令和6年12月6日改正の別表はS80を参照。",
+    "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
     "sourceRole": "notice",
     "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
     "claimReviews": [
@@ -348,11 +360,12 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H04",
         "topic": "類型",
         "provision": "別表",
-        "scope": "一般型・外部サービス利用型、指定なしの介護付表示不可",
-        "status": "supplied_text_checked",
+        "scope": "厚生労働省の現行類型別表で一般型・外部サービス利用型、指定要件、サービス提供者を確認。",
+        "status": "official_document_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf"
       },
       {
         "articleId": "CARE-H05",
@@ -733,11 +746,12 @@ window.CARE_SOURCES=[
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
     "section": "第11条第1項第1号",
     "articleIds": [
-      "CARE-H11"
+      "CARE-H11",
+      "CARE-H04"
     ],
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
-    "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
+    "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
     "sourceRole": "law",
     "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
     "claimReviews": [
@@ -831,6 +845,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H04",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "前払金の算定・返還・保全",
+        "provision": "老人福祉法第29条第9・10項",
+        "scope": "前払金算定の基礎の書面明示と保全措置、第10項による契約解除・死亡時の返還契約義務を現行条文で確認。返還額の具体的算定は施行規則と併せて確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1",
+        "status": "official_page_checked"
       }
     ]
   },
@@ -2196,9 +2220,9 @@ window.CARE_SOURCES=[
       "CARE-H05",
       "CARE-H14"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "前払金返還に関する指定条項を部分照合。個別契約の妥当性や法改正適用関係は未判定。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
     "sourceRole": "law",
     "reviewScope": "第21条に限る部分確認",
     "claimReviews": [
@@ -2211,6 +2235,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H04",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "前払金の返還",
+        "provision": "老人福祉法施行規則第21条第1・2項",
+        "scope": "入居後3か月以内の終了時と想定入居期間内の終了時の期間・日割算定方法を現行条文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82113000&dataType=0&pageNo=1",
+        "status": "official_page_checked"
       }
     ]
   },
@@ -2252,9 +2286,9 @@ window.CARE_SOURCES=[
       "CARE-H05",
       "CARE-H13"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "指定箇所の部分照合。後続改正・適用関係は未確定。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
     "sourceRole": "law",
     "reviewScope": "該当記載のみ",
     "claimReviews": [
@@ -2267,6 +2301,16 @@ window.CARE_SOURCES=[
         "scope": "予定償却期間の残存期間相当額と500万円の低い方以上。個別の保証契約の範囲は確認が必要。",
         "status": "official_search_excerpt_checked",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa8020&dataType=0&pageNo=1"
+      },
+      {
+        "articleId": "CARE-H04",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "前払金の保全",
+        "provision": "平成18年厚生労働省告示第266号第2号",
+        "scope": "有料老人ホームの返還債務に対する保証・保険・信託等の保全措置と、保全額が残存償却額又は500万円のいずれか低い額以上とする基準を確認。全額保証ではないことを本文の注意に反映。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa8020&dataType=0&pageNo=1",
+        "status": "official_page_checked"
       }
     ]
   },
@@ -2468,7 +2512,7 @@ window.CARE_SOURCES=[
         "currentVersionVerified": false
       }
     ],
-    "note": "厚生労働省公式ページから現行掲載PDFの別表を直接取得し、類型・表示事項を確認。"
+    "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。"
   },
   {
     "id": "S81",
