@@ -2244,5 +2244,42 @@ window.CARE_SOURCES=[
         "currentVersionVerified": false
       }
     ]
+  },
+  {
+    "id": "S81",
+    "title": "有料老人ホームに係る登録制の施行に向けた対応について（報告）",
+    "url": "https://www.mhlw.go.jp/content/12300000/001766404.pdf#page=11",
+    "publisher": "厚生労働省",
+    "section": "登録制の対象（8ページ）・施行日等（10ページ）",
+    "sourceRole": "explanation",
+    "verificationStatus": "candidate",
+    "checkedAt": null,
+    "reviewScope": "2026年11月9日報告で対象と予定日程を部分確認。政省令等の確定内容・その後の変更・個別施設への適用は未確認。",
+    "articleIds": [
+      "CARE-H01",
+      "CARE-H12"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H01",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "topic": "有料老人ホームの登録制",
+        "provision": "社会福祉法等の一部を改正する法律、登録制の対象・施行日程",
+        "scope": "中重度等の要介護者、認知症自立度Ⅲ以上または一定の医療ニーズを有する要介護者を入居対象とするホームを対象とする考え方と、登録制・経過措置・登録施設介護支援の予定日程を確認。具体的な要件、政省令、個別施設への適用は未確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001766404.pdf#page=11",
+        "status": "official_document_partially_checked"
+      },
+      {
+        "articleId": "CARE-H12",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": false,
+        "topic": "比較に関わる制度改正",
+        "provision": "登録制の対象・施行日等",
+        "scope": "予定日程を含む公式資料の該当箇所を確認。確定法令・対象範囲の詳細・個別施設の適用は未確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001766404.pdf#page=11",
+        "status": "official_document_partially_checked"
+      }
+    ]
   }
 ];
