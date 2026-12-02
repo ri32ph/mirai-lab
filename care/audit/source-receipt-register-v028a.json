@@ -124,10 +124,11 @@
         "S25"
       ],
       "title": "老人福祉法",
-      "reviewStatus": "pending",
+      "reviewStatus": "partially_verified",
       "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "articleMatched": true,
+      "applied": true,
+      "reviewNotes": "CARE-H11の該当条文を厚生労働省掲載の現行法令本文と照合し、記事の根拠として適用。施行日・改正履歴の独立確認は残す。"
     },
     {
       "receiptId": "A11",
@@ -135,10 +136,11 @@
         "S60"
       ],
       "title": "老人福祉法施行令",
-      "reviewStatus": "pending",
+      "reviewStatus": "partially_verified",
       "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "articleMatched": true,
+      "applied": true,
+      "reviewNotes": "CARE-H11の該当条文を厚生労働省掲載の現行法令本文と照合し、記事の根拠として適用。施行日・改正履歴の独立確認は残す。"
     },
     {
       "receiptId": "A12",
