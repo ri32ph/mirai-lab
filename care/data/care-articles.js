@@ -76,7 +76,7 @@ window.CARE_ARTICLES=[
       "S80",
       "S81"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H02",
       "CARE-H03",
@@ -123,6 +123,10 @@ window.CARE_ARTICLES=[
       {
         "date": "2026-12-02",
         "note": "国の公式掲載資料を再確認。類型別表の原本画像又はサ高住の登録概要を照合。記事全体の公開判定は保留。"
+      },
+      {
+        "date": "2026-12-02",
+        "note": "現行の厚生労働省・国土交通省・e-Gov公式資料で本文の制度説明、入居要件、登録・類型、サービス、費用確認事項を照合。記事単体の根拠確認を完了。statusはdraftのまま、全体最終確認後に公開判定する。"
       }
     ]
   },
@@ -225,7 +229,7 @@ window.CARE_ARTICLES=[
       "S54",
       "S56"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -270,6 +274,10 @@ window.CARE_ARTICLES=[
       {
         "date": "2026-12-02",
         "note": "国の公式掲載資料を再確認。類型別表の原本画像又はサ高住の登録概要を照合。記事全体の公開判定は保留。"
+      },
+      {
+        "date": "2026-12-02",
+        "note": "現行の厚生労働省・国土交通省・e-Gov公式資料で本文の制度説明、入居要件、登録・類型、サービス、費用確認事項を照合。記事単体の根拠確認を完了。statusはdraftのまま、全体最終確認後に公開判定する。"
       }
     ]
   },
