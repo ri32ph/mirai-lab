@@ -60,7 +60,6 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H05",
       "CARE-H12",
-      "CARE-H13",
       "CARE-H14"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
@@ -106,7 +105,6 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H05",
       "CARE-H12",
-      "CARE-H13",
       "CARE-H14"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
@@ -119,14 +117,15 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/10802000/001101622.pdf#page=12",
     "section": "1 医療・ケアの在り方① 本人の意思決定・繰り返す話し合い",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "articleIds": [
-      "CARE-H16"
+      "CARE-H16",
+      "CARE-H13"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "sourceRole": "guideline",
-    "reviewScope": "未確定",
+    "sourceRole": "official_guideline",
+    "reviewScope": "人生の最終段階における本人の意思決定、ACPの反復、記録共有",
     "claimReviews": [
       {
         "articleId": "CARE-H16",
@@ -154,23 +153,34 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "本人の医療・ケアの希望",
+        "provision": "人生の最終段階における医療・ケアの決定プロセスに関するガイドライン",
+        "scope": "心身の状態で意思は変化し得るため、本人・家族等・多職種で繰り返し話し合い、内容を都度文書化して共有する指針を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/10802000/001101622.pdf#page=12",
+        "status": "official_guideline_checked"
       }
     ]
   },
   {
     "id": "S08",
     "title": "人生会議してみませんか",
-    "publisher": "厚生労働省",
-    "url": "https://www.mhlw.go.jp/stf/newpage_02783.html",
+    "publisher": "厚生労働省・人生会議ポータルサイト",
+    "url": "https://www.mhlw.go.jp/acp-jinseikaigi/about/",
     "section": "人生会議の定義・繰り返し話し合い共有",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "articleIds": [
-      "CARE-H16"
+      "CARE-H16",
+      "CARE-H13"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "sourceRole": "explanation",
-    "reviewScope": "未確定",
+    "sourceRole": "official_explanation",
+    "reviewScope": "ACPの考え方、本人の希望と繰り返しの話し合い",
     "claimReviews": [
       {
         "articleId": "CARE-H16",
@@ -181,23 +191,46 @@ window.CARE_SOURCES=[
         "scope": "厚労省公式掲載ページの検索抜粋。十分な話合いと本人意思決定、多職種チーム。",
         "checkedUrl": "https://www.mhlw.go.jp/stf/newpage_02783.html",
         "status": "official_search_excerpt_checked"
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "ACP",
+        "provision": "人生会議の説明・進め方",
+        "scope": "本人の大切にしたいこと、家族や信頼する人との共有、気持ちが変わる場合は何度でも話し合うことを確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/acp-jinseikaigi/about/",
+        "status": "official_current_page_checked"
       }
     ]
   },
   {
     "id": "S09",
-    "title": "認知症の人の日常生活・社会生活における意思決定支援ガイドラインへの案内",
+    "title": "意思決定支援について総合的に学ぼう",
     "publisher": "厚生労働省",
-    "url": "https://guardianship.mhlw.go.jp/organization/welfare/",
+    "url": "https://guardianship.mhlw.go.jp/guardian/awareness/",
     "section": "ガイドラインへのリンク（本文未照合）",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "articleIds": [
-      "CARE-H16"
+      "CARE-H16",
+      "CARE-H13"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "sourceRole": "portal",
-    "reviewScope": "未確定"
+    "sourceRole": "official_explanation",
+    "reviewScope": "本人の意思の把握、支援チームによる記録・共有",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "本人の意思をくみ取る支援",
+        "provision": "意思決定支援の話し合いのチェックポイント",
+        "scope": "本人の参加を検討し、必要情報を集め、本人の意思・支援方法についてチームで話し合い、内容を文書に記録・共有することを確認。",
+        "checkedUrl": "https://guardianship.mhlw.go.jp/guardian/awareness/",
+        "status": "official_current_page_checked"
+      }
+    ]
   },
   {
     "id": "S10",
@@ -345,8 +378,8 @@ window.CARE_SOURCES=[
       "CARE-H13"
     ],
     "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
-    "sourceRole": "notice",
-    "reviewScope": "提供原文の指定箇所の部分照合。記事の正確な見出し・全文・現行性は未照合。",
+    "sourceRole": "guideline",
+    "reviewScope": "有料老人ホームの運営、勤務表、契約、重要事項説明、前払金",
     "claimReviews": [
       {
         "articleId": "CARE-H01",
@@ -417,6 +450,16 @@ window.CARE_SOURCES=[
         "scope": "有料老人ホームの管理・契約・入居者保護に関する指導指針を確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
         "status": "official_source_checked"
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "見学・契約で確認すること",
+        "provision": "有料老人ホーム設置運営標準指導指針 第9～12項",
+        "scope": "職員の勤務状況を勤務表で把握すること、入居前の説明、契約条件、前払金の算定根拠・返還額・保全措置の確認事項を照合。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6275&dataType=1&pageNo=1",
+        "status": "official_current_version_checked"
       }
     ]
   },
@@ -567,11 +610,12 @@ window.CARE_SOURCES=[
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
     "articleIds": [
-      "CARE-H08"
+      "CARE-H08",
+      "CARE-H13"
     ],
     "note": "厚生労働省掲載の現行省令本文を確認。医師配置の最低人数・端数処理・宿直医配置等の例外を本文と照合。",
     "sourceRole": "law",
-    "reviewScope": "現行基準のⅠ型・Ⅱ型定義、人員配置、対象・入退所、基本的な施設サービスを確認。",
+    "reviewScope": "介護医療院の職員配置の常勤換算と施設基準",
     "claimReviews": [
       {
         "articleId": "CARE-H08",
@@ -612,6 +656,16 @@ window.CARE_SOURCES=[
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "職員配置の比較",
+        "provision": "介護医療院基準・常勤換算方法",
+        "scope": "勤務延時間数を常勤職員の勤務すべき時間数で除する常勤換算の考え方を確認。実際の勤務時間帯・同時配置は勤務表で別途確認する説明を支持。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
+        "status": "official_current_version_checked"
       }
     ]
   },
@@ -750,13 +804,14 @@ window.CARE_SOURCES=[
     "section": "第11条第1項第1・2号、第13項、第13条、附則B型第14条",
     "articleIds": [
       "CARE-H10",
-      "CARE-H12"
+      "CARE-H12",
+      "CARE-H13"
     ],
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
     "note": "厚生労働省掲載の現行基準省令と附則を条文ごとに確認。",
     "sourceRole": "law",
-    "reviewScope": "軽費老人ホームの入所対象、職員配置、夜間体制、費用、退所時支援",
+    "reviewScope": "軽費老人ホームの基準と常勤換算による職員数",
     "claimReviews": [
       {
         "articleId": "CARE-H14",
@@ -836,6 +891,16 @@ window.CARE_SOURCES=[
         "scope": "軽費老人ホームの入居条件・夜間配置・費用を現行基準で確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
         "status": "official_source_checked"
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "職員配置の比較",
+        "provision": "軽費老人ホーム基準第11条第3項",
+        "scope": "常勤換算方法が勤務延時間数を常勤職員の勤務時間数で除する方法であることを確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
+        "status": "official_current_version_checked"
       }
     ],
     "publisher": "厚生労働省"
@@ -848,13 +913,14 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H11",
       "CARE-H04",
-      "CARE-H10"
+      "CARE-H10",
+      "CARE-H13"
     ],
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
     "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
     "sourceRole": "law",
-    "reviewScope": "軽費老人ホームの法的位置づけ",
+    "reviewScope": "老人福祉法の有料老人ホームと前払金に関する規定",
     "claimReviews": [
       {
         "articleId": "CARE-H06",
@@ -886,16 +952,6 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
         "currentVersionVerified": true
-      },
-      {
-        "articleId": "CARE-H13",
-        "topic": "契約",
-        "provision": "第29条第10項",
-        "scope": "前払金返還契約の義務",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
       },
       {
         "reviewedAt": "2026-12-02",
@@ -956,6 +1012,16 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H10",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "有料老人ホーム契約",
+        "provision": "老人福祉法第29条第7～9項",
+        "scope": "前払金の算定根拠の明示、返還契約と返還に関する法令上の規定を現行法で確認。細部の確認事項はS16、保全措置の額はS74で個別照合。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
+        "status": "official_current_version_checked"
       }
     ],
     "publisher": "厚生労働省"
@@ -1019,7 +1085,6 @@ window.CARE_SOURCES=[
     "section": "掲載通知一覧・ガイドラインの趣旨",
     "publisher": "厚生労働省",
     "articleIds": [
-      "CARE-H13",
       "CARE-H15"
     ],
     "verificationStatus": "candidate",
@@ -1373,7 +1438,7 @@ window.CARE_SOURCES=[
     ],
     "note": "厚生労働省掲載の現行基準本文で確認。定期検討と多職種協議は省令第8条、3か月の頻度は別途解釈通知S19で照合。",
     "sourceRole": "law",
-    "reviewScope": "現行掲載省令本文の老健の基本方針、配置、入所対象・優先、在宅生活可能性の定期検討と多職種協議、退所時連携。",
+    "reviewScope": "介護老人保健施設の職員配置・常勤換算",
     "relatedSourceIds": [
       "S34"
     ],
@@ -1417,8 +1482,19 @@ window.CARE_SOURCES=[
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "職員配置の比較",
+        "provision": "介護老人保健施設基準・常勤換算方法",
+        "scope": "常勤換算による配置人数は勤務時間の換算値であり、同時勤務の人数とは別であることを確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0",
+        "status": "official_current_version_checked"
       }
-    ]
+    ],
+    "publisher": "厚生労働省"
   },
   {
     "id": "S39",
@@ -1428,8 +1504,7 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "verificationStatus": "candidate",
     "articleIds": [
-      "CARE-H04",
-      "CARE-H13"
+      "CARE-H04"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
@@ -1517,7 +1592,7 @@ window.CARE_SOURCES=[
     ],
     "note": "厚生労働省掲載の現行法令ページを条文ごとに確認。関連するCARE-H13の記録は保持。",
     "sourceRole": "law",
-    "reviewScope": "認知症対応型共同生活介護の現行基準（人員、居室、入退居、費用、医療連携）",
+    "reviewScope": "認知症対応型共同生活介護の配置・勤務時間の基準",
     "relatedSourceIds": [
       "S23"
     ],
@@ -1601,6 +1676,16 @@ window.CARE_SOURCES=[
         "scope": "グループホームの人員・居室・医療連携と入退居時の基準を確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0",
         "status": "official_source_checked"
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "職員配置の比較",
+        "provision": "指定地域密着型サービス基準第90条",
+        "scope": "グループホームの日中配置は常勤換算基準、夜間は各住居に夜勤者を置く基準であり、実際の勤務体制の確認が必要なことを確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0",
+        "status": "official_current_version_checked"
       }
     ],
     "publisher": "厚生労働省"
@@ -1614,8 +1699,7 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "verificationStatus": "candidate",
     "articleIds": [
-      "CARE-H04",
-      "CARE-H13"
+      "CARE-H04"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "law",
@@ -2290,8 +2374,7 @@ window.CARE_SOURCES=[
     "section": "第2条第1～10項",
     "articleIds": [
       "CARE-H06",
-      "CARE-H12",
-      "CARE-H13"
+      "CARE-H12"
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
@@ -2712,7 +2795,7 @@ window.CARE_SOURCES=[
     "checkedAt": "2026-12-02",
     "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
     "sourceRole": "law",
-    "reviewScope": "該当記載のみ",
+    "reviewScope": "有料老人ホームの前払金返還債務の保全措置",
     "claimReviews": [
       {
         "reviewedAt": "2026-12-02",
@@ -2733,6 +2816,16 @@ window.CARE_SOURCES=[
         "scope": "有料老人ホームの返還債務に対する保証・保険・信託等の保全措置と、保全額が残存償却額又は500万円のいずれか低い額以上とする基準を確認。全額保証ではないことを本文の注意に反映。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa8020&dataType=0&pageNo=1",
         "status": "official_page_checked"
+      },
+      {
+        "articleId": "CARE-H13",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "前払金の保全",
+        "provision": "平成18年厚生労働省告示第266号",
+        "scope": "前払金返還債務の保全額は予定償却期間の残存相当額または500万円の低い方以上など、全額保証ではない制度を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa8020&dataType=0&pageNo=1",
+        "status": "official_current_version_checked"
       }
     ]
   },
@@ -2783,9 +2876,7 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "sourceRole": "law",
     "reviewScope": "検索結果で条文該当箇所確認",
-    "articleIds": [
-      "CARE-H13"
-    ],
+    "articleIds": [],
     "claimReviews": [
       {
         "reviewedAt": "2026-12-02",
