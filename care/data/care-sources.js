@@ -447,7 +447,18 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H06",
+        "topic": "特例入所の手続き",
+        "scope": "要介護1・2の申立てを理由に申込みを拒めないこと、施設と市町村の情報共有等を令和5年改正後全文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S19",
@@ -1580,6 +1591,15 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H06",
+        "topic": "施設費用・負担軽減",
+        "scope": "介護保険自己負担は1～3割、補足給付は所得等に応じた食費・居住費の軽減、高額介護サービス費は介護自己負担の上限制度で食費・居住費とは別であることを厚労省・公表システム資料で確認。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1730,7 +1750,18 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H06",
+        "topic": "特養の提供サービス",
+        "scope": "日常生活の介護、機能訓練、療養上の世話、在宅復帰を念頭に置く基本的な役割を現行公表システムで確認。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group14.html",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S56",
