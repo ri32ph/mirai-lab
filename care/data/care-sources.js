@@ -77,6 +77,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "養護老人ホームの概要・対象・相談先",
+        "provision": "厚生労働省「高齢者向け住まい」5-1～5-3",
+        "scope": "施設の目的、65歳以上、環境上・経済的事情、居住市区町村への相談・自治体の決定",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -829,6 +839,18 @@ window.CARE_SOURCES=[
     "reviewScope": "未確定",
     "relatedSourceIds": [
       "S05"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H11",
+        "topic": "養護老人ホームの概要・対象・相談先",
+        "provision": "厚生労働省「高齢者向け住まい」5-1～5-3",
+        "scope": "環境上・経済的事情の双方を確認し、居住する市区町村が調査・決定すること",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
     ]
   },
   {
@@ -1112,7 +1134,19 @@ window.CARE_SOURCES=[
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H11",
+        "topic": "施設の目的・支援",
+        "provision": "厚生労働省「養護老人ホーム及び軽費老人ホーム・ケアハウスの概要」2ページ",
+        "scope": "市町村の措置による入所、食事・機能訓練等を通じた自立支援。費用額・統計値は記事に転用していない",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12201000/001497173.pdf#page=2",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S38",
@@ -1794,7 +1828,19 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H11",
+        "topic": "環境上・経済的な理由",
+        "provision": "厚生労働省「措置の対象となる者」1ページ",
+        "scope": "住居・家族等の環境、生活保護・住民税所得割・災害等の経済事情。法令条文を優先根拠として併用",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001460033.pdf#page=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S62",
