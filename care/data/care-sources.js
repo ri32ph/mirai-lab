@@ -493,74 +493,79 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000196478.html",
     "section": "2.介護医療院について",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省の介護医療院案内ページを確認。詳細な職員基準等はS21・S35で照合。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "厚生労働省掲載の現行介護医療院制度案内。長期的な医療と介護のニーズ、医療機能と生活施設機能を照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H08",
+        "topic": "介護医療院の概要",
+        "provision": "厚生労働省・介護医療院制度案内",
+        "scope": "長期的な医療と介護のニーズを併せ持ち、日常的な医学管理・看取り等の医療機能と生活施設機能を持つという概要を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000196478.html",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S21",
     "title": "介護医療院の人員、施設及び設備並びに運営に関する基準",
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
-    "section": "第4条第1～4項",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "section": "第2条、第3条、第4条、第12条",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省掲載の現行省令本文を確認。医師配置の最低人数・端数処理・宿直医配置等の例外を本文と照合。",
     "sourceRole": "law",
-    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "reviewScope": "現行基準のⅠ型・Ⅱ型定義、人員配置、対象・入退所、基本的な施設サービスを確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H08",
-        "topic": "施設の目的",
-        "provision": "第2条",
-        "scope": "長期療養と医療・介護・生活支援",
-        "status": "supplied_text_checked",
+        "topic": "Ⅰ型・Ⅱ型",
+        "provision": "第3条第2・3号",
+        "scope": "Ⅰ型療養床は重篤な身体疾患や身体合併症を有する認知症高齢者等、Ⅱ型はⅠ型以外と定義。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230&dataType=0",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H08",
-        "topic": "生活環境",
-        "provision": "第44条",
-        "scope": "ユニット型の生活の連続性",
-        "status": "supplied_text_checked",
+        "topic": "施設の対象・入所",
+        "provision": "第12条第1～6項",
+        "scope": "医療・療養等を必要とする者を対象とし、空床を超える申込みでは必要性を勘案して優先。入所者の居宅生活可否を定期検討する。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230&dataType=0",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
-        "page": "care/housing/staffing.html",
-        "topic": "介護医療院",
-        "provision": "第4条",
-        "scope": "医師・薬剤師・看護・介護・リハ職の基本基準と医師端数処理",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H08",
-        "topic": "施設目的・入所優先",
-        "provision": "第2条・入所に関する規定",
-        "scope": "長期療養と生活支援、必要性の高い申込者の優先",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
-        "status": "official_search_excerpt_checked",
+        "topic": "職員配置",
+        "provision": "第4条第1項",
+        "scope": "医師はⅠ型48対1（最低3人）、Ⅱ型100対1（最低1人）等を基本とする。薬剤師150対1/300対1、看護職員6対1、介護職員Ⅰ型5対1・Ⅱ型6対1、リハ職は実情に応じた適当数。常勤換算、端数・宿直等の例外を含む。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230&dataType=0",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H08",
-        "topic": "介護医療院の職員配置",
-        "provision": "介護医療院基準第4条第1～4項",
-        "scope": "医師のⅠ型48対1・Ⅱ型100対1（施設最低人数及び例外あり）、薬剤師150対1/300対1、看護職員6対1、介護職員5対1/6対1を現行条文で確認。",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
-        "status": "official_page_checked",
+        "topic": "施設サービス",
+        "provision": "第1条の2",
+        "scope": "施設サービス計画に基づいて、療養上の管理、看護、医学的管理下の介護、機能訓練、必要な医療及び日常生活上の世話を行う。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230&dataType=0",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
@@ -1087,16 +1092,28 @@ window.CARE_SOURCES=[
     "id": "S33",
     "title": "介護サービス情報公表システム：介護医療院",
     "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group26.html",
-    "section": "サービス概要・ここに注意・利用者負担",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "section": "サービス概要・利用対象・利用者負担",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H08",
       "CARE-H12"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省所管の介護サービス情報公表システムの現行表示を確認。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "介護医療院の現行サービス説明、要介護1～5の利用対象、生活費用の項目。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H08",
+        "topic": "サービス・利用対象・費用",
+        "provision": "公表されている介護サービス・介護医療院",
+        "scope": "長期療養が必要な人に療養上の管理、看護、介護、機能訓練等を提供。要介護1～5の認定を受けた人が対象。サービス費のほか食費・居住費・日常生活費がかかる。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group26.html",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S34",
@@ -1131,15 +1148,27 @@ window.CARE_SOURCES=[
     "id": "S35",
     "title": "介護医療院とは",
     "url": "https://www.mhlw.go.jp/kaigoiryouin/about/",
-    "section": "他の介護施設との違い",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "section": "介護医療院の役割・理念・施設類型",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H08"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省の介護医療院公式ホームページの現行掲載内容を確認。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "Ⅰ型・Ⅱ型の利用者像、長期療養と生活施設の役割、配置基準表を照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H08",
+        "topic": "Ⅰ型・Ⅱ型と長期療養",
+        "provision": "施設類型・役割説明",
+        "scope": "Ⅰ型は介護療養病床相当で重い身体疾患等、Ⅱ型は老健相当以上でⅠ型より比較的容体が安定した者を主に想定すること、看取り・ターミナルケアを含む長期療養・生活施設の役割を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/kaigoiryouin/about/",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
   },
   {
     "id": "S36",
@@ -1448,7 +1477,8 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H06",
       "CARE-H07",
-      "CARE-H12"
+      "CARE-H12",
+      "CARE-H08"
     ],
     "note": "厚生労働省掲載通知の現行本文を確認。",
     "sourceRole": "notice",
@@ -1459,6 +1489,16 @@ window.CARE_SOURCES=[
         "topic": "おむつ代",
         "provision": "別紙（4）",
         "scope": "介護保健施設サービスのおむつ代、おむつカバー代、関連洗濯費は保険給付対象のため徴収できない。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H08",
+        "topic": "おむつ代",
+        "provision": "老企第54号・別紙（4）",
+        "scope": "介護保健施設サービスのおむつ、おむつカバー、関連洗濯費は保険給付対象で徴収不可。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
@@ -1477,7 +1517,6 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H04",
       "CARE-H06",
-      "CARE-H08",
       "CARE-H09",
       "CARE-H12"
     ],
@@ -1516,7 +1555,6 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "articleIds": [
       "CARE-H06",
-      "CARE-H08",
       "CARE-H12"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
@@ -1604,6 +1642,16 @@ window.CARE_SOURCES=[
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H08",
+        "topic": "費用・負担軽減",
+        "provision": "介護サービス情報公表システム・利用料解説",
+        "scope": "介護保険サービス費の自己負担に加え、食費、居住費、日常生活費が必要となること、条件により負担軽減制度があることを確認。個別額は施設等で異なる。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1671,7 +1719,6 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H05",
       "CARE-H06",
-      "CARE-H08",
       "CARE-H09",
       "CARE-H10",
       "CARE-H12"
@@ -2047,8 +2094,7 @@ window.CARE_SOURCES=[
     "url": "https://www.mhlw.go.jp/stf/newpage_67729.html",
     "section": "第3 関係法令・通知等(1) 4 給付調整",
     "articleIds": [
-      "CARE-H06",
-      "CARE-H08"
+      "CARE-H06"
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
@@ -2096,18 +2142,18 @@ window.CARE_SOURCES=[
   {
     "id": "S67",
     "title": "医療保険と介護保険の給付調整に関する留意事項等の一部改正（老老発0327第2号・保医発0327第4号）",
-    "url": "https://www.mhlw.go.jp/content/001697767.pdf",
-    "section": "第3の1・2",
+    "url": "https://www.mhlw.go.jp/content/12400000/001697767.pdf",
+    "section": "令和8年改正通知 第3（介護医療院入所者の医療機関受診等）",
     "articleIds": [
       "CARE-H08"
     ],
     "publisher": "厚生労働省",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "effectiveAt": "2026-06-01",
     "sourceRole": "notice",
-    "reviewScope": "提供PDF部分照合。URL現行性未確認",
-    "note": "正式公開前に原典の現行性を確認",
+    "reviewScope": "令和8年6月1日適用の現行給付調整。施設で提供困難な医療時の転医・対診、介護医療院サービス費に含まれる診療の重複請求不可、専門的診療の医療保険算定可を確認。",
+    "note": "厚生労働省サイト掲載の保医発0327第4号・老老発0327第2号を確認。薬剤給付の例外に関する説明はS85と併せて参照。",
     "claimReviews": [
       {
         "page": "care/housing/costs.html",
@@ -2117,6 +2163,16 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H08",
+        "topic": "外部医療機関・医療保険",
+        "provision": "令和8年保医発0327第4号・老老発0327第2号 第3",
+        "scope": "介護医療院で必要な医療の提供が困難な場合は医療機関への転医・対診が原則。サービス費に含まれる診療は他院で重複算定できず、専門的診療費は要件の範囲で医療保険算定可。令和8年6月1日適用。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12400000/001697767.pdf",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -2375,8 +2431,7 @@ window.CARE_SOURCES=[
     "section": "別紙27・1ページ",
     "publisher": "厚生労働省",
     "articleIds": [
-      "CARE-H06",
-      "CARE-H08"
+      "CARE-H06"
     ],
     "verificationStatus": "candidate",
     "checkedAt": null,
@@ -2444,7 +2499,6 @@ window.CARE_SOURCES=[
     "reviewScope": "検索結果とPDF抽出本文の部分照合。画像取得失敗。",
     "articleIds": [
       "CARE-H06",
-      "CARE-H08",
       "CARE-H12",
       "CARE-H13"
     ],
@@ -2689,6 +2743,33 @@ window.CARE_SOURCES=[
         "scope": "要介護1～5の認定を受けた人が対象。可能な限り自立した日常生活と在宅復帰を目指し、リハビリテーション、必要な医療、介護を提供するとの説明を確認。",
         "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group15.html",
         "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
+    ]
+  },
+  {
+    "id": "S85",
+    "title": "令和6年度診療報酬改定・高齢者施設の薬剤管理及び調剤報酬",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/10808000/001598462.pdf#page=79",
+    "section": "介護医療院・介護老人保健施設の薬剤管理／調剤報酬",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "articleIds": [
+      "CARE-H08"
+    ],
+    "sourceRole": "official_notice_summary",
+    "reviewScope": "施設サービス費に含まれる薬剤管理と、薬剤費を医療保険で給付できる限定例外の存在。",
+    "note": "厚生労働省の診療報酬改定資料。抗がん剤・抗ウイルス剤・麻薬等の一部薬剤について、往診医の処方等の条件付き医療保険給付を確認。2026年改正の外部受診はS67で別途照合。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H08",
+        "topic": "薬剤費の例外",
+        "provision": "令和6年度診療報酬改定資料・高齢者施設の薬剤管理",
+        "scope": "介護医療院等では施設内の医師・薬剤師等が薬剤管理を行い、一部薬剤費について往診医の処方等の条件下で医療保険給付が可能とする説明を確認。本文は個別薬・条件を断定せず例外の存在に留めている。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/10808000/001598462.pdf#page=79",
+        "status": "official_document_checked_with_scope_limitation",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
