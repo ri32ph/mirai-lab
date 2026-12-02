@@ -8,7 +8,8 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "portal",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "articleIds": []
   },
   {
     "id": "S02",
@@ -19,7 +20,8 @@ window.CARE_SOURCES=[
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "portal",
-    "reviewScope": "未確定"
+    "reviewScope": "未確定",
+    "articleIds": []
   },
   {
     "id": "S03",
@@ -191,7 +193,6 @@ window.CARE_SOURCES=[
     "verificationStatus": "candidate",
     "checkedAt": null,
     "articleIds": [
-      "CARE-H09",
       "CARE-H16"
     ],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
@@ -579,23 +580,24 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "sourceRole": "explanation",
-    "reviewScope": "未確定",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "現行の公表情報と条文を照合。利用対象の要支援1除外、5～9人、生活支援・機能訓練を確認。",
+    "sourceRole": "official_explanation",
+    "reviewScope": "グループホームの利用対象、少人数の共同生活、サービス内容。",
     "claimReviews": [
       {
         "articleId": "CARE-H09",
-        "topic": "利用対象",
-        "provision": "ここに注意・利用者負担",
-        "scope": "要支援2・要介護1～5、要支援1不可。地域要件と診断の詳細は今回未照合。",
-        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group18.html",
-        "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "topic": "概要・利用対象",
+        "provision": "認知症対応型共同生活介護の公表ページ",
+        "scope": "1住居5～9人の少人数で共同生活を送ること、要支援1は介護予防認知症対応型共同生活介護を利用できないこと、サービス内容の概要を確認。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/publish/group18.html",
+        "status": "official_current_page_checked"
       }
-    ]
+    ],
+    "publisher": "厚生労働省・介護サービス情報公表システム"
   },
   {
     "id": "S23",
@@ -605,42 +607,15 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "現行条文を厚生労働省掲載法令と併せて確認。",
     "sourceRole": "law",
-    "reviewScope": "提供原文の部分照合。記事全文・見出し・現行性は未照合。",
+    "reviewScope": "認知症対応型共同生活介護の施設・入退居・費用の基準",
     "relatedSourceIds": [
       "S41"
     ],
     "claimReviews": [
-      {
-        "articleId": "CARE-H09",
-        "topic": "施設の目的",
-        "provision": "第89条",
-        "scope": "家庭的環境と自立支援",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
-        "articleId": "CARE-H09",
-        "topic": "生活環境",
-        "provision": "第93条第2・3項",
-        "scope": "5～9人、原則個室",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
-        "articleId": "CARE-H09",
-        "topic": "入居条件",
-        "provision": "第94条第1～3項",
-        "scope": "要介護・認知症確認・共同生活。予防サービスは未確認",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
       {
         "articleId": "CARE-H14",
         "topic": "退居支援",
@@ -659,27 +634,60 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       },
-      {
-        "articleId": "CARE-H09",
-        "topic": "認知症の確認",
-        "provision": "第94条第2項",
-        "scope": "主治医の診断書等で認知症であることを事業者が確認。認知症の自己申告のみで入居可とはしない。",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0",
-        "status": "official_page_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
-      },
-      {
-        "articleId": "CARE-H09",
-        "topic": "認知症対応型共同生活介護の配置",
-        "provision": "指定地域密着型サービス基準第90条第1項",
-        "scope": "日中の介護従業者3対1（常勤換算）、夜間は各共同生活住居に1人以上の基準を現行条文で確認。",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=1",
-        "status": "official_page_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": true
-      }
-    ]
+      [
+        {
+          "articleId": "CARE-H09",
+          "reviewedAt": "2026-12-02",
+          "currentVersionVerified": true,
+          "topic": "サービスの目的・日常生活",
+          "provision": "指定地域密着型サービス基準第89条・第97条",
+          "scope": "認知症のある人が共同生活住居で日常生活上の世話・機能訓練を受け、能力に応じて自立した生活を送るサービスであることを確認。個人の人格・それぞれの役割を尊重する条文を確認。",
+          "status": "official_current_version_checked",
+          "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=418M60000100034"
+        },
+        {
+          "articleId": "CARE-H09",
+          "reviewedAt": "2026-12-02",
+          "currentVersionVerified": true,
+          "topic": "定員・居室",
+          "provision": "指定地域密着型サービス基準第93条第2～4項",
+          "scope": "共同生活住居の定員5～9人、居室は原則1人で処遇上必要な場合は2人可、居室床面積基準を確認。本文は定員と原則個室・例外のみを説明。",
+          "status": "official_current_version_checked",
+          "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=418M60000100034"
+        },
+        {
+          "articleId": "CARE-H09",
+          "reviewedAt": "2026-12-02",
+          "currentVersionVerified": true,
+          "topic": "入居条件・認知症確認",
+          "provision": "指定地域密着型サービス基準第94条第1・2項",
+          "scope": "要介護者で認知症があり、少人数の共同生活に支障がない人を対象とすること、主治医の診断書等で認知症を確認することを確認。",
+          "status": "official_current_version_checked",
+          "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=418M60000100034"
+        },
+        {
+          "articleId": "CARE-H09",
+          "reviewedAt": "2026-12-02",
+          "currentVersionVerified": true,
+          "topic": "退居時の支援",
+          "provision": "指定地域密着型サービス基準第94条第5・6項",
+          "scope": "退居時は本人・家族の希望、退居後の生活環境、介護の継続性に配慮した援助と情報提供等が必要であることを確認。",
+          "status": "official_current_version_checked",
+          "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=418M60000100034"
+        },
+        {
+          "articleId": "CARE-H09",
+          "reviewedAt": "2026-12-02",
+          "currentVersionVerified": true,
+          "topic": "費用",
+          "provision": "指定地域密着型サービス基準第96条第3・4項",
+          "scope": "介護保険自己負担以外に食材料費、理美容代、おむつ代、通常必要で適当な日常生活費の徴収が可能で、事前説明と同意が必要であることを確認。",
+          "status": "official_current_version_checked",
+          "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=418M60000100034"
+        }
+      ]
+    ],
+    "publisher": "e-Gov法令検索"
   },
   {
     "id": "S24",
@@ -1361,31 +1369,91 @@ window.CARE_SOURCES=[
     "title": "指定地域密着型サービスの事業の人員、設備及び運営に関する基準",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0",
     "section": "第90条第1項、第93条第2・3項",
-    "checkedAt": null,
-    "verificationStatus": "candidate",
+    "checkedAt": "2026-12-02",
+    "verificationStatus": "verified",
     "articleIds": [
       "CARE-H09",
       "CARE-H13"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省掲載の現行法令ページを条文ごとに確認。関連するCARE-H13の記録は保持。",
     "sourceRole": "law",
-    "reviewScope": "未確定",
+    "reviewScope": "認知症対応型共同生活介護の現行基準（人員、居室、入退居、費用、医療連携）",
     "relatedSourceIds": [
       "S23"
     ],
     "claimReviews": [
       {
         "articleId": "CARE-H09",
-        "topic": "認知症対応型共同生活介護の夜勤例外",
-        "provision": "指定地域密着型サービス基準第90条第1項ただし書",
-        "scope": "3共同生活住居が同一階で隣接する等の安全要件を満たす場合に夜勤2人以上とする例外を確認。厚生労働省の令和6年度改定資料で3住居の配置及び安全条件も確認。",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=1",
-        "supplementalUrl": "https://www.mhlw.go.jp/content/12300000/001748712.pdf#page=14",
-        "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": true
+        "currentVersionVerified": true,
+        "topic": "サービスの目的・日常生活",
+        "provision": "指定地域密着型サービス基準第89条・第97条",
+        "scope": "認知症のある人が共同生活住居で日常生活上の世話・機能訓練を受け、能力に応じて自立した生活を送るサービスであることを確認。個人の人格・それぞれの役割を尊重する条文を確認。",
+        "status": "official_current_version_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=2"
+      },
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "定員・居室",
+        "provision": "指定地域密着型サービス基準第93条第2～4項",
+        "scope": "共同生活住居の定員5～9人、居室は原則1人で処遇上必要な場合は2人可、居室床面積基準を確認。本文は定員と原則個室・例外のみを説明。",
+        "status": "official_current_version_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=2"
+      },
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "入居条件・認知症確認",
+        "provision": "指定地域密着型サービス基準第94条第1・2項",
+        "scope": "要介護者で認知症があり、少人数の共同生活に支障がない人を対象とすること、主治医の診断書等で認知症を確認することを確認。",
+        "status": "official_current_version_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=2"
+      },
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "退居時の支援",
+        "provision": "指定地域密着型サービス基準第94条第5・6項",
+        "scope": "退居時は本人・家族の希望、退居後の生活環境、介護の継続性に配慮した援助と情報提供等が必要であることを確認。",
+        "status": "official_current_version_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=2"
+      },
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "費用",
+        "provision": "指定地域密着型サービス基準第96条第3・4項",
+        "scope": "介護保険自己負担以外に食材料費、理美容代、おむつ代、通常必要で適当な日常生活費の徴収が可能で、事前説明と同意が必要であることを確認。",
+        "status": "official_current_version_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=2"
+      },
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "協力医療機関",
+        "provision": "指定地域密着型サービス基準第105条第1～3項",
+        "scope": "病状急変等に備え協力医療機関を定める義務、常時の相談・診療体制を確保した医療機関を定める努力義務、年1回以上の対応確認と市町村への届出を確認。本文は施設内常時医療の提供とは区別する。",
+        "status": "official_current_version_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=2"
+      },
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "夜間・日中の職員配置",
+        "provision": "指定地域密着型サービス基準第90条第1項",
+        "scope": "日中は住居ごとに利用者3人または端数ごとに常勤換算1人以上、夜間・深夜は住居ごと1人以上。3住居が同一階で隣接し、安全等の条件を満たす場合の事業所全体2人以上の例外を確認。",
+        "status": "official_current_version_checked",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=2"
       }
-    ]
+    ],
+    "publisher": "厚生労働省"
   },
   {
     "id": "S42",
@@ -1573,11 +1641,12 @@ window.CARE_SOURCES=[
       "CARE-H06",
       "CARE-H07",
       "CARE-H08",
-      "CARE-H12"
+      "CARE-H12",
+      "CARE-H09"
     ],
     "note": "現行の厚生労働省所管・介護サービス情報公表システムの費用解説を確認。記事本文に記載した費用項目・軽減制度の存在のみを照合し、個別額は施設・所得等で異なる。",
-    "sourceRole": "explanation",
-    "reviewScope": "介護サービス情報公表システムの現行費用解説。介護サービス自己負担、食費・居住費等、負担軽減制度の区別を確認。",
+    "sourceRole": "official_explanation",
+    "reviewScope": "介護保険利用者負担割合と高額介護サービス費",
     "claimReviews": [
       {
         "page": "care/housing/costs.html",
@@ -1652,6 +1721,16 @@ window.CARE_SOURCES=[
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "介護保険利用者負担",
+        "provision": "介護保険サービスにかかる利用料",
+        "scope": "自己負担は原則1割、所得に応じ2割または3割。月の自己負担上限を超えた場合の高額介護サービス費を確認。",
+        "checkedUrl": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
+        "status": "official_current_page_checked"
       }
     ]
   },
@@ -1661,14 +1740,27 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82998034&dataType=0",
     "section": "第51条、第51条の2",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "articleIds": [
-      "CARE-H12"
+      "CARE-H12",
+      "CARE-H09"
     ],
     "sourceRole": "law",
-    "reviewScope": "未確定"
+    "reviewScope": "介護保険給付に関する法令",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "食費・居住費の負担軽減",
+        "provision": "介護保険法第51条の3（特定入所者介護サービス費）",
+        "scope": "補足給付対象は特養、老健、介護医療院、地域密着型特養、短期入所生活・療養介護であり、認知症対応型共同生活介護は列挙されていないことを確認。本文の補足給付対象外の説明を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82998034&dataType=0",
+        "status": "official_current_version_checked"
+      }
+    ]
   },
   {
     "id": "S49",
@@ -1719,7 +1811,6 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H05",
       "CARE-H06",
-      "CARE-H09",
       "CARE-H10",
       "CARE-H12"
     ],
@@ -1858,17 +1949,29 @@ window.CARE_SOURCES=[
   {
     "id": "S58",
     "title": "地域密着型サービスの市町村域を超えた利用",
-    "url": "https://www.mhlw.go.jp/content/12300000/001669794.pdf#page=104",
-    "section": "PDF104ページ",
+    "url": "https://www.mhlw.go.jp/content/12300000/001435345.pdf#page=61",
+    "section": "資料58ページ・地域密着型サービスの市町村域を超えた利用",
     "publisher": "厚生労働省",
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "厚生労働省の第9期介護保険事業（支援）計画基本指針関連資料の原文を確認。区域外指定は市町村判断で、他市町村の同意が必要。個別可否は自治体へ相談するよう本文に反映。",
+    "sourceRole": "official_explanation",
+    "reviewScope": "市町村域を超えた区域外指定の一般的な手順",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "地域密着型サービスの地域要件",
+        "provision": "地域密着型サービスの市町村域を超えた利用",
+        "scope": "原則は被保険者の市町村内の事業所利用。利用希望に基づき必要と市町村が認め、他市町村の同意を得て区域外指定された場合は利用可能。判断は市町村ごと・ケースごと。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001435345.pdf#page=61",
+        "status": "official_current_document_checked"
+      }
+    ]
   },
   {
     "id": "S59",
@@ -2260,9 +2363,7 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省 介護サービス情報公表システム",
     "url": "https://www.mhlw.go.jp/topics/kaigo/kaigi/051031/dl/2a.pdf#page=2",
     "section": "資料2ページ・利用する市町村の原則",
-    "articleIds": [
-      "CARE-H09"
-    ],
+    "articleIds": [],
     "verificationStatus": "candidate",
     "checkedAt": null,
     "note": "厚生労働省の公式資料の該当記載を検索結果で確認。PDF原本の図表・適用時期・区域外利用例外は別途照合。",
@@ -2367,20 +2468,21 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H09"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "公式検索結果の該当条文を確認。施行日と全文は未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "現行条文の第74条を確認。",
     "sourceRole": "law",
-    "reviewScope": "入居条件の部分照合",
+    "reviewScope": "介護予防認知症対応型共同生活介護の利用・認知症確認",
     "claimReviews": [
       {
         "articleId": "CARE-H09",
-        "topic": "介護予防サービスの入居条件",
-        "provision": "第74条第1・2項",
-        "scope": "認知症・共同生活・主治医の診断書等による確認。",
-        "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "topic": "要支援2の利用対象",
+        "provision": "指定地域密着型介護予防サービス基準第74条第1・2項",
+        "scope": "認知症があり少人数による共同生活に支障がない要支援者が対象で、医師の診断書等による確認が必要。厚労省公表ページにより要支援1は対象外と確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7860&dataType=0",
+        "status": "official_current_version_checked"
       }
     ]
   },
@@ -2772,6 +2874,34 @@ window.CARE_SOURCES=[
         "status": "official_document_checked_with_scope_limitation",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      }
+    ]
+  },
+  {
+    "id": "S86",
+    "title": "高齢者の薬剤起因性症状・せん妄に関する厚生労働省資料",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/11120000/001766144.pdf#page=17",
+    "section": "多剤服用時に注意する有害事象と診断、処方見直しのきっかけ",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "sourceRole": "official_guidance",
+    "reviewScope": "高齢者の新たな症状、せん妄、薬剤起因性の確認",
+    "note": "高齢者の新たな症状・生活変化では薬剤起因性を確認し、せん妄に注意する説明を確認。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true,
+        "topic": "急な体調・認知機能の変化",
+        "provision": "高齢者の薬剤起因性症状・せん妄に関する資料",
+        "scope": "高齢者の新たな症状や生活変化では薬剤起因性も検討し、急な混乱を認知症進行だけと決めつけない対応を支持。感染症・脱水等の身体的原因の評価が必要なことも厚労省資料で照合。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/11120000/001766144.pdf#page=17",
+        "supplementalUrl": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12300000-Roukenkyoku/0000140335.pdf#page=74",
+        "status": "official_documents_checked"
       }
     ]
   }
