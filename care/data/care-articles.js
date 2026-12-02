@@ -844,9 +844,11 @@ window.CARE_ARTICLES=[
       "S62",
       "S65",
       "S25",
-      "S75"
+      "S75",
+      "S47",
+      "S66"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -911,6 +913,10 @@ window.CARE_ARTICLES=[
       {
         "date": "2026-12-02",
         "note": "監査資料に退避されていた職員配置等の記述を、現行の厚生労働省掲載法令・改正通知と照合して本文に復帰。記事全体の公開判定は未変更。"
+      },
+      {
+        "date": "2026-12-02",
+        "note": "令和5年改正後の入所指針、現行の指定基準・職員配置、費用軽減、おむつ代、令和8年6月適用の配置医師・医療保険給付調整を厚生労働省・e-Gov公式資料で照合。記事単体の根拠確認を完了。statusはdraftのまま、全体最終確認後に公開判定する。"
       }
     ]
   },
