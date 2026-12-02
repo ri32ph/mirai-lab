@@ -760,6 +760,16 @@ window.CARE_SOURCES=[
         "scope": "算定根拠の書面明示と必要な保全措置",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1",
         "status": "official_search_excerpt_checked"
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "養護老人ホームの対象と措置",
+        "provision": "老人福祉法第11条第1項第1号",
+        "scope": "65歳以上で環境上及び経済的理由により居宅で養護を受けることが困難な場合に、市町村が養護老人ホームへの入所又は委託の措置を行うこと。厚生労働省の現行掲載法令の条文を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1641,6 +1651,16 @@ window.CARE_SOURCES=[
         "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "経済的理由",
+        "provision": "老人福祉法施行令第6条第1～3号",
+        "scope": "世帯が生活保護を受けること、本人及び生計維持者に市町村民税所得割がないこと、災害その他により世帯の生活状態が困窮していると認められること。厚生労働省掲載の現行施行令で3号すべてを確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82112000&dataType=0&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1957,6 +1977,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "施設概要・対象者・相談先",
+        "provision": "厚生労働省「高齢者向け住まい」5-1～5-3",
+        "scope": "65歳以上、環境上及び経済的理由、在宅生活の困難、居住する市区町村への相談、自治体による調査・決定の記載を現行の厚生労働省ページで確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
