@@ -1304,6 +1304,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H04",
+        "topic": "看護職員の最低配置",
+        "provision": "指定居宅サービス等基準第175条第1項第2号ロ",
+        "scope": "総利用者数30人以下では常勤換算1人以上、30人を超える場合は1人に50人又はその端数ごとに1人を加える基準を現行条文で照合。介護予防と一体運営する場合は総利用者数で算定。",
+        "checkedUrl": "https://laws.e-gov.go.jp/law/411M50000100037",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
