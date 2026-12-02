@@ -697,22 +697,12 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H10"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "note": "厚生労働省掲載の現行基準省令と附則を条文ごとに確認。",
     "sourceRole": "law",
-    "reviewScope": "提供原文の指定条文と記述の部分照合。URL・現行性・資料全体は未照合。",
+    "reviewScope": "軽費老人ホームの入所対象、職員配置、夜間体制、費用、退所時支援",
     "claimReviews": [
-      {
-        "articleId": "CARE-H10",
-        "heading": "入居条件",
-        "provision": "第13条",
-        "scope": "60歳以上、同居者の年齢例外、生活上の不安と家族援助困難。旧類型・所得条件は別途照合。",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
-      },
       {
         "articleId": "CARE-H14",
         "heading": "施設による違い",
@@ -733,26 +723,57 @@ window.CARE_SOURCES=[
         "currentVersionVerified": false
       },
       {
-        "articleId": "CARE-H10",
-        "topic": "年齢要件の例外",
-        "provision": "第13条",
-        "scope": "配偶者・三親等内親族等の同居例外",
+        "topic": "入居条件",
+        "provision": "軽費老人ホーム基準第13条・附則のA型/B型関係",
+        "scope": "一般の軽費老人ホームの入所対象は、自立生活に不安があり家族援助が困難な人で、原則60歳以上。配偶者、三親等内親族その他特別事情の例外を確認。A型・B型に関する附則の別基準を区別。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
-        "status": "official_search_excerpt_checked",
+        "status": "official_current_version_checked",
+        "articleId": "CARE-H10",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
-        "articleId": "CARE-H10",
-        "topic": "軽費老人ホームの職員配置",
-        "provision": "軽費老人ホーム基準第11条第1項、第2～9項",
-        "scope": "一般入所者30人以下は介護職員1人以上、31～80人は2人以上、81人以上は2人に実情に応じた適当数を加える基準と、設置を省略できる条件を現行条文で確認。",
+        "topic": "夜間職員配置",
+        "provision": "軽費老人ホーム基準第11条第13項、都市型第37条第7項、附則A型/B型の各配置条項",
+        "scope": "夜間・深夜は宿直または夜勤を行う職員を置く原則と、敷地内の職員住宅等により緊急対応可能な場合の例外を確認。記事は施設ごとに確認するよう案内。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
+        "articleId": "CARE-H10",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "topic": "介護職員配置",
+        "provision": "軽費老人ホーム基準第11条第1項第3号・第2項・第3項・第8項・第9項",
+        "scope": "一般入所者が30人以下なら常勤換算1人以上、31～80人は2人以上、80人超は2人に実情に応じた適当数を加える。特定施設サービス利用者は一般入所者数の定義から除外され、例外規定とA型/B型・都市型の別基準がある点を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
+        "status": "official_current_version_checked",
+        "articleId": "CARE-H10",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "topic": "所得に応じた費用",
+        "provision": "軽費老人ホーム基準第16条及び附則A型/B型の利用料条項",
+        "scope": "サービス提供費は入所者の所得その他の事情を勘案し都道府県知事が定める額。生活費、居住費、居室光熱水費、選択サービスその他適切な日常生活費が別にあり、一律無料ではない。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
+        "status": "official_current_version_checked",
+        "articleId": "CARE-H10",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "topic": "退所時支援",
+        "provision": "軽費老人ホーム基準第14条第2・3項",
+        "scope": "施設での日常生活が困難になった場合、本人と家族の希望を踏まえた情報提供と適切な他サービス利用への援助、退所時の情報提供・連携の努力義務を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
+        "status": "official_current_version_checked",
+        "articleId": "CARE-H10",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
-    ]
+    ],
+    "publisher": "厚生労働省"
   },
   {
     "id": "S25",
@@ -761,13 +782,14 @@ window.CARE_SOURCES=[
     "section": "第11条第1項第1号",
     "articleIds": [
       "CARE-H11",
-      "CARE-H04"
+      "CARE-H04",
+      "CARE-H10"
     ],
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
     "note": "厚生労働省の現行掲載原典の該当箇所を確認。個々の主張との対応は claimReviews に記録。",
     "sourceRole": "law",
-    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
+    "reviewScope": "軽費老人ホームの法的位置づけ",
     "claimReviews": [
       {
         "articleId": "CARE-H06",
@@ -778,16 +800,6 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
         "currentVersionVerified": true
-      },
-      {
-        "articleId": "CARE-H10",
-        "heading": "どのような施設？",
-        "provision": "第20条の6",
-        "scope": "無料又は低額の料金で日常生活上必要な便宜を供与する目的。",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
       },
       {
         "articleId": "CARE-H11",
@@ -869,8 +881,19 @@ window.CARE_SOURCES=[
         "scope": "前払金算定の基礎の書面明示と保全措置、第10項による契約解除・死亡時の返還契約義務を現行条文で確認。返還額の具体的算定は施行規則と併せて確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1",
         "status": "official_page_checked"
+      },
+      {
+        "topic": "軽費老人ホームの制度目的",
+        "provision": "老人福祉法第20条の6",
+        "scope": "無料又は低額な料金で、居宅生活が困難な高齢者に日常生活上必要な便宜を提供する施設という制度上の位置づけを確認。全費用が無料という意味ではない。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000",
+        "status": "official_current_version_checked",
+        "articleId": "CARE-H10",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
-    ]
+    ],
+    "publisher": "厚生労働省"
   },
   {
     "id": "S26",
@@ -884,8 +907,8 @@ window.CARE_SOURCES=[
     "verificationStatus": "verified",
     "checkedAt": "2026-12-02",
     "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
-    "sourceRole": "explanation",
-    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
+    "sourceRole": "official_explanation",
+    "reviewScope": "軽費老人ホームと養護老人ホームの利用手続きの違い",
     "relatedSourceIds": [
       "S05"
     ],
@@ -899,8 +922,19 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "topic": "利用手続き",
+        "provision": "厚生労働省・高齢者向け住まい案内「軽費老人ホーム」",
+        "scope": "軽費老人ホームは利用者と施設が直接契約する旨を確認。養護老人ホームの措置との違いを説明する本文を確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
+        "status": "official_current_page_checked",
+        "articleId": "CARE-H10",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
-    ]
+    ],
+    "publisher": "厚生労働省"
   },
   {
     "id": "S27",
@@ -1186,9 +1220,7 @@ window.CARE_SOURCES=[
     "section": "老人福祉施設 (2)",
     "checkedAt": null,
     "verificationStatus": "candidate",
-    "articleIds": [
-      "CARE-H10"
-    ],
+    "articleIds": [],
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
     "sourceRole": "explanation",
     "reviewScope": "未確定"
@@ -1206,8 +1238,8 @@ window.CARE_SOURCES=[
       "CARE-H11"
     ],
     "note": "公的機関の原典と該当箇所を確認。個々の主張との対応状況は claimReviews に記録。",
-    "sourceRole": "explanation",
-    "reviewScope": "CARE-H11の参照箇所の出典・現行掲載を確認。",
+    "sourceRole": "official_explanation",
+    "reviewScope": "軽費老人ホームの類型、支援内容、特定施設指定の説明",
     "claimReviews": [
       {
         "articleId": "CARE-H11",
@@ -1216,6 +1248,16 @@ window.CARE_SOURCES=[
         "scope": "市町村の措置による入所、食事・機能訓練等を通じた自立支援。費用額・統計値は記事に転用していない",
         "checkedUrl": "https://www.mhlw.go.jp/content/12201000/001497173.pdf#page=2",
         "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "topic": "軽費老人ホームの類型・サービス",
+        "provision": "養護老人ホーム及び軽費老人ホーム・ケアハウスの概要",
+        "scope": "A型、B型、ケアハウス、都市型の類型、A型の食事提供とB型の自炊前提、ケアハウスの生活支援・特定施設指定の可能性を確認。本文は類型説明に利用し、参考資料中の概算額は記事の費用相場として転用していない。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12201000/001497173.pdf#page=2",
+        "status": "official_current_document_checked",
+        "articleId": "CARE-H10",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
@@ -1811,7 +1853,6 @@ window.CARE_SOURCES=[
       "CARE-H04",
       "CARE-H05",
       "CARE-H06",
-      "CARE-H10",
       "CARE-H12"
     ],
     "sourceRole": "explanation",
@@ -1829,7 +1870,6 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H01",
       "CARE-H03",
-      "CARE-H10",
       "CARE-H11",
       "CARE-H12"
     ],
@@ -1979,9 +2019,7 @@ window.CARE_SOURCES=[
     "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/term.html",
     "section": "軽費老人ホーム A型・B型",
     "publisher": "厚生労働省",
-    "articleIds": [
-      "CARE-H10"
-    ],
+    "articleIds": [],
     "verificationStatus": "candidate",
     "checkedAt": null,
     "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
