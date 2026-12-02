@@ -2416,9 +2416,9 @@ window.CARE_SOURCES=[
     "url": "https://www.mhlw.go.jp/content/001347959.pdf",
     "section": "別表1ページ",
     "sourceRole": "guideline",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "reviewScope": "公式掲載PDF第1ページの原本画像と本文照合。後続改正の全履歴は未確認。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-02",
+    "reviewScope": "有料老人ホームの類型、介護付き表示条件、一般型・外部サービス利用型の説明。個別の入居条件や料金は別途確認。",
     "articleIds": [
       "CARE-H01",
       "CARE-H02",
@@ -2451,11 +2451,11 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H04",
         "topic": "類型",
         "provision": "別表1ページ",
-        "scope": "一般型と外部サービス利用型の区別",
+        "scope": "別表の一般型・外部サービス利用型の説明、指定の必要性、安否確認・計画作成と委託先の介護提供を原文で確認。",
         "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
-        "status": "official_page_checked",
+        "status": "official_document_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H05",
@@ -2467,7 +2467,8 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
       }
-    ]
+    ],
+    "note": "厚生労働省公式ページから現行掲載PDFの別表を直接取得し、類型・表示事項を確認。"
   },
   {
     "id": "S81",
