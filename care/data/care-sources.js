@@ -770,6 +770,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "費用",
+        "provision": "老人福祉法第28条第1項",
+        "scope": "市町村が措置費用を当該措置対象者又は扶養義務者から徴収できる旨を確認。具体的な徴収額・自治体別基準は本照合の対象外。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82111000&dataType=0&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1243,6 +1253,16 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "生活支援・地域連携・医療連携",
+        "provision": "養護老人ホームの設備及び運営に関する基準第15条、第16条、第25条、第28条",
+        "scope": "処遇計画、自立した日常生活に向けた指導・訓練等の援助、協力医療機関の体制、地域との交流に関する現行基準を厚生労働省掲載PDFで確認。個別施設の実施内容は別途確認が必要。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001435163.pdf",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
