@@ -529,6 +529,16 @@ window.CARE_SOURCES=[
         "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H08",
+        "topic": "介護医療院の職員配置",
+        "provision": "介護医療院基準第4条第1～4項",
+        "scope": "医師のⅠ型48対1・Ⅱ型100対1（施設最低人数及び例外あり）、薬剤師150対1/300対1、看護職員6対1、介護職員5対1/6対1を現行条文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6230",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -629,6 +639,16 @@ window.CARE_SOURCES=[
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H09",
+        "topic": "認知症対応型共同生活介護の配置",
+        "provision": "指定地域密着型サービス基準第90条第1項",
+        "scope": "日中の介護従業者3対1（常勤換算）、夜間は各共同生活住居に1人以上の基準を現行条文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -684,6 +704,16 @@ window.CARE_SOURCES=[
         "status": "official_search_excerpt_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H10",
+        "topic": "軽費老人ホームの職員配置",
+        "provision": "軽費老人ホーム基準第11条第1項、第2～9項",
+        "scope": "一般入所者30人以下は介護職員1人以上、31～80人は2人以上、81人以上は2人に実情に応じた適当数を加える基準と、設置を省略できる条件を現行条文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa9961&dataType=0&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1025,6 +1055,18 @@ window.CARE_SOURCES=[
     "reviewScope": "未確定",
     "relatedSourceIds": [
       "S38"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H07",
+        "topic": "老健の職員配置",
+        "provision": "介護老人保健施設基準第2条第1～3項",
+        "scope": "医師及び理学療法士・作業療法士・言語聴覚士は各入所者100人ごとに常勤換算1人以上、看護・介護職員合計は3人ごとに1人以上、薬剤師は実情に応じた適当数と確認。小規模施設等の例外に注意。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999407&dataType=0&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
     ]
   },
   {
@@ -1173,6 +1215,26 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H04",
+        "topic": "一般型の看護・介護職員",
+        "provision": "指定居宅サービス等基準第175条第2項",
+        "scope": "看護職員・介護職員合計を常勤換算で要介護利用者数と要支援利用者数×0.3の合計3人ごとに1人以上とする算定を現行条文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404&dataType=0&pageNo=3",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H04",
+        "topic": "配置基準の特例",
+        "provision": "指定居宅サービス等基準第175条及び令和6年度改正",
+        "scope": "安全・サービスの質・職員負担軽減等の所定要件を満たす場合の3対0.9の特例と複数テクノロジー等の要件を厚生労働省改定資料で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001230329.pdf#page=114",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1207,6 +1269,19 @@ window.CARE_SOURCES=[
     "reviewScope": "未確定",
     "relatedSourceIds": [
       "S23"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H09",
+        "topic": "認知症対応型共同生活介護の夜勤例外",
+        "provision": "指定地域密着型サービス基準第90条第1項ただし書",
+        "scope": "3共同生活住居が同一階で隣接する等の安全要件を満たす場合に夜勤2人以上とする例外を確認。厚生労働省の令和6年度改定資料で3住居の配置及び安全条件も確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82aa7858&dataType=0&pageNo=1",
+        "supplementalUrl": "https://www.mhlw.go.jp/content/12300000/001748712.pdf#page=14",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
     ]
   },
   {
@@ -1226,6 +1301,18 @@ window.CARE_SOURCES=[
     "reviewScope": "未確定",
     "relatedSourceIds": [
       "S39"
+    ],
+    "claimReviews": [
+      {
+        "articleId": "CARE-H04",
+        "topic": "外部サービス利用型の職員配置",
+        "provision": "指定居宅サービス等基準第192条の4第1～4項",
+        "scope": "基本サービス担当の介護職員10人ごとに常勤換算1人、介護予防利用者30人ごとに1人を加える基準、宿直時間帯を除き施設従業者1人以上の確保を現行条文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999404&dataType=0&pageNo=3",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      }
     ]
   },
   {
@@ -1259,6 +1346,16 @@ window.CARE_SOURCES=[
         "topic": "生活支援・地域連携・医療連携",
         "provision": "養護老人ホームの設備及び運営に関する基準第15条、第16条、第25条、第28条",
         "scope": "処遇計画、自立した日常生活に向けた指導・訓練等の援助、協力医療機関の体制、地域との交流に関する現行基準を厚生労働省掲載PDFで確認。個別施設の実施内容は別途確認が必要。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001435163.pdf",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H11",
+        "topic": "養護老人ホームの職員配置",
+        "provision": "養護老人ホーム基準第12条第1項第3号",
+        "scope": "生活相談員は常勤換算で入所者30人又は端数ごとに1人以上。特定施設指定等による減員例外、視覚・聴覚障害者7割超の別基準があることを現行掲載基準で確認。",
         "checkedUrl": "https://www.mhlw.go.jp/content/001435163.pdf",
         "status": "official_page_checked",
         "reviewedAt": "2026-12-02",
@@ -1752,6 +1849,16 @@ window.CARE_SOURCES=[
         "scope": "看護介護合計3対1、看護職員の段階基準、原則前年度平均、勤務延時間による換算、看護職員のうち1人以上常勤。条文本文取得。特例・後続改正は未照合。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999406&dataType=0&pageNo=1",
         "status": "official_page_checked"
+      },
+      {
+        "articleId": "CARE-H06",
+        "topic": "特養の職員配置",
+        "provision": "指定介護老人福祉施設基準第2条第1～6項",
+        "scope": "医師の必要数、看護・介護合計3対1、看護職員の段階基準、機能訓練指導員1以上、薬剤師の独立した項がないことを現行条文で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999406&dataType=0&pageNo=1",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1794,6 +1901,16 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H07",
+        "topic": "老健入所者の処方箋例外",
+        "provision": "令和8年老老発0327第1号・老企第59号改正",
+        "scope": "免疫・アレルギー疾患で入所前から投与継続、他の治療薬で代替不能な場合のJAK阻害薬又は生物学的製剤の処方箋例外及び2026年6月1日適用を確認。",
+        "checkedUrl": "https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/0331124858172/ksvol.1486.pdf#page=3",
+        "status": "official_page_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },

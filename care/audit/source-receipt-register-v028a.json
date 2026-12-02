@@ -31,10 +31,12 @@
         "S42"
       ],
       "title": "指定居宅サービス基準",
-      "reviewStatus": "pending",
-      "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "reviewStatus": "partially_verified",
+      "effectiveDateVerified": true,
+      "articleMatched": true,
+      "applied": true,
+      "reviewedAt": "2026-12-02",
+      "reviewNotes": "指定居宅サービス等基準第175条第2項及び第192条の4第1～4項を照合し、CARE-H04の職員配置記述を復帰。通知全体の照合は別途。"
     },
     {
       "receiptId": "A04",
@@ -42,10 +44,12 @@
         "S62"
       ],
       "title": "指定介護老人福祉施設基準",
-      "reviewStatus": "pending",
-      "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "reviewStatus": "partially_verified",
+      "effectiveDateVerified": true,
+      "articleMatched": true,
+      "applied": true,
+      "reviewedAt": "2026-12-02",
+      "reviewNotes": "指定介護老人福祉施設基準第2条を照合し、CARE-H06の職員配置記述を復帰。記事全体の公開判定は未完了。"
     },
     {
       "receiptId": "A05",
@@ -54,10 +58,12 @@
         "S38"
       ],
       "title": "介護老人保健施設基準",
-      "reviewStatus": "pending",
-      "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "reviewStatus": "partially_verified",
+      "effectiveDateVerified": true,
+      "articleMatched": true,
+      "applied": true,
+      "reviewedAt": "2026-12-02",
+      "reviewNotes": "介護老人保健施設基準第2条の職員配置部分を照合し、CARE-H07の記述を復帰。老企第59号改正の医薬品例外はS64で別途照合。"
     },
     {
       "receiptId": "A06",
@@ -65,10 +71,12 @@
         "S21"
       ],
       "title": "介護医療院基準",
-      "reviewStatus": "pending",
-      "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "reviewStatus": "partially_verified",
+      "effectiveDateVerified": true,
+      "articleMatched": true,
+      "applied": true,
+      "reviewedAt": "2026-12-02",
+      "reviewNotes": "介護医療院基準第4条の職員配置部分を照合し、CARE-H08の記述を復帰。記事全体の公開判定は未完了。"
     },
     {
       "receiptId": "A07",
@@ -77,10 +85,12 @@
         "S41"
       ],
       "title": "地域密着型サービス基準",
-      "reviewStatus": "pending",
-      "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "reviewStatus": "partially_verified",
+      "effectiveDateVerified": true,
+      "articleMatched": true,
+      "applied": true,
+      "reviewedAt": "2026-12-02",
+      "reviewNotes": "地域密着型サービス基準第90条及び厚労省改定資料を照合し、CARE-H09の職員配置記述を復帰。記事全体の公開判定は未完了。"
     },
     {
       "receiptId": "A08",
@@ -88,10 +98,12 @@
         "S24"
       ],
       "title": "軽費老人ホーム基準",
-      "reviewStatus": "pending",
-      "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "reviewStatus": "partially_verified",
+      "effectiveDateVerified": true,
+      "articleMatched": true,
+      "applied": true,
+      "reviewedAt": "2026-12-02",
+      "reviewNotes": "軽費老人ホーム基準第11条の職員配置部分を照合し、CARE-H10の記述を復帰。その他の条文は別途。"
     },
     {
       "receiptId": "A09",
@@ -99,10 +111,12 @@
         "S43"
       ],
       "title": "養護老人ホーム基準",
-      "reviewStatus": "pending",
-      "effectiveDateVerified": false,
-      "articleMatched": false,
-      "applied": false
+      "reviewStatus": "partially_verified",
+      "effectiveDateVerified": true,
+      "articleMatched": true,
+      "applied": true,
+      "reviewedAt": "2026-12-02",
+      "reviewNotes": "養護老人ホーム基準第12条の生活相談員配置を照合し、CARE-H11の記述を復帰。施設全体の公開判定は未完了。"
     },
     {
       "receiptId": "A10",
