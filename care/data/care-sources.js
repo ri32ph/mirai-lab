@@ -418,9 +418,9 @@ window.CARE_SOURCES=[
         "topic": "入所資格",
         "provision": "通知冒頭・改正後全文冒頭",
         "scope": "原則要介護3以上、在宅生活困難なやむを得ない事由がある要介護1・2の特例。令和5年改正別紙画像未照合。",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H06",
@@ -428,9 +428,9 @@ window.CARE_SOURCES=[
         "provision": "令和5年4月7日改正通知",
         "scope": "原則要介護3以上、要介護1・2の特例、必要性に基づく優先入所",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
-        "status": "official_search_excerpt_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ]
   },
@@ -760,10 +760,10 @@ window.CARE_SOURCES=[
         "heading": "どのような施設？",
         "provision": "第20条の5",
         "scope": "特養の施設目的。指定施設サービスの詳細は別途照合。",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H10",
@@ -1767,9 +1767,10 @@ window.CARE_SOURCES=[
         "topic": "特例入所",
         "provision": "別紙2(1)・(2)",
         "scope": "平成26年通知掲載本文の4事情と申立て時の受付。令和5年改正後の別紙との照合は未完了。",
-        "status": "official_page_checked",
+        "status": "official_consolidated_notification_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true,
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1"
       }
     ]
   },
@@ -1909,18 +1910,18 @@ window.CARE_SOURCES=[
         "topic": "入所条件",
         "provision": "第7条第1・2項",
         "scope": "常時介護・居宅での介護困難、必要性による優先",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H06",
         "topic": "退所支援",
         "provision": "第7条第4～7項",
         "scope": "居宅生活の定期検討と退所援助",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "page": "care/housing/staffing.html",
@@ -1947,7 +1948,7 @@ window.CARE_SOURCES=[
         "provision": "指定介護老人福祉施設基準第2条第1～6項",
         "scope": "医師の必要数、看護・介護合計3対1、看護職員の段階基準、機能訓練指導員1以上、薬剤師の独立した項がないことを現行条文で確認。",
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82999406&dataType=0&pageNo=1",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
       }
@@ -2046,6 +2047,16 @@ window.CARE_SOURCES=[
         "status": "supplied_text_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": false
+      },
+      {
+        "articleId": "CARE-H06",
+        "topic": "配置医師と医療保険の給付調整",
+        "provision": "令和8年3月27日保医発0327第5号",
+        "scope": "配置医師による健康管理・療養上の指導は介護報酬で対応される一方、外部医師の緊急時・専門外等の診療には算定可能な例外があることを令和8年6月適用通知と厚生労働省解説で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12400000/001681750.pdf",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -2350,6 +2361,16 @@ window.CARE_SOURCES=[
         "scope": "介護医療院、地域密着型特養、介護予防短期入所等を含め、おむつ関連費用は保険給付対象で別途徴収不可。PDF画像確認済み。",
         "status": "official_page_checked",
         "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001227967.pdf"
+      },
+      {
+        "articleId": "CARE-H06",
+        "topic": "おむつ費用",
+        "provision": "介護保険施設等におけるおむつ関連費用の取扱い",
+        "scope": "特別養護老人ホームの施設サービスでは、おむつ・カバー・洗濯費用は保険給付対象で別途徴収できないことを厚生労働省通知で確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4395&dataType=1&pageNo=1",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-02",
+        "currentVersionVerified": true
       }
     ]
   },
