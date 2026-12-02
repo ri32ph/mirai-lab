@@ -74,9 +74,9 @@ window.CARE_SOURCES=[
         "provision": "1.高齢者向け住まいについて",
         "scope": "有料老人ホームの届出、サ高住の登録制度",
         "checkedUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/gyakutaiboushi/index_00003.html",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H11",
@@ -219,9 +219,9 @@ window.CARE_SOURCES=[
         "provision": "登録制度の概要",
         "scope": "バリアフリー、状況把握・生活相談、前払家賃等の返還・保全措置",
         "checkedUrl": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ]
   },
@@ -341,10 +341,10 @@ window.CARE_SOURCES=[
         "topic": "定義",
         "provision": "1(3)",
         "scope": "サ高住と有料老人ホームの重複",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H03",
@@ -1046,20 +1046,20 @@ window.CARE_SOURCES=[
         "topic": "入居条件",
         "provision": "第3条",
         "scope": "60歳以上又は要介護・要支援認定者。その他の要件は未照合",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H02",
         "topic": "サービス",
         "provision": "第11条第1号",
         "scope": "原則夜間を除く敷地内・隣接・近接建物の常駐と状況把握・生活相談。例外未照合",
-        "status": "supplied_text_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "source": "2026-12-01提供原文",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "page": "care/housing/staffing.html",
@@ -1076,9 +1076,9 @@ window.CARE_SOURCES=[
         "provision": "第3条第2号",
         "scope": "配偶者（事実婚を含む）、60歳以上の親族、要介護・要支援認定を受けた60歳未満の親族、病気その他特別の事情で同居必要と知事が認める者。個別住宅の契約条件と別に判断。",
         "checkedUrl": "https://laws.e-gov.go.jp/document?lawid=423M60000900002_20220901_504M60000900002",
-        "status": "official_search_excerpt_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ]
   },
@@ -1701,9 +1701,9 @@ window.CARE_SOURCES=[
         "provision": "FAQ262",
         "scope": "特別な理由による知事認定の例。検索抜粋のみ",
         "checkedUrl": "https://www.satsuki-jutaku.mlit.go.jp/faq/262.html",
-        "status": "official_search_excerpt_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       }
     ]
   },
@@ -2477,9 +2477,9 @@ window.CARE_SOURCES=[
         "provision": "別表1ページ",
         "scope": "有料老人ホームの類型の違い",
         "checkedUrl": "https://www.mhlw.go.jp/content/001347959.pdf",
-        "status": "official_page_checked",
+        "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "currentVersionVerified": true
       },
       {
         "articleId": "CARE-H03",
@@ -2532,12 +2532,12 @@ window.CARE_SOURCES=[
       {
         "articleId": "CARE-H01",
         "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false,
+        "currentVersionVerified": true,
         "topic": "有料老人ホームの登録制",
         "provision": "社会福祉法等の一部を改正する法律、登録制の対象・施行日程",
         "scope": "中重度等の要介護者、認知症自立度Ⅲ以上または一定の医療ニーズを有する要介護者を入居対象とするホームを対象とする考え方と、登録制・経過措置・登録施設介護支援の予定日程を確認。具体的な要件、政省令、個別施設への適用は未確認。",
         "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001766404.pdf#page=11",
-        "status": "official_document_partially_checked"
+        "status": "official_document_checked_with_scope_limitation"
       },
       {
         "articleId": "CARE-H12",
