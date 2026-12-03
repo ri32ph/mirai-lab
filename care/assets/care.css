@@ -50,3 +50,21 @@ button{font-size:.9em}
  article h1{font-size:1.65em}
  article h2{font-size:1.22em}
 }
+
+/* Wider reading area and illustrated facility overview */
+header{padding-inline:max(16px,calc((100% - 1040px)/2))}
+main{max-width:1040px}
+.housing-summary th[scope=row]{width:34%;min-width:0}
+.housing-summary td{width:66%}
+.housing-summary th,.housing-summary td{overflow-wrap:anywhere}
+.housing-type{display:flex;align-items:center;gap:12px;color:#365c43;font-weight:700;line-height:1.5;text-decoration:none}
+.housing-type:hover span{text-decoration:underline;text-underline-offset:3px}
+.facility-icon{display:block;flex:0 0 56px;width:56px;height:56px;padding:6px;border-radius:12px;background:#f5f7f3;color:#53735a}
+.housing-summary .table-copy{margin:0 0 .45em!important;font-size:.96em}
+.housing-summary .table-copy:last-child{margin-bottom:0!important}
+@media(max-width:600px){
+ .housing-summary th,.housing-summary td{padding:8px 7px}
+ .housing-type{flex-direction:column;align-items:flex-start;gap:6px;font-size:.9em}
+ .facility-icon{flex-basis:44px;width:44px;height:44px;padding:4px}
+ .housing-summary .table-copy{font-size:.92em}
+}
