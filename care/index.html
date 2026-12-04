@@ -1,1 +1,70 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>高齢者の介護と暮らし｜ミライラボ</title><link rel="stylesheet" href="assets/care.css"><script defer src="assets/care.js"></script></head><body><a class="skip" href="#main">本文へ移動</a><header><a class="brand" href="../index.html">ミライラボ <small>MIRAI LAB</small></a><nav><a href="../contents.html">コンテンツ一覧</a><a href="index.html">高齢者介護</a></nav><button id="font" aria-pressed="false">文字を大きく A＋</button></header><main id="main"><article><p class="eyebrow">暮らしと健康</p><h1>高齢者の介護と暮らし</h1><p>介護が必要になったとき、どのような選択肢があるのでしょうか。制度やサービスについて、一つずつ知っていきましょう。</p><a class="entry" href="housing/index.html"><strong>高齢者の住まい・施設</strong><span>サ高住・有料老人ホーム・特養・老健など（開発中）</span></a><a class="entry" href="insurance/index.html"><strong>介護保険について知る</strong><span>要介護認定の申請から結果まで（開発中）</span></a><h2>今後追加予定</h2><ul><li>自宅での生活を支えるサービス</li><li>医療と介護のつながり</li><li>介護にかかるお金</li><li>本人と家族の暮らしを守る</li></ul></article></main><footer>開発中・公開前点検用｜一般向けの健康情報です。</footer><script>if(new URLSearchParams(location.search).get('preview')==='1'){document.querySelectorAll('a[href="housing/index.html"],a[href="housing/"]').forEach(a=>a.href=a.getAttribute('href')+'?preview=1');}</script></body></html>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="介護を考え始めたときに知っておきたい相談先、介護保険、在宅サービス、住まい、医療連携、費用を6章で案内します。">
+  <title>高齢者の介護と暮らし｜全6章｜ミライラボ</title>
+  <link rel="stylesheet" href="assets/care.css">
+  <script defer src="assets/care.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header>
+    <a class="brand" href="../index.html">ミライラボ <small>MIRAI LAB</small></a>
+    <nav aria-label="メイン">
+      <a href="../index.html">トップ</a>
+      <a href="../contents.html">コンテンツ一覧</a>
+    </nav>
+    <button id="font" aria-pressed="false">文字を大きく A＋</button>
+  </header>
+  <main id="main">
+    <article>
+      <p class="eyebrow">介護の全体像｜全6章</p>
+      <h1>高齢者の介護と暮らし</h1>
+      <p>介護が気になり始めたときに知っておきたいことを、相談から生活、制度、住まいまで6章にまとめます。必要なところから読み進めてください。</p>
+      <p class="notice"><strong>開発プレビュー：</strong>現在、内容を読めるのは第2章です。ほかの章は準備中です。全体の公開判定は完了していません。</p>
+      <section aria-labelledby="chapters-heading">
+        <h2 id="chapters-heading">6つの章</h2>
+        <div class="entry">
+          <strong>第1章｜介護を考え始めたとき</strong>
+          <span>暮らしの変化に気づいたときの相談先と、最初に整理したいこと。準備中。</span>
+        </div>
+        <a class="entry" href="housing/index.html">
+          <strong>第2章｜高齢者の住まい・施設</strong>
+          <span>サ高住、有料老人ホーム、特養、老健などの違いと、選ぶときの確認点。16記事をプレビューで読めます。</span>
+        </a>
+        <div class="entry">
+          <strong>第3章｜介護保険と要介護認定</strong>
+          <span>申請から認定結果、サービス利用まで。準備中。</span>
+        </div>
+        <div class="entry">
+          <strong>第4章｜自宅での生活を支えるサービス</strong>
+          <span>訪問・通所・短期利用など、在宅生活を支える選択肢。準備中。</span>
+        </div>
+        <div class="entry">
+          <strong>第5章｜医療と介護のつながり</strong>
+          <span>薬や医療的ケア、退院後の支援など、関係者との連携。準備中。</span>
+        </div>
+        <div class="entry">
+          <strong>第6章｜費用と、本人・家族の暮らし</strong>
+          <span>介護にかかる費用、本人の希望、支える家族の生活。準備中。</span>
+        </div>
+      </section>
+      <section aria-labelledby="first-step-heading">
+        <h2 id="first-step-heading">まず相談先を知りたい方へ</h2>
+        <p><a href="../content/family/care-support.html">介護や相談先を調べる</a>では、地域包括支援センターなどへの相談の始め方を案内しています。</p>
+      </section>
+    </article>
+  </main>
+  <footer>開発中・公開前点検用｜一般向けの健康情報です。</footer>
+  <script>
+    const fontButton=document.getElementById("font");
+    if(fontButton)fontButton.addEventListener("click",()=>{const active=document.body.classList.toggle("large");fontButton.setAttribute("aria-pressed",String(active));fontButton.textContent=active?"標準の文字に戻す":"文字を大きく A＋"});
+    if(new URLSearchParams(location.search).get("preview")==="1"){
+      document.querySelectorAll('a[href="housing/index.html"]').forEach(link=>link.href=link.getAttribute("href")+"?preview=1");
+    }
+  </script>
+</body>
+</html>
