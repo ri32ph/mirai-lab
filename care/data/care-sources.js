@@ -363,17 +363,16 @@ window.CARE_SOURCES=[
   },
   {
     "id": "S14",
-    "title": "サ高住登録制度の概要",
+    "title": "高齢者の住まいに関する現状と施策の動向（第6回サ高住懇談会資料1、2022年）",
     "url": "https://www.mlit.go.jp/jutakukentiku/house/content/001863762.pdf#page=16",
-    "section": "PDF16ページ・入居者要件と登録基準",
+    "section": "2022年2月22日懇談会資料",
     "verificationStatus": "candidate",
-    "checkedAt": null,
-    "articleIds": [
-      "CARE-H02"
-    ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "checkedAt": "2026-12-04",
+    "articleIds": [],
+    "note": "URL先の原題と資料日を確認。現行の登録制度説明を支える資料ではないためCARE-H02の根拠一覧から除外。",
+    "sourceRole": "historical_context",
+    "reviewScope": "住まいの現状に関する2022年資料。現行のサ高住登録基準の根拠としては使用しない。",
+    "publisher": "国土交通省"
   },
   {
     "id": "S15",
@@ -2264,36 +2263,29 @@ window.CARE_SOURCES=[
   },
   {
     "id": "S52",
-    "title": "高齢者住宅・施設の制度別分類",
+    "title": "FTKをめぐる現状及び課題",
     "publisher": "国土交通省",
     "url": "https://www.mlit.go.jp/common/001351218.pdf#page=11",
-    "section": "PDF11ページ",
+    "section": "令和2年6月29日資料",
     "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "articleIds": [
-      "CARE-H01",
-      "CARE-H03",
-      "CARE-H11",
-      "CARE-H12"
-    ],
-    "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "checkedAt": "2026-12-04",
+    "note": "URL先のPDFは不動産特定共同事業（FTK）の資料であることを確認。登録タイトル・記事との不一致があるためCARE-H01・H03・H11・H12の根拠一覧から除外。",
+    "articleIds": [],
+    "sourceRole": "unrelated_material",
+    "reviewScope": "高齢者向け住まいの制度別分類を扱う資料ではない。"
   },
   {
     "id": "S53",
-    "title": "サービス付き高齢者向け住宅の登録基準",
-    "publisher": "国土交通省",
+    "title": "公営住宅制度の概要（地域自主性一括法による改正後）等",
+    "publisher": "国土交通省中国地方整備局",
     "url": "https://www.cgr.mlit.go.jp/chiki/kensei/jyutaku/pdf/jyutaku11.pdf#page=6",
-    "section": "PDF6ページ 入居者",
-    "articleIds": [
-      "CARE-H02"
-    ],
+    "section": "公営住宅・地域優良賃貸住宅制度の説明",
+    "articleIds": [],
     "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
-    "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "checkedAt": "2026-12-04",
+    "note": "URL先PDFは公営住宅・地域優良賃貸住宅の説明で、サ高住登録基準の根拠ではないことを確認。CARE-H02の根拠一覧から除外。",
+    "sourceRole": "unrelated_material",
+    "reviewScope": "サ高住の登録基準を扱う資料ではない。"
   },
   {
     "id": "S54",
@@ -2304,11 +2296,11 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H02"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-04",
+    "note": "公式情報提供システムの現行FAQ本文を確認。回答は例示であり、個別の知事認定・住宅契約条件を一般化しない。",
     "sourceRole": "qa",
-    "reviewScope": "未確定",
+    "reviewScope": "サ高住情報提供システムの入居者資格FAQ。特別な事情による同居者の例を確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H02",
@@ -2319,6 +2311,16 @@ window.CARE_SOURCES=[
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H02",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
+        "topic": "同居者の入居資格",
+        "provision": "FAQ「特別な理由により同居させる必要があると知事が認める者」",
+        "scope": "同居者の例として入居高齢者の介護を行う者、扶養する児童・障害者等が示されていることを現行FAQ本文で確認。",
+        "checkedUrl": "https://www.satsuki-jutaku.mlit.go.jp/faq/262.html",
+        "status": "official_current_page_checked"
       }
     ]
   },
@@ -2357,11 +2359,23 @@ window.CARE_SOURCES=[
     "articleIds": [
       "CARE-H02"
     ],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-04",
+    "note": "公式情報提供システム掲載の2026年7月版マニュアルを確認。制度の法的要件は現行法令・登録基準を優先する。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定"
+    "reviewScope": "サ高住登録情報入力マニュアル（2026年7月版）。入居契約・入居者資格・入居開始時期、支援サービス・受領金銭の登録項目を確認。",
+    "claimReviews": [
+      {
+        "articleId": "CARE-H02",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
+        "topic": "契約・入居条件の確認",
+        "provision": "登録情報入力マニュアル第5・6項",
+        "scope": "契約、入居者資格、入居開始時期、生活支援サービス、受領金銭が個別住宅ごとの登録情報として扱われることを確認。本文の「住宅ごとに確認する」説明を補助する資料。",
+        "checkedUrl": "https://www.satsuki-jutaku.mlit.go.jp/doc/manual11.pdf#page=20",
+        "status": "official_current_version_checked"
+      }
+    ]
   },
   {
     "id": "S57",
