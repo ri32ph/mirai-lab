@@ -66,9 +66,6 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
-      "S03",
       "S05",
       "S10",
       "S11",
@@ -209,8 +206,6 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S02",
-      "S03",
       "S05",
       "S06",
       "S10",
@@ -344,8 +339,6 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
       "S05",
       "S06",
       "S11",
@@ -492,8 +485,6 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
       "S05",
       "S06",
       "S11",
@@ -667,8 +658,6 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
       "S05",
       "S06",
       "S16",
@@ -818,16 +807,12 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
       "S17",
       "S18",
-      "S40",
       "S51",
       "S55",
       "S57",
       "S62",
-      "S65",
       "S25",
       "S75",
       "S47",
