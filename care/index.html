@@ -31,9 +31,9 @@
           <strong>第1章｜介護を考え始めたとき</strong>
           <span>暮らしの変化に気づいたときの相談先と、最初に整理したいこと。準備中。</span>
         </div>
-        <a class="entry" href="housing/index.html">
+        <a class="entry" href="housing/index.html?preview=1">
           <strong>第2章｜高齢者の住まい・施設</strong>
-          <span>サ高住、有料老人ホーム、特養、老健などの違いと、選ぶときの確認点。16記事をプレビューで読めます。</span>
+          <span>サ高住、有料老人ホーム、特養、老健などの違いと、選ぶときの確認点。施設一覧と16記事を開発プレビューで確認できます。</span>
         </a>
         <div class="entry">
           <strong>第3章｜介護保険と要介護認定</strong>
@@ -63,7 +63,7 @@
     const fontButton=document.getElementById("font");
     if(fontButton)fontButton.addEventListener("click",()=>{const active=document.body.classList.toggle("large");fontButton.setAttribute("aria-pressed",String(active));fontButton.textContent=active?"標準の文字に戻す":"文字を大きく A＋"});
     if(new URLSearchParams(location.search).get("preview")==="1"){
-      document.querySelectorAll('a[href="housing/index.html"]').forEach(link=>link.href=link.getAttribute("href")+"?preview=1");
+      document.querySelectorAll('a[href^="housing/index.html"]').forEach(link=>{const url=new URL(link.getAttribute("href"),location.href);url.searchParams.set("preview","1");link.href=url.pathname+url.search+url.hash;});
     }
   </script>
 </body>
