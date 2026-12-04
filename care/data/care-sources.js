@@ -116,12 +116,12 @@ window.CARE_SOURCES=[
     "url": "https://www.mhlw.go.jp/content/10802000/001101622.pdf#page=12",
     "section": "1 医療・ケアの在り方① 本人の意思決定・繰り返す話し合い",
     "verificationStatus": "verified",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-04",
     "articleIds": [
       "CARE-H16",
       "CARE-H13"
     ],
-    "note": "厚生労働省ガイドライン本文を確認。本人意思、繰り返す話し合い、記録・共有、推定意思、合意困難時の専門家協議を照合。",
+    "note": "厚生労働省の現行掲載ガイドライン本文を確認。本人意思を基本とする反復した話し合い、意思確認困難時の推定意思・最善の方針、記録共有を照合。",
     "sourceRole": "official_guideline",
     "reviewScope": "人生の最終段階における本人の意思決定、ACPの反復、記録共有",
     "claimReviews": [
@@ -140,18 +140,20 @@ window.CARE_SOURCES=[
         "topic": "ACP・意思決定",
         "provision": "2(1)①～③",
         "scope": "本人意思を基本、繰り返す話し合い、文書記録",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
+        "checkedUrl": "https://www.mhlw.go.jp/content/10802000/001101622.pdf"
       },
       {
         "articleId": "CARE-H16",
         "topic": "意思確認困難",
         "provision": "2(2)①～④・2(3)",
         "scope": "推定意思、本人の最善、文書記録、合意困難時の専門家協議",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
+        "checkedUrl": "https://www.mhlw.go.jp/content/10802000/001101622.pdf"
       },
       {
         "articleId": "CARE-H13",
@@ -1226,8 +1228,8 @@ window.CARE_SOURCES=[
       "CARE-H16"
     ],
     "verificationStatus": "verified",
-    "checkedAt": "2026-12-02",
-    "note": "日本集中治療医学会の公式掲載勧告本文を確認。DNARを心停止時の心肺蘇生に限定し、その他の治療方針と区別する説明を照合。",
+    "checkedAt": "2026-12-04",
+    "note": "日本集中治療医学会の公式勧告本文を確認。DNARは心停止時の心肺蘇生に関する指示であり、他の医療・看護行為を自動的に差し控え・中止しないことを照合。",
     "sourceRole": "guideline",
     "reviewScope": "未確定",
     "claimReviews": [
@@ -1243,13 +1245,13 @@ window.CARE_SOURCES=[
       },
       {
         "articleId": "CARE-H16",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false,
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
         "topic": "心肺蘇生以外の治療",
-        "provision": "2016年勧告の学会誌掲載案内",
-        "scope": "蘇生以外の治療の不開始・中止等には別途合意形成が必要。学会公式検索抜粋。",
-        "checkedUrl": "https://www.jsicm.org/news/news170316.html",
-        "status": "official_search_excerpt_checked"
+        "provision": "日本集中治療医学会2016年勧告1・注1～4",
+        "scope": "DNARは心停止時の心肺蘇生に限り、その他の医療・看護の不開始・中止を自動化せず、別に合意形成することを公式勧告本文で確認。",
+        "checkedUrl": "https://www.jsicm.org/publication/kankoku_dnar.html",
+        "status": "official_page_checked"
       }
     ]
   },
@@ -2629,16 +2631,16 @@ window.CARE_SOURCES=[
   {
     "id": "S68",
     "title": "社会福祉士及び介護福祉士法施行規則",
-    "url": "https://laws.e-gov.go.jp/law/362M50000100049",
+    "url": "https://laws.e-gov.go.jp/law/362M50000100049?occasion_date=20261204",
     "publisher": "厚生労働省",
     "sourceRole": "law",
     "articleIds": [
       "CARE-H15"
     ],
     "verificationStatus": "verified",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-04",
     "reviewScope": "提供資料部分照合",
-    "note": "社会福祉士及び介護福祉士法施行規則の現行条文を確認。対象行為、事業所登録、医師文書指示、看護職との連携、計画・報告、緊急連絡、実地研修を照合。",
+    "note": "社会福祉士及び介護福祉士法施行規則の2026年12月4日時点の現行条文と厚労省掲載資料を確認。登録、対象行為、医師の文書指示、実地研修、連携体制を照合。",
     "claimReviews": [
       {
         "articleId": "CARE-H15",
@@ -2655,19 +2657,20 @@ window.CARE_SOURCES=[
         "topic": "登録喀痰吸引等事業者",
         "provision": "第26条の3第1・2号",
         "scope": "医師文書指示、定期確認、情報共有・役割分担",
-        "status": "supplied_text_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
+        "checkedUrl": "https://laws.e-gov.go.jp/law/362M50000100049?occasion_date=20261204"
       },
       {
         "articleId": "CARE-H15",
         "topic": "登録事業者",
         "provision": "第26条の3第1項第1～5号、第2項第1号",
         "scope": "文書指示、定期確認、計画・報告、緊急連絡、研修。",
-        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=82023000&dataType=0&pageNo=1",
-        "status": "official_page_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "checkedUrl": "https://laws.e-gov.go.jp/law/362M50000100049?occasion_date=20261204",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true
       }
     ]
   },
@@ -2687,25 +2690,27 @@ window.CARE_SOURCES=[
   {
     "id": "S70",
     "title": "地域密着型サービスの概要",
-    "publisher": "厚生労働省 介護サービス情報公表システム",
-    "url": "https://www.mhlw.go.jp/topics/kaigo/kaigi/051031/dl/2a.pdf#page=2",
-    "section": "資料2ページ・利用する市町村の原則",
-    "articleIds": [],
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "厚生労働省の公式資料の該当記載を検索結果で確認。PDF原本の図表・適用時期・区域外利用例外は別途照合。",
-    "sourceRole": "explanation",
-    "reviewScope": "地域原則のみの部分確認",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/content/12300000/001417710.pdf#page=95",
+    "section": "地域密着型サービスの概要・利用する市町村",
+    "articleIds": [
+      "CARE-H09"
+    ],
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-04",
+    "note": "厚生労働省の公式資料本文を確認。原則はサービス事業所の所在市町村の住民が利用し、区域外利用は関係市町村の指定・同意等が必要となることを照合。",
+    "sourceRole": "official_document",
+    "reviewScope": "地域密着型サービスの利用市町村、区域外利用の例外",
     "claimReviews": [
       {
         "articleId": "CARE-H09",
         "topic": "地域要件",
         "provision": "地域密着型サービスの利用市町村",
-        "scope": "原則としてサービス事業者のある市町村に住む人が利用。区域外利用の例外や個別の転入条件は別途自治体確認。",
-        "checkedUrl": "https://www.mhlw.go.jp/topics/kaigo/kaigi/051031/dl/2a.pdf#page=2",
-        "status": "official_search_excerpt_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": false
+        "scope": "原則として事業所所在市町村の住民が利用し、区域外利用には関係市町村による指定・同意等が必要となることを現行の厚生労働省公式資料で照合。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/12300000/001417710.pdf#page=95",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true
       }
     ]
   },
