@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
+  
   <meta name="description" content="介護を考え始めたときに役立つ相談先、介護保険、在宅サービス、住まい、医療連携、費用の情報をまとめています。">
   <title>高齢者の介護と暮らし｜ミライラボ</title>
   <link rel="stylesheet" href="assets/care.css">
@@ -31,7 +31,7 @@
           <strong>相談先と、介護を始めるとき</strong>
           <span>地域包括支援センターなどに相談するときの準備や、サービス利用までの大まかな流れを紹介します。</span>
         </a>
-        <a class="entry" href="housing/index.html?preview=1">
+        <a class="entry" href="housing/index.html">
           <strong>高齢者の住まい・施設</strong>
           <span>サ高住、有料老人ホーム、特養、老健などの特徴や、選ぶときの確認点を一覧で見られます。</span>
         </a>
@@ -62,9 +62,5 @@
   <script>
     const fontButton=document.getElementById("font");
     if(fontButton)fontButton.addEventListener("click",()=>{const active=document.body.classList.toggle("large");fontButton.setAttribute("aria-pressed",String(active));fontButton.textContent=active?"標準の文字に戻す":"文字を大きく A＋"});
-    if(new URLSearchParams(location.search).get("preview")==="1"){
-      document.querySelectorAll('a[href^="housing/index.html"]').forEach(link=>{const url=new URL(link.getAttribute("href"),location.href);url.searchParams.set("preview","1");link.href=url.pathname+url.search+url.hash;});
-    }
-  </script>
-</body>
+  </script></body>
 </html>
