@@ -2360,28 +2360,7 @@ window.CARE_SOURCES=[
     "note": "公式情報提供システムの現行FAQ本文を確認。回答は例示であり、個別の知事認定・住宅契約条件を一般化しない。",
     "sourceRole": "qa",
     "reviewScope": "サ高住情報提供システムの入居者資格FAQ。特別な事情による同居者の例を確認。",
-    "claimReviews": [
-      {
-        "articleId": "CARE-H02",
-        "topic": "同居者",
-        "provision": "FAQ262",
-        "scope": "特別な理由による知事認定の例。検索抜粋のみ",
-        "checkedUrl": "https://www.satsuki-jutaku.mlit.go.jp/faq/262.html",
-        "status": "official_current_version_checked",
-        "reviewedAt": "2026-12-02",
-        "currentVersionVerified": true
-      },
-      {
-        "articleId": "CARE-H02",
-        "reviewedAt": "2026-12-04",
-        "currentVersionVerified": true,
-        "topic": "同居者の入居資格",
-        "provision": "FAQ「特別な理由により同居させる必要があると知事が認める者」",
-        "scope": "同居者の例として入居高齢者の介護を行う者、扶養する児童・障害者等が示されていることを現行FAQ本文で確認。",
-        "checkedUrl": "https://www.satsuki-jutaku.mlit.go.jp/faq/262.html",
-        "status": "official_current_page_checked"
-      }
-    ]
+    "claimReviews": []
   },
   {
     "id": "S55",
