@@ -530,14 +530,14 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
     "section": "令和5年4月7日通知・冒頭",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-04",
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省通知本文と改正後全文を確認。具体的な優先順位・運用は地域の指針で異なるため、本文も地域差を明記。",
     "sourceRole": "notice",
-    "reviewScope": "未確定",
+    "reviewScope": "令和5年4月7日改正後の特養入所指針。特例入所の趣旨、自治体・関係団体による具体的指針の策定、公平性・市町村関与を確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H06",
@@ -557,6 +557,17 @@ window.CARE_SOURCES=[
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H06",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
+        "topic": "特例入所の制度",
+        "provision": "指定介護老人福祉施設等の入所に関する指針（令和5年改正後）",
+        "scope": "特養の新規入所は原則要介護3以上、要介護1・2は在宅生活が困難なやむを得ない事由がある場合に特例入所が認められること、自治体と関係団体が具体的指針を作成・公表する枠組みを確認。",
+        "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1",
+        "supplementalUrl": "https://www.mhlw.go.jp/content/001085558.pdf#page=5",
+        "status": "official_current_version_checked"
       }
     ]
   },
@@ -566,14 +577,14 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/content/001085558.pdf#page=7",
     "section": "別紙2(1)",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-04",
     "articleIds": [
       "CARE-H06"
     ],
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "note": "厚生労働省「改正後全文」PDFの該当ページを確認。個別判断は施設・保険者市町村の具体的指針による。",
     "sourceRole": "explanation",
-    "reviewScope": "未確定",
+    "reviewScope": "令和5年4月改正後の特例入所手続と判断例。要介護1・2の4類型、申立てがある場合の受付、市町村との情報共有を確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H06",
@@ -583,6 +594,16 @@ window.CARE_SOURCES=[
         "status": "official_current_version_checked",
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true
+      },
+      {
+        "articleId": "CARE-H06",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
+        "topic": "特例入所の判断例と申込み手続",
+        "provision": "改正後全文（令和5年4月7日改正）",
+        "scope": "認知症等の症状、知的・精神障害等、虐待のおそれ、家族支援や地域サービス不足の4類型を確認。該当申立てがある場合の申込受付、市町村との情報共有を確認。記事は例示として簡潔に要約し、判断は地域の指針に委ねる。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001085558.pdf#page=8",
+        "status": "official_document_checked"
       }
     ]
   },
@@ -2348,14 +2369,14 @@ window.CARE_SOURCES=[
     "publisher": "厚生労働省",
     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc0609&dataType=1&pageNo=1",
     "section": "特例入所の対象者(1)、申込み(2)①",
-    "verificationStatus": "candidate",
-    "checkedAt": null,
-    "note": "原典取得・該当箇所・適用時期の裏付けを再確認するまで未照合。",
+    "verificationStatus": "verified",
+    "checkedAt": "2026-12-04",
+    "note": "厚生労働省の令和5年改正後全文を確認し、旧本文のみの照合状態を更新。優先順位や自治体別運用は地域の公開指針で確認する。",
     "articleIds": [
       "CARE-H06"
     ],
     "sourceRole": "notice",
-    "reviewScope": "未確定",
+    "reviewScope": "特養の入所指針（平成26年通知・令和5年改正後全文）。地域の具体的指針の策定、透明性、公平性、市町村関与を確認。",
     "claimReviews": [
       {
         "articleId": "CARE-H06",
@@ -2366,6 +2387,16 @@ window.CARE_SOURCES=[
         "reviewedAt": "2026-12-02",
         "currentVersionVerified": true,
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1"
+      },
+      {
+        "articleId": "CARE-H06",
+        "reviewedAt": "2026-12-04",
+        "currentVersionVerified": true,
+        "topic": "地域別の優先入所指針",
+        "provision": "令和5年改正後全文・指針の作成と公表",
+        "scope": "施設ごとの申込順ではなく、関係自治体と関係団体が具体的指針を作り透明性・公平性を担保し、市町村が特例入所に適切に関与する枠組みを確認。記事では地域の指針に沿って判断されると説明。",
+        "checkedUrl": "https://www.mhlw.go.jp/content/001085558.pdf#page=5",
+        "status": "official_document_checked"
       }
     ]
   },
