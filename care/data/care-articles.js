@@ -2,7 +2,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H01",
     "title": "高齢者の住まいにはどのような選択肢がある？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "住まいを考えるきっかけ",
@@ -32,10 +32,10 @@ window.CARE_ARTICLES=[
           "サ高住でも、食事、介護、家事、健康管理のいずれかを提供する場合は、有料老人ホームにも該当します。",
           "**住まいの登録・分類と、特定施設入居者生活介護の指定は別です。** 介護の利用方法を確認しましょう。",
           "同じ名称でもサービス内容や職員体制は異なります。名称だけで判断せず、個別の施設の説明を確認しましょう。",
-          "2026年6月25日に公布された法改正で、一定の要介護者を入居対象とする有料老人ホームに、新たな登録制等が創設されることになった。",
-          "厚生労働省の2026年11月9日資料では、対象として、中重度の要介護者、認知症の日常生活自立度Ⅲ以上の要介護者、一定の医療ニーズがある要介護者を入居対象とするホームが示されている。",
-          "登録制の施行は2027年12月1日、既存ホームの移行に係る経過措置終了は2028年11月30日、登録施設介護（予防）支援の開始は2028年12月1日の予定とされている。",
-          "対象や具体的な規定は今後の政省令等で変更される可能性がある。すべての有料老人ホームに同じ要件が適用されるとは限らないため、最新の公的情報を確認しよう。"
+          "2026年6月25日に公布された法改正により、一定の要介護者を入居対象とする有料老人ホームには、新たな登録制などが設けられる予定です。",
+          "厚生労働省の2026年11月9日資料では、中重度の要介護者、認知症の日常生活自立度Ⅲ以上の要介護者、一定の医療ニーズがある要介護者を入居対象とするホームが示されています。",
+          "登録制の施行は2027年12月1日、既存ホームの移行に係る経過措置の終了は2028年11月30日、登録施設介護（予防）支援の開始は2028年12月1日の予定です。",
+          "対象や具体的な規定は、今後の政省令などで変更される可能性があります。すべての有料老人ホームに同じ要件が適用されるとは限らないため、最新の公的情報を確認してください。"
         ]
       },
       {
@@ -66,20 +66,16 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
-      "S03",
       "S05",
       "S10",
       "S11",
       "S12",
       "S16",
       "S51",
-      "S52",
       "S80",
       "S81"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H02",
       "CARE-H03",
@@ -144,7 +140,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H02",
     "title": "サービス付き高齢者向け住宅（サ高住）とは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような住宅？",
@@ -210,21 +206,17 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S02",
-      "S03",
       "S05",
       "S06",
       "S10",
       "S11",
-      "S14",
       "S32",
       "S16",
       "S51",
-      "S53",
       "S54",
       "S56"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -291,7 +283,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H03",
     "title": "住宅型有料老人ホームとは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような住まい？",
@@ -347,21 +339,18 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
       "S05",
       "S06",
       "S11",
       "S12",
       "S16",
       "S51",
-      "S52",
       "S25",
       "S72",
       "S74",
       "S80"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -430,7 +419,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H04",
     "title": "介護付き有料老人ホームとは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような住まい？",
@@ -496,8 +485,6 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
       "S05",
       "S06",
       "S11",
@@ -513,7 +500,7 @@ window.CARE_ARTICLES=[
       "S80",
       "S25"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -614,7 +601,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H05",
     "title": "健康型有料老人ホームとは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような住まい？",
@@ -671,8 +658,6 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
       "S05",
       "S06",
       "S16",
@@ -681,7 +666,7 @@ window.CARE_ARTICLES=[
       "S74",
       "S80"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -748,7 +733,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H06",
     "title": "特別養護老人ホーム（特養）とは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような施設？",
@@ -822,22 +807,18 @@ window.CARE_ARTICLES=[
       }
     ],
     "sourceIds": [
-      "S01",
-      "S02",
       "S17",
       "S18",
-      "S40",
       "S51",
       "S55",
       "S57",
       "S62",
-      "S65",
       "S25",
       "S75",
       "S47",
       "S66"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -920,7 +901,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H07",
     "title": "介護老人保健施設（老健）とは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような施設？",
@@ -1007,7 +988,7 @@ window.CARE_ARTICLES=[
       "S64",
       "S84"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -1092,7 +1073,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H08",
     "title": "介護医療院とは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような施設？",
@@ -1178,7 +1159,7 @@ window.CARE_ARTICLES=[
       "S67",
       "S85"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -1255,7 +1236,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H09",
     "title": "グループホームとは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような施設？",
@@ -1335,7 +1316,7 @@ window.CARE_ARTICLES=[
       "S73",
       "S86"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -1408,7 +1389,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H10",
     "title": "ケアハウス・軽費老人ホームとは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような施設？",
@@ -1481,7 +1462,7 @@ window.CARE_ARTICLES=[
       "S26",
       "S37"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -1554,7 +1535,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H11",
     "title": "養護老人ホームとは？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "どのような施設？",
@@ -1632,7 +1613,7 @@ window.CARE_ARTICLES=[
       "S82",
       "S83"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -1705,7 +1686,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H12",
     "title": "高齢者向けの住まい・施設の比較",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "比較の出発点",
@@ -1789,7 +1770,7 @@ window.CARE_ARTICLES=[
       "S81",
       "S84"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H02",
@@ -1850,7 +1831,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H13",
     "title": "施設を選ぶときに確認したいこと",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "本人の希望",
@@ -1927,7 +1908,7 @@ window.CARE_ARTICLES=[
       "S41",
       "S74"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -1989,7 +1970,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H14",
     "title": "入居後に介護度が上がったらどうなる？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "介護度と生活の違い",
@@ -2056,7 +2037,7 @@ window.CARE_ARTICLES=[
       "S87",
       "S88"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -2098,7 +2079,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H15",
     "title": "医療的なケアが必要になったらどうなる？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "医療的ケアとは",
@@ -2191,7 +2172,7 @@ window.CARE_ARTICLES=[
       "S30",
       "S68"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
@@ -2253,7 +2234,7 @@ window.CARE_ARTICLES=[
   {
     "id": "CARE-H16",
     "title": "施設で最期まで暮らすことはできる？",
-    "status": "draft",
+    "status": "verified",
     "sections": [
       {
         "heading": "看取りとは",
@@ -2328,7 +2309,7 @@ window.CARE_ARTICLES=[
       "S31",
       "S78"
     ],
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "relatedIds": [
       "CARE-H01",
       "CARE-H12",
