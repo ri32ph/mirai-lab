@@ -598,9 +598,9 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H06",
         "topic": "入所資格",
         "provision": "通知冒頭・改正後全文冒頭",
-        "scope": "原則要介護3以上、在宅生活困難なやむを得ない事由がある要介護1・2の特例。令和5年改正別紙画像未照合。",
+        "scope": "原則要介護3以上、在宅生活が困難なやむを得ない事由がある要介護1・2の特例。令和5年改正後の現行全文を照合。",
         "status": "official_current_version_checked",
-        "reviewedAt": "2026-12-02",
+        "reviewedAt": "2026-12-04",
         "currentVersionVerified": true
       },
       {
@@ -2455,9 +2455,9 @@ window.CARE_SOURCES=[
         "articleId": "CARE-H06",
         "topic": "特例入所",
         "provision": "別紙2(1)・(2)",
-        "scope": "平成26年通知掲載本文の4事情と申立て時の受付。令和5年改正後の別紙との照合は未完了。",
-        "status": "official_consolidated_notification_checked",
-        "reviewedAt": "2026-12-02",
+        "scope": "令和5年改正後全文で、特例入所の趣旨、例示される要件、申込みの取扱いと市町村の関与を照合。個別の優先順位は地域の公開指針による。",
+        "status": "official_current_version_checked",
+        "reviewedAt": "2026-12-04",
         "currentVersionVerified": true,
         "checkedUrl": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc7605&dataType=1&pageNo=1"
       },
