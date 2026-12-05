@@ -68,3 +68,27 @@ main{max-width:1040px}
  .facility-icon{flex-basis:44px;width:44px;height:44px;padding:4px}
  .housing-summary .table-copy{font-size:.92em}
 }
+
+
+/* Housing decision matrix: compare everyday support, care certification, and medical support */
+.housing-table-scroll{max-width:100%;overflow-x:auto}
+article table.housing-criteria{display:table;width:100%;max-width:100%;table-layout:fixed;overflow:visible;font-size:.9em}
+.housing-criteria caption{text-align:left;font-weight:700;color:#355740;padding:0 0 10px}
+.housing-criteria th[scope=row]{width:24%;min-width:0}
+.housing-criteria td{width:25.33%;overflow-wrap:anywhere}
+.housing-criteria .housing-type{gap:8px;font-size:.95em}
+.housing-criteria .facility-icon{flex-basis:42px;width:42px;height:42px;padding:4px}
+.criteria-label{display:none}
+.criteria-copy{display:block}
+@media(max-width:700px){
+ article table.housing-criteria{display:block;overflow:visible}
+ .housing-criteria thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+ .housing-criteria tbody{display:block}
+ .housing-criteria tbody tr{display:block;margin:12px 0;padding:10px 12px;border:1px solid #cbd6ca;border-radius:10px;background:#fff;box-shadow:0 1px 2px rgba(45,52,47,.05)}
+ .housing-criteria th[scope=row]{display:block;width:auto;padding:4px 0 10px;border:0;border-bottom:1px solid #dce4d9;background:transparent}
+ .housing-criteria .housing-type{flex-direction:row;align-items:center;font-size:1em}
+ .housing-criteria td{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:8px;width:auto;padding:9px 0;border:0;border-bottom:1px solid #edf0eb;background:transparent}
+ .housing-criteria td:last-child{border-bottom:0}
+ .criteria-label{display:block;font-size:.88em;font-weight:700;color:#355740}
+ .criteria-copy{min-width:0;line-height:1.7}
+}
